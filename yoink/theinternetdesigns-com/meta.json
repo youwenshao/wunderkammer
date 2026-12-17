@@ -1,0 +1,18 @@
+{
+  "url": "https://theinternetdesigns.com/",
+  "host": "theinternetdesigns.com",
+  "slug": "theinternetdesigns-com",
+  "status": "succeeded",
+  "duration_sec": 23.1,
+  "stats": {
+    "title": "The Internet Designs | UI Inspiration from X & Pinterest",
+    "components": 3,
+    "palette_tokens": 2,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

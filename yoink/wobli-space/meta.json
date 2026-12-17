@@ -1,0 +1,18 @@
+{
+  "url": "https://wobli.space/",
+  "host": "wobli.space",
+  "slug": "wobli-space",
+  "status": "succeeded",
+  "duration_sec": 16.01,
+  "stats": {
+    "title": "Free Animated Isometric Illustrations, Customizable · wobli",
+    "components": 15,
+    "palette_tokens": 9,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://inspora.design/",
+  "host": "inspora.design",
+  "slug": "inspora-design",
+  "status": "succeeded",
+  "duration_sec": 138.97,
+  "stats": {
+    "title": "Design, Website & Logo Inspiration | Inspora",
+    "components": 6,
+    "palette_tokens": 10,
+    "typography_roles": 7,
+    "bands": 3,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

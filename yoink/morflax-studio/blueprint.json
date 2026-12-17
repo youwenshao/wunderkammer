@@ -1,0 +1,60 @@
+{
+  "url": "https://morflax.studio/effects",
+  "pathname": "/effects",
+  "viewportWidth": 1440,
+  "pageHeight": 2794,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "pricing",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 2794
+      },
+      "domRootNodeIds": [
+        "yn-2"
+      ],
+      "visualBoundaryY": [
+        1957,
+        2149
+      ],
+      "domBoundaryY": [
+        0,
+        2794
+      ],
+      "agreementScore": 0.069,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-navbar-inst-1",
+        "comp-navbar-inst-2",
+        "comp-navbar-inst-3",
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-featurecard-inst-5",
+        "comp-featurecard-inst-6",
+        "comp-featurecard-inst-7",
+        "comp-featurecard-inst-8",
+        "comp-featurecard-inst-9",
+        "comp-featurecard-inst-10",
+        "comp-featurecard-inst-11",
+        "comp-featurecard-inst-12",
+        "comp-featurecard-inst-13",
+        "comp-featurecard-inst-14",
+        "comp-featurecard-inst-15",
+        "comp-navbar2-inst-1",
+        "comp-navbar3-inst-1",
+        "comp-footer-inst-1",
+        "comp-navbar4-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.069,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 2794\" width=\"1440\" height=\"2794\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"2794\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"2790\" fill=\"#f59e0b\" fill-opacity=\"0.08\" stroke=\"#f59e0b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"160\" height=\"24\" fill=\"#f59e0b\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. pricing (stack)</text>\n</g>\n</svg>"
+}

@@ -1,0 +1,128 @@
+{
+  "url": "https://ui-skills.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 3200,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "hero",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 3200
+      },
+      "domRootNodeIds": [
+        "yn-4"
+      ],
+      "visualBoundaryY": [
+        2189,
+        2319
+      ],
+      "domBoundaryY": [
+        0,
+        3200
+      ],
+      "agreementScore": 0.041,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-featurecard-inst-5",
+        "comp-featurecard-inst-6",
+        "comp-featurecard-inst-7",
+        "comp-featurecard-inst-8",
+        "comp-featurecard-inst-9",
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-actionbutton-inst-3",
+        "comp-actionbutton-inst-4",
+        "comp-actionbutton-inst-5",
+        "comp-actionbutton-inst-6",
+        "comp-actionbutton-inst-7",
+        "comp-actionbutton-inst-8",
+        "comp-actionbutton-inst-9",
+        "comp-actionbutton-inst-10",
+        "comp-actionbutton-inst-11",
+        "comp-actionbutton-inst-12",
+        "comp-actionbutton-inst-13",
+        "comp-actionbutton-inst-14",
+        "comp-actionbutton-inst-15",
+        "comp-actionbutton-inst-16",
+        "comp-actionbutton-inst-17",
+        "comp-actionbutton-inst-18",
+        "comp-actionbutton-inst-19",
+        "comp-mediacard-inst-1",
+        "comp-mediacard-inst-2",
+        "comp-actionbutton2-inst-1",
+        "comp-actionbutton2-inst-2",
+        "comp-actionbutton2-inst-3",
+        "comp-actionbutton2-inst-4",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-featurecard3-inst-1",
+        "comp-featurecard3-inst-2",
+        "comp-featurecard3-inst-3",
+        "comp-featurecard3-inst-4",
+        "comp-actionbutton3-inst-1",
+        "comp-actionbutton3-inst-2",
+        "comp-actionbutton3-inst-3",
+        "comp-actionbutton3-inst-4",
+        "comp-actionbutton3-inst-5",
+        "comp-actionbutton3-inst-6",
+        "comp-actionbutton3-inst-7",
+        "comp-actionbutton3-inst-8",
+        "comp-actionbutton3-inst-9",
+        "comp-actionbutton3-inst-10",
+        "comp-actionbutton3-inst-11",
+        "comp-actionbutton3-inst-12",
+        "comp-actionbutton3-inst-13",
+        "comp-actionbutton3-inst-14",
+        "comp-actionbutton3-inst-15",
+        "comp-actionbutton3-inst-16",
+        "comp-actionbutton3-inst-17",
+        "comp-actionbutton3-inst-18",
+        "comp-navbar-inst-1",
+        "comp-navbar2-inst-1",
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "section",
+      "rect": {
+        "x": 1160,
+        "y": 768,
+        "width": 264,
+        "height": 116
+      },
+      "domRootNodeIds": [
+        "yn-552"
+      ],
+      "visualBoundaryY": [
+        767,
+        818
+      ],
+      "domBoundaryY": [
+        768,
+        884
+      ],
+      "agreementScore": 0.427,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-actionbutton-inst-7"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.234,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 3200\" width=\"1440\" height=\"3200\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"3200\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"3196\" fill=\"#8b5cf6\" fill-opacity=\"0.08\" stroke=\"#8b5cf6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"136\" height=\"24\" fill=\"#8b5cf6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. hero (stack)</text>\n</g>\n<g>\n  <rect x=\"1164\" y=\"770\" width=\"256\" height=\"112\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"1172\" y=\"778\" width=\"160\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"1180\" y=\"794\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. section (stack)</text>\n</g>\n</svg>"
+}

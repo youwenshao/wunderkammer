@@ -1,0 +1,18 @@
+{
+  "url": "https://winkfold.akoder.xyz/",
+  "host": "winkfold.akoder.xyz",
+  "slug": "winkfold-akoder-xyz",
+  "status": "succeeded",
+  "duration_sec": 15.7,
+  "stats": {
+    "title": "Winkfold — Animated SVG Avatars for React, RSC & the Web",
+    "components": 7,
+    "palette_tokens": 6,
+    "typography_roles": 7,
+    "bands": 6,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

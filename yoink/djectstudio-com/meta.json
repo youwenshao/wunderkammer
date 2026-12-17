@@ -1,0 +1,18 @@
+{
+  "url": "https://djectstudio.com/",
+  "host": "djectstudio.com",
+  "slug": "djectstudio-com",
+  "status": "succeeded",
+  "duration_sec": 17.13,
+  "stats": {
+    "title": "DjectStudio | Framer Templates, Figma UI Kits & Design Assets",
+    "components": 7,
+    "palette_tokens": 12,
+    "typography_roles": 7,
+    "bands": 7,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

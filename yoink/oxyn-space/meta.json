@@ -1,0 +1,18 @@
+{
+  "url": "https://oxyn.space/",
+  "host": "oxyn.space",
+  "slug": "oxyn-space",
+  "status": "succeeded",
+  "duration_sec": 11.48,
+  "stats": {
+    "title": "oxyn: AI Thinking Loaders & Loading Animations for React",
+    "components": 8,
+    "palette_tokens": 0,
+    "typography_roles": 7,
+    "bands": 5,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

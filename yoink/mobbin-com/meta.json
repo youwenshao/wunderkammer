@@ -1,0 +1,18 @@
+{
+  "url": "https://mobbin.com/",
+  "host": "mobbin.com",
+  "slug": "mobbin-com",
+  "status": "succeeded",
+  "duration_sec": 63.19,
+  "stats": {
+    "title": "Mobbin — UI & UX design inspiration for mobile & web apps",
+    "components": 20,
+    "palette_tokens": 8,
+    "typography_roles": 7,
+    "bands": 2,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

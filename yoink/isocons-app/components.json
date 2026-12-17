@@ -1,0 +1,288 @@
+{
+  "components": [
+    {
+      "id": "comp-contentblock1",
+      "name": "ContentBlock1",
+      "semanticCategory": "content-block",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon6",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description6",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon7",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description7",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon8",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description8",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon9",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description9",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon10",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-contentblock2",
+      "name": "ContentBlock2",
+      "semanticCategory": "content-block",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon6",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description6",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon7",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description7",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon8",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description8",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon9",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description9",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon10",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard",
+      "name": "FeatureCard",
+      "semanticCategory": "card",
+      "instanceCount": 189,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton",
+      "name": "ActionButton",
+      "semanticCategory": "action-control",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-83",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(233, 245, 255)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-86",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(189, 206, 219)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "url": "https://theinternetdesigns.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 5104,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "split-content",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 5104
+      },
+      "domRootNodeIds": [
+        "yn-4"
+      ],
+      "visualBoundaryY": [
+        3866,
+        4436
+      ],
+      "domBoundaryY": [
+        0,
+        5104
+      ],
+      "agreementScore": 0.112,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-navbar-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.112,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 5104\" width=\"1440\" height=\"5104\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"5104\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"5100\" fill=\"#06b6d4\" fill-opacity=\"0.08\" stroke=\"#06b6d4\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"232\" height=\"24\" fill=\"#06b6d4\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. split-content (split x2)</text>\n</g>\n</svg>"
+}

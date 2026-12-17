@@ -1,0 +1,58 @@
+{
+  "url": "https://motion-primitives.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 7602,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "hero",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1430,
+        "height": 7602
+      },
+      "domRootNodeIds": [
+        "yn-3"
+      ],
+      "visualBoundaryY": [
+        2186,
+        2824
+      ],
+      "domBoundaryY": [
+        0,
+        7602
+      ],
+      "agreementScore": 0.084,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-mediacard-inst-1",
+        "comp-mediacard-inst-2",
+        "comp-mediacard-inst-3",
+        "comp-mediacard-inst-4",
+        "comp-mediacard-inst-5",
+        "comp-mediacard-inst-6",
+        "comp-mediacard-inst-7",
+        "comp-mediacard-inst-8",
+        "comp-mediacard-inst-9",
+        "comp-mediacard-inst-10",
+        "comp-mediacard-inst-11",
+        "comp-mediacard-inst-12",
+        "comp-mediacard-inst-13",
+        "comp-mediacard-inst-14",
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-actionbutton-inst-3",
+        "comp-navbar-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.084,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 7602\" width=\"1440\" height=\"7602\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"7602\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1422\" height=\"7598\" fill=\"#8b5cf6\" fill-opacity=\"0.08\" stroke=\"#8b5cf6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"136\" height=\"24\" fill=\"#8b5cf6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. hero (stack)</text>\n</g>\n</svg>"
+}

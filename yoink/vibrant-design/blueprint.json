@@ -1,0 +1,141 @@
+{
+  "url": "https://vibrant.design/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 12743,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "split-content",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 45
+      },
+      "domRootNodeIds": [
+        "yn-2"
+      ],
+      "visualBoundaryY": [
+        0,
+        119
+      ],
+      "domBoundaryY": [
+        0,
+        45
+      ],
+      "agreementScore": 0.378,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-navbar-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "pricing",
+      "rect": {
+        "x": 0,
+        "y": 45,
+        "width": 1425,
+        "height": 12698
+      },
+      "domRootNodeIds": [
+        "yn-46"
+      ],
+      "visualBoundaryY": [
+        5651,
+        9303
+      ],
+      "domBoundaryY": [
+        45,
+        12743
+      ],
+      "agreementScore": 0.288,
+      "layoutKind": "nav-bar",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-featurecard2-inst-3",
+        "comp-featurecard2-inst-4",
+        "comp-featurecard2-inst-5",
+        "comp-featurecard2-inst-6",
+        "comp-featurecard2-inst-7",
+        "comp-featurecard2-inst-8",
+        "comp-featurecard2-inst-9",
+        "comp-featurecard2-inst-10",
+        "comp-featurecard2-inst-11",
+        "comp-featurecard2-inst-12",
+        "comp-featurecard2-inst-13",
+        "comp-featurecard2-inst-14",
+        "comp-featurecard2-inst-15",
+        "comp-featurecard2-inst-16",
+        "comp-featurecard2-inst-17",
+        "comp-featurecard2-inst-18",
+        "comp-featurecard2-inst-19",
+        "comp-featurecard2-inst-20",
+        "comp-featurecard2-inst-21",
+        "comp-featurecard2-inst-22",
+        "comp-featurecard2-inst-23",
+        "comp-featurecard2-inst-24",
+        "comp-featurecard2-inst-25",
+        "comp-featurecard2-inst-26",
+        "comp-featurecard2-inst-27",
+        "comp-featurecard2-inst-28",
+        "comp-featurecard2-inst-29",
+        "comp-featurecard2-inst-30",
+        "comp-featurecard2-inst-31",
+        "comp-featurecard2-inst-32",
+        "comp-featurecard2-inst-33",
+        "comp-featurecard2-inst-34",
+        "comp-featurecard2-inst-35",
+        "comp-featurecard2-inst-36",
+        "comp-featurecard2-inst-37",
+        "comp-featurecard2-inst-38",
+        "comp-featurecard2-inst-39",
+        "comp-featurecard3-inst-1",
+        "comp-featurecard3-inst-2",
+        "comp-featurecard3-inst-3",
+        "comp-navbar2-inst-1",
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-3",
+      "index": 2,
+      "role": "feature-grid",
+      "rect": {
+        "x": 1101,
+        "y": 679,
+        "width": 304,
+        "height": 201
+      },
+      "domRootNodeIds": [
+        "yn-4110"
+      ],
+      "visualBoundaryY": [
+        482,
+        900
+      ],
+      "domBoundaryY": [
+        679,
+        880
+      ],
+      "agreementScore": 0.481,
+      "layoutKind": "grid",
+      "columnCount": 3,
+      "componentInstanceIds": [],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.382,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 12743\" width=\"1440\" height=\"12743\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"12743\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1417\" height=\"41\" fill=\"#06b6d4\" fill-opacity=\"0.08\" stroke=\"#06b6d4\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"232\" height=\"24\" fill=\"#06b6d4\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. split-content (split x2)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"47\" width=\"1417\" height=\"12694\" fill=\"#f59e0b\" fill-opacity=\"0.08\" stroke=\"#f59e0b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"55\" width=\"200\" height=\"24\" fill=\"#f59e0b\" rx=\"4\" />\n  <text x=\"20\" y=\"71\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. pricing (nav-bar x2)</text>\n</g>\n<g>\n  <rect x=\"1105\" y=\"681\" width=\"296\" height=\"197\" fill=\"#10b981\" fill-opacity=\"0.08\" stroke=\"#10b981\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"1113\" y=\"689\" width=\"216\" height=\"24\" fill=\"#10b981\" rx=\"4\" />\n  <text x=\"1121\" y=\"705\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">3. feature-grid (grid x3)</text>\n</g>\n</svg>"
+}

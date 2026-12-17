@@ -1,0 +1,18 @@
+{
+  "url": "https://libraries.dev/",
+  "host": "libraries.dev",
+  "slug": "libraries-dev",
+  "status": "succeeded",
+  "duration_sec": 34.17,
+  "stats": {
+    "title": "Libraries.dev: Libraries and models for next-gen UI",
+    "components": 14,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 9,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

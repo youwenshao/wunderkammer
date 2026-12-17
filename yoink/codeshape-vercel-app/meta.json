@@ -1,0 +1,18 @@
+{
+  "url": "https://codeshape.vercel.app/",
+  "host": "codeshape.vercel.app",
+  "slug": "codeshape-vercel-app",
+  "status": "succeeded",
+  "duration_sec": 4.49,
+  "stats": {
+    "title": "codeshape: read prose like code",
+    "components": 7,
+    "palette_tokens": 13,
+    "typography_roles": 7,
+    "bands": 4,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

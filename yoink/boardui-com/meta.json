@@ -1,0 +1,18 @@
+{
+  "url": "https://boardui.com/",
+  "host": "boardui.com",
+  "slug": "boardui-com",
+  "status": "succeeded",
+  "duration_sec": 148.23,
+  "stats": {
+    "title": "BoardUI - React Design System for Dashboards",
+    "components": 80,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 0,
+    "themePolarity": "light"
+  },
+  "attempt": 2,
+  "first_attempt_status": "timeout",
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

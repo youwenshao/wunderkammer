@@ -1,0 +1,1399 @@
+{
+  "components": [
+    {
+      "id": "comp-featurecard",
+      "name": "FeatureCard",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "canvasStage2",
+          "kind": "canvas",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "canvasStage3",
+          "kind": "canvas",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "canvasStage4",
+          "kind": "canvas",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "canvasStage5",
+          "kind": "canvas",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "canvasStage6",
+          "kind": "canvas",
+          "required": true
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "canvasStage7",
+          "kind": "canvas",
+          "required": true
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "canvasStage8",
+          "kind": "canvas",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard2",
+      "name": "FeatureCard2",
+      "semanticCategory": "card",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel3",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel4",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel5",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel6",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel7",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel8",
+          "kind": "action",
+          "required": false
+        },
+        {
+          "name": "actionLabel9",
+          "kind": "action",
+          "required": false
+        },
+        {
+          "name": "actionLabel10",
+          "kind": "action",
+          "required": false
+        },
+        {
+          "name": "actionLabel11",
+          "kind": "action",
+          "required": false
+        },
+        {
+          "name": "actionLabel12",
+          "kind": "action",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-mediacard",
+      "name": "MediaCard",
+      "semanticCategory": "card",
+      "instanceCount": 12,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "media2",
+          "kind": "media",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard3",
+      "name": "FeatureCard3",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel3",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel4",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel5",
+          "kind": "action",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard4",
+      "name": "FeatureCard4",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": false
+        },
+        {
+          "name": "title",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard5",
+      "name": "FeatureCard5",
+      "semanticCategory": "card",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard6",
+      "name": "FeatureCard6",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton",
+      "name": "ActionButton",
+      "semanticCategory": "action-control",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton2",
+      "name": "ActionButton2",
+      "semanticCategory": "action-control",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description2",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard7",
+      "name": "FeatureCard7",
+      "semanticCategory": "card",
+      "instanceCount": 9,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton3",
+      "name": "ActionButton3",
+      "semanticCategory": "action-control",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard8",
+      "name": "FeatureCard8",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard9",
+      "name": "FeatureCard9",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard10",
+      "name": "FeatureCard10",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard11",
+      "name": "FeatureCard11",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard12",
+      "name": "FeatureCard12",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-86",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(0.626 0.11 185.333)",
+              "after": "oklab(0.626 -0.109524 -0.0102238 / 0.9)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-87",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-87",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.142209 0.00136822 -0.00482736)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-mediacard2",
+      "name": "MediaCard2",
+      "semanticCategory": "card",
+      "instanceCount": 10,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard13",
+      "name": "FeatureCard13",
+      "semanticCategory": "card",
+      "instanceCount": 5,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-12",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-12",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.143274 0.00137252 -0.00484219)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-12",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.149285 0.00139682 -0.00492585)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-15",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-15",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.151842 0.00140716 -0.00496144)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-15",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.205129 0.00162256 -0.00570309)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-18",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-18",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.151876 0.0014073 -0.00496192)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-18",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.152253 0.00140882 -0.00496716)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-21",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-21",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.16557 0.00146265 -0.00515251)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-21",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.209509 0.00164026 -0.00576405)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-24",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-24",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.182899 0.0015327 -0.00539369)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-24",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.197944 0.00159351 -0.00560309)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-12",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "2302",
+              "after": "2509"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-15",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "2509",
+              "after": "2635"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-18",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "2635",
+              "after": "2832"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-featurecard14",
+      "name": "FeatureCard14",
+      "semanticCategory": "card",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-mediacard3",
+      "name": "MediaCard3",
+      "semanticCategory": "card",
+      "instanceCount": 10,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton4",
+      "name": "ActionButton4",
+      "semanticCategory": "action-control",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton5",
+      "name": "ActionButton5",
+      "semanticCategory": "action-control",
+      "instanceCount": 5,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-mediacard4",
+      "name": "MediaCard4",
+      "semanticCategory": "card",
+      "instanceCount": 7,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton6",
+      "name": "ActionButton6",
+      "semanticCategory": "action-control",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-navbar",
+      "name": "Navbar",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "actionLabel3",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "actionLabel4",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "actionLabel5",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "actionLabel6",
+          "kind": "action",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-12",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-12",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.143274 0.00137252 -0.00484219)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-12",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.149285 0.00139682 -0.00492585)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-15",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-15",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.151842 0.00140716 -0.00496144)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-15",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.205129 0.00162256 -0.00570309)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-18",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-18",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.151876 0.0014073 -0.00496192)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-18",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.152253 0.00140882 -0.00496716)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-21",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-21",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.16557 0.00146265 -0.00515251)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-21",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.209509 0.00164026 -0.00576405)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-24",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-24",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.182899 0.0015327 -0.00539369)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-24",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.197944 0.00159351 -0.00560309)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-27",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.141 0.00136333 -0.00481054)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-27",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "oklch(1 0 0)",
+              "after": "oklch(0.967 0.001 286.375)"
+            },
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.144262 0.00137652 -0.00485595)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-27",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "oklch(0.141 0.005 285.823)",
+              "after": "oklab(0.162079 0.00144854 -0.00510392)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-12",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "2302",
+              "after": "2509"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-15",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "2509",
+              "after": "2635"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-18",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "2635",
+              "after": "2832"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-canvasstage2",
+      "name": "CanvasStage2",
+      "semanticCategory": "canvas-stage",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-canvasstage3",
+      "name": "CanvasStage3",
+      "semanticCategory": "canvas-stage",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-footer",
+      "name": "Footer",
+      "semanticCategory": "footer-group",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "description5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description6",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        },
+        {
+          "name": "media2",
+          "kind": "media",
+          "required": true
+        },
+        {
+          "name": "media3",
+          "kind": "media",
+          "required": true
+        },
+        {
+          "name": "media4",
+          "kind": "media",
+          "required": true
+        },
+        {
+          "name": "description7",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel3",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel4",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel5",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel6",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel7",
+          "kind": "action",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    }
+  ]
+}

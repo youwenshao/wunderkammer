@@ -1,0 +1,87 @@
+{
+  "url": "https://craftwork.design/advent",
+  "pathname": "/advent",
+  "viewportWidth": 1440,
+  "pageHeight": 5104,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "pricing",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 5092
+      },
+      "domRootNodeIds": [
+        "yn-4"
+      ],
+      "visualBoundaryY": [
+        128,
+        444
+      ],
+      "domBoundaryY": [
+        0,
+        5092
+      ],
+      "agreementScore": 0.062,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-pricingcard-inst-1",
+        "comp-pricingcard-inst-2",
+        "comp-pricingcard2-inst-1",
+        "comp-pricingcard2-inst-2",
+        "comp-pricingcard3-inst-1",
+        "comp-pricingcard3-inst-2",
+        "comp-pricingcard3-inst-3",
+        "comp-pricingcard3-inst-4",
+        "comp-pricingcard3-inst-5",
+        "comp-pricingcard3-inst-6",
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-actionbutton-inst-3",
+        "comp-actionbutton2-inst-1",
+        "comp-actionbutton2-inst-2",
+        "comp-actionbutton2-inst-3",
+        "comp-actionbutton2-inst-4",
+        "comp-actionbutton2-inst-5",
+        "comp-actionbutton2-inst-6",
+        "comp-actionbutton2-inst-7",
+        "comp-actionbutton2-inst-8",
+        "comp-actionbutton2-inst-9",
+        "comp-actionbutton2-inst-10",
+        "comp-actionbutton2-inst-11",
+        "comp-actionbutton2-inst-12",
+        "comp-actionbutton2-inst-13",
+        "comp-actionbutton3-inst-1",
+        "comp-actionbutton3-inst-2",
+        "comp-actionbutton3-inst-3",
+        "comp-actionbutton3-inst-4",
+        "comp-actionbutton3-inst-5",
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-featurecard3-inst-1",
+        "comp-featurecard3-inst-2",
+        "comp-featurecard4-inst-1",
+        "comp-featurecard4-inst-2",
+        "comp-featurecard4-inst-3",
+        "comp-featurecard5-inst-1",
+        "comp-featurecard5-inst-2",
+        "comp-actionbutton4-inst-1",
+        "comp-actionbutton4-inst-2",
+        "comp-actionbutton4-inst-3",
+        "comp-navbar-inst-1",
+        "comp-canvasstage2-inst-1",
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": true
+    }
+  ],
+  "multimodalAgreement": 0.062,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 5104\" width=\"1440\" height=\"5104\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"5104\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"5088\" fill=\"#f59e0b\" fill-opacity=\"0.08\" stroke=\"#f59e0b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"160\" height=\"24\" fill=\"#f59e0b\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. pricing (stack)</text>\n</g>\n</svg>"
+}

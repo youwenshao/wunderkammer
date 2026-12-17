@@ -1,0 +1,18 @@
+{
+  "url": "https://sceneries.ai/",
+  "host": "sceneries.ai",
+  "slug": "sceneries-ai",
+  "status": "succeeded",
+  "duration_sec": 101.56,
+  "stats": {
+    "title": "Sceneries – Curated AI Images & Prompts",
+    "components": 13,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

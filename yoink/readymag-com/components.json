@@ -1,0 +1,692 @@
+{
+  "components": [
+    {
+      "id": "comp-featurecard",
+      "name": "FeatureCard",
+      "semanticCategory": "card",
+      "instanceCount": 16,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard2",
+      "name": "FeatureCard2",
+      "semanticCategory": "card",
+      "instanceCount": 22,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "description",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "description2",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard3",
+      "name": "FeatureCard3",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": false
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-3638",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(0, 0, 0)",
+              "after": "rgba(0, 0, 0, 0.8)"
+            },
+            "borderColor": {
+              "before": "rgb(0, 0, 0)",
+              "after": "rgba(0, 0, 0, 0.8)"
+            },
+            "borderTopColor": {
+              "before": "rgb(0, 0, 0)",
+              "after": "rgba(0, 0, 0, 0.8)"
+            },
+            "outlineColor": {
+              "before": "rgb(0, 0, 0)",
+              "after": "rgba(0, 0, 0, 0.8)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3644",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(255, 255, 255)",
+              "after": "rgba(255, 255, 255, 0.8)"
+            },
+            "borderColor": {
+              "before": "rgb(255, 255, 255)",
+              "after": "rgba(255, 255, 255, 0.8)"
+            },
+            "borderTopColor": {
+              "before": "rgb(255, 255, 255)",
+              "after": "rgba(255, 255, 255, 0.8)"
+            },
+            "outlineColor": {
+              "before": "rgb(255, 255, 255)",
+              "after": "rgba(255, 255, 255, 0.8)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-featurecard4",
+      "name": "FeatureCard4",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard5",
+      "name": "FeatureCard5",
+      "semanticCategory": "card",
+      "instanceCount": 14,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard6",
+      "name": "FeatureCard6",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard7",
+      "name": "FeatureCard7",
+      "semanticCategory": "card",
+      "instanceCount": 34,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-3720",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3725",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3730",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3735",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3740",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3745",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3750",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3755",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3760",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3765",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3770",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3775",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3780",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3785",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3790",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3795",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3800",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-3805",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            },
+            "outlineColor": {
+              "before": "rgba(255, 255, 255, 0.4)",
+              "after": "rgb(255, 89, 0)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-featurecard8",
+      "name": "FeatureCard8",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard9",
+      "name": "FeatureCard9",
+      "semanticCategory": "card",
+      "instanceCount": 12,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard10",
+      "name": "FeatureCard10",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton",
+      "name": "ActionButton",
+      "semanticCategory": "action-control",
+      "instanceCount": 6,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-contentblock12",
+      "name": "ContentBlock12",
+      "semanticCategory": "content-block",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-mediacard",
+      "name": "MediaCard",
+      "semanticCategory": "card",
+      "instanceCount": 7,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard11",
+      "name": "FeatureCard11",
+      "semanticCategory": "card",
+      "instanceCount": 7,
+      "isRepeated": true,
+      "slots": [],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard12",
+      "name": "FeatureCard12",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-canvasstage",
+      "name": "CanvasStage",
+      "semanticCategory": "canvas-stage",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    }
+  ]
+}

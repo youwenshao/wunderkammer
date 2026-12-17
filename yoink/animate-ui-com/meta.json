@@ -1,0 +1,18 @@
+{
+  "url": "https://animate-ui.com/",
+  "host": "animate-ui.com",
+  "slug": "animate-ui-com",
+  "status": "succeeded",
+  "duration_sec": 37.7,
+  "stats": {
+    "title": "Animate UI - Animated primitives for React",
+    "components": 12,
+    "palette_tokens": 0,
+    "typography_roles": 7,
+    "bands": 5,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

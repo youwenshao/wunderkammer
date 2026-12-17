@@ -1,0 +1,29 @@
+{
+  "components": [
+    {
+      "id": "comp-footer",
+      "name": "Footer",
+      "semanticCategory": "footer-group",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description3",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    }
+  ]
+}

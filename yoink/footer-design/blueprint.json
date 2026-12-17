@@ -1,0 +1,75 @@
+{
+  "url": "https://footer.design/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 4366,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "section",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 4366
+      },
+      "domRootNodeIds": [
+        "yn-2"
+      ],
+      "visualBoundaryY": [
+        3903,
+        4366
+      ],
+      "domBoundaryY": [
+        0,
+        4366
+      ],
+      "agreementScore": 0.106,
+      "layoutKind": "nav-bar",
+      "columnCount": 3,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-featurecard-inst-5",
+        "comp-featurecard-inst-6",
+        "comp-featurecard-inst-7",
+        "comp-featurecard-inst-8",
+        "comp-featurecard-inst-9",
+        "comp-featurecard-inst-10",
+        "comp-featurecard-inst-11",
+        "comp-featurecard-inst-12",
+        "comp-featurecard-inst-13",
+        "comp-featurecard-inst-14",
+        "comp-featurecard-inst-15",
+        "comp-featurecard-inst-16",
+        "comp-featurecard-inst-17",
+        "comp-featurecard-inst-18",
+        "comp-featurecard-inst-19",
+        "comp-featurecard-inst-20",
+        "comp-featurecard-inst-21",
+        "comp-featurecard-inst-22",
+        "comp-featurecard-inst-23",
+        "comp-featurecard-inst-24",
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-featurecard2-inst-3",
+        "comp-featurecard2-inst-4",
+        "comp-featurecard2-inst-5",
+        "comp-featurecard2-inst-6",
+        "comp-featurecard2-inst-7",
+        "comp-featurecard2-inst-8",
+        "comp-navbar-inst-1",
+        "comp-footer-inst-1",
+        "comp-footer2-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.106,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 4366\" width=\"1440\" height=\"4366\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"4366\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"4362\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"200\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. section (nav-bar x3)</text>\n</g>\n</svg>"
+}

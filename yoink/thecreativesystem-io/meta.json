@@ -1,0 +1,18 @@
+{
+  "url": "https://thecreativesystem.io/espace/r/hd3k6nx",
+  "host": "thecreativesystem.io",
+  "slug": "thecreativesystem-io",
+  "status": "succeeded",
+  "duration_sec": 4.73,
+  "stats": {
+    "title": "Your resource is ready",
+    "components": 0,
+    "palette_tokens": 5,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

@@ -1,0 +1,518 @@
+{
+  "components": [
+    {
+      "id": "comp-featurecard",
+      "name": "FeatureCard",
+      "semanticCategory": "card",
+      "instanceCount": 13,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard2",
+      "name": "FeatureCard2",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-33",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            },
+            "borderColor": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            },
+            "borderTopColor": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            },
+            "outlineColor": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-34",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            },
+            "borderColor": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            },
+            "borderTopColor": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            },
+            "outlineColor": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-53",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            },
+            "borderColor": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            },
+            "borderTopColor": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            },
+            "outlineColor": {
+              "before": "rgb(180, 180, 180)",
+              "after": "rgb(23, 23, 23)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-53",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "307",
+              "after": "307"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-featurecard3",
+      "name": "FeatureCard3",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard4",
+      "name": "FeatureCard4",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-navbar",
+      "name": "Navbar",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel3",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon6",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-11",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(102, 102, 102)",
+              "after": "rgb(93, 93, 93)"
+            },
+            "borderColor": {
+              "before": "rgb(102, 102, 102)",
+              "after": "rgb(93, 93, 93)"
+            },
+            "borderTopColor": {
+              "before": "rgb(102, 102, 102)",
+              "after": "rgb(93, 93, 93)"
+            },
+            "outlineColor": {
+              "before": "rgb(102, 102, 102)",
+              "after": "rgb(93, 93, 93)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-11",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "rgb(102, 102, 102)",
+              "after": "rgb(93, 93, 93)"
+            },
+            "borderColor": {
+              "before": "rgb(102, 102, 102)",
+              "after": "rgb(93, 93, 93)"
+            },
+            "borderTopColor": {
+              "before": "rgb(102, 102, 102)",
+              "after": "rgb(93, 93, 93)"
+            },
+            "outlineColor": {
+              "before": "rgb(102, 102, 102)",
+              "after": "rgb(93, 93, 93)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-14",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-15",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(23, 23, 23)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-17",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-18",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(23, 23, 23)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-19",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-20",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(23, 23, 23)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-21",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-22",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(23, 23, 23)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-23",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-17",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "307",
+              "after": "307"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-footer",
+      "name": "Footer",
+      "semanticCategory": "footer-group",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-navbar2",
+      "name": "Navbar2",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-216",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "307",
+              "after": "307"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://wedoflow.com/",
+  "host": "wedoflow.com",
+  "slug": "wedoflow-com",
+  "status": "succeeded",
+  "duration_sec": 20.25,
+  "stats": {
+    "title": "Premium Webflow Template Designs | Wedoflow",
+    "components": 7,
+    "palette_tokens": 14,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

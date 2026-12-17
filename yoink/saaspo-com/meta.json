@@ -1,0 +1,18 @@
+{
+  "url": "https://saaspo.com/",
+  "host": "saaspo.com",
+  "slug": "saaspo-com",
+  "status": "succeeded",
+  "duration_sec": 49.32,
+  "stats": {
+    "title": "The best SaaS Web Design Inspiration | Saaspo",
+    "components": 11,
+    "palette_tokens": 4,
+    "typography_roles": 7,
+    "bands": 5,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

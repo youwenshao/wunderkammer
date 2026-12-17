@@ -1,0 +1,286 @@
+{
+  "url": "https://slidshift.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 12080,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "header",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 65
+      },
+      "domRootNodeIds": [
+        "yn-3"
+      ],
+      "visualBoundaryY": [
+        0,
+        65
+      ],
+      "domBoundaryY": [
+        0,
+        65
+      ],
+      "agreementScore": 1,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-featurecard2-inst-1",
+        "comp-navbar-inst-1",
+        "comp-navbar2-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "hero",
+      "rect": {
+        "x": 0,
+        "y": 65,
+        "width": 1440,
+        "height": 306
+      },
+      "domRootNodeIds": [
+        "yn-28"
+      ],
+      "visualBoundaryY": [
+        65,
+        142
+      ],
+      "domBoundaryY": [
+        65,
+        371
+      ],
+      "agreementScore": 0.252,
+      "layoutKind": "grid",
+      "columnCount": 3,
+      "componentInstanceIds": [],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-3",
+      "index": 2,
+      "role": "split-content",
+      "rect": {
+        "x": 0,
+        "y": 371,
+        "width": 1440,
+        "height": 9914
+      },
+      "domRootNodeIds": [
+        "yn-39"
+      ],
+      "visualBoundaryY": [
+        813,
+        1117
+      ],
+      "domBoundaryY": [
+        371,
+        10285
+      ],
+      "agreementScore": 0.031,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-featurecard-inst-5",
+        "comp-featurecard-inst-6",
+        "comp-featurecard-inst-7",
+        "comp-featurecard-inst-8",
+        "comp-featurecard-inst-9",
+        "comp-featurecard-inst-10",
+        "comp-featurecard-inst-11",
+        "comp-featurecard-inst-12",
+        "comp-featurecard-inst-13",
+        "comp-featurecard-inst-14",
+        "comp-featurecard-inst-15",
+        "comp-featurecard-inst-16",
+        "comp-featurecard-inst-17",
+        "comp-featurecard-inst-18",
+        "comp-featurecard-inst-19",
+        "comp-featurecard-inst-20",
+        "comp-featurecard-inst-21",
+        "comp-featurecard-inst-22",
+        "comp-featurecard-inst-23",
+        "comp-featurecard-inst-24",
+        "comp-featurecard-inst-25",
+        "comp-featurecard-inst-26",
+        "comp-featurecard-inst-27",
+        "comp-featurecard-inst-28",
+        "comp-featurecard-inst-29",
+        "comp-featurecard-inst-30",
+        "comp-featurecard-inst-31",
+        "comp-featurecard-inst-32",
+        "comp-featurecard-inst-33",
+        "comp-featurecard-inst-34",
+        "comp-featurecard-inst-35",
+        "comp-featurecard-inst-36",
+        "comp-featurecard-inst-37",
+        "comp-featurecard-inst-38",
+        "comp-featurecard-inst-39",
+        "comp-featurecard-inst-40",
+        "comp-featurecard-inst-41",
+        "comp-featurecard-inst-42",
+        "comp-featurecard-inst-43",
+        "comp-featurecard-inst-44",
+        "comp-featurecard-inst-45",
+        "comp-featurecard-inst-46",
+        "comp-featurecard-inst-47",
+        "comp-featurecard-inst-48",
+        "comp-featurecard2-inst-2",
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-actionbutton-inst-3",
+        "comp-actionbutton-inst-4",
+        "comp-actionbutton-inst-5",
+        "comp-actionbutton-inst-6",
+        "comp-actionbutton-inst-7",
+        "comp-actionbutton-inst-8",
+        "comp-actionbutton-inst-9",
+        "comp-actionbutton-inst-10",
+        "comp-actionbutton-inst-11",
+        "comp-actionbutton-inst-12",
+        "comp-actionbutton-inst-13",
+        "comp-actionbutton-inst-14",
+        "comp-actionbutton-inst-15",
+        "comp-actionbutton-inst-16",
+        "comp-actionbutton-inst-17",
+        "comp-actionbutton-inst-18",
+        "comp-actionbutton-inst-19",
+        "comp-actionbutton-inst-20",
+        "comp-actionbutton-inst-21",
+        "comp-actionbutton-inst-22",
+        "comp-actionbutton-inst-23",
+        "comp-actionbutton-inst-24",
+        "comp-actionbutton-inst-25",
+        "comp-actionbutton-inst-26",
+        "comp-actionbutton-inst-27",
+        "comp-actionbutton-inst-28",
+        "comp-actionbutton-inst-29",
+        "comp-actionbutton-inst-30",
+        "comp-actionbutton-inst-31",
+        "comp-actionbutton-inst-32",
+        "comp-actionbutton-inst-33",
+        "comp-actionbutton-inst-34",
+        "comp-actionbutton-inst-35",
+        "comp-actionbutton-inst-36",
+        "comp-actionbutton-inst-37",
+        "comp-actionbutton-inst-38",
+        "comp-actionbutton-inst-39",
+        "comp-actionbutton-inst-40",
+        "comp-actionbutton-inst-41",
+        "comp-actionbutton-inst-42",
+        "comp-actionbutton-inst-43",
+        "comp-actionbutton-inst-44",
+        "comp-actionbutton-inst-45",
+        "comp-navbar3-inst-1",
+        "comp-navbar4-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-4",
+      "index": 3,
+      "role": "pricing",
+      "rect": {
+        "x": 0,
+        "y": 10285,
+        "width": 1440,
+        "height": 831
+      },
+      "domRootNodeIds": [
+        "yn-1594"
+      ],
+      "visualBoundaryY": [
+        10495,
+        10662
+      ],
+      "domBoundaryY": [
+        10285,
+        11116
+      ],
+      "agreementScore": 0.201,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-contentblock2-inst-1",
+        "comp-contentblock2-inst-2",
+        "comp-actionbutton-inst-46"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-5",
+      "index": 4,
+      "role": "split-content",
+      "rect": {
+        "x": 0,
+        "y": 11116,
+        "width": 1440,
+        "height": 739
+      },
+      "domRootNodeIds": [
+        "yn-1629"
+      ],
+      "visualBoundaryY": [
+        11717,
+        11855
+      ],
+      "domBoundaryY": [
+        11116,
+        11855
+      ],
+      "agreementScore": 0.187,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-contentblock4-inst-1",
+        "comp-contentblock4-inst-2",
+        "comp-contentblock4-inst-3",
+        "comp-contentblock4-inst-4",
+        "comp-contentblock4-inst-5",
+        "comp-contentblock4-inst-6"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-6",
+      "index": 5,
+      "role": "footer",
+      "rect": {
+        "x": 0,
+        "y": 11855,
+        "width": 1440,
+        "height": 225
+      },
+      "domRootNodeIds": [
+        "yn-1656"
+      ],
+      "visualBoundaryY": [
+        11959,
+        12080
+      ],
+      "domBoundaryY": [
+        11855,
+        12080
+      ],
+      "agreementScore": 0.538,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.368,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 12080\" width=\"1440\" height=\"12080\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"12080\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"61\" fill=\"#3b82f6\" fill-opacity=\"0.08\" stroke=\"#3b82f6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"176\" height=\"24\" fill=\"#3b82f6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. header (split x2)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"67\" width=\"1432\" height=\"302\" fill=\"#8b5cf6\" fill-opacity=\"0.08\" stroke=\"#8b5cf6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"75\" width=\"152\" height=\"24\" fill=\"#8b5cf6\" rx=\"4\" />\n  <text x=\"20\" y=\"91\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. hero (grid x3)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"373\" width=\"1432\" height=\"9910\" fill=\"#06b6d4\" fill-opacity=\"0.08\" stroke=\"#06b6d4\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"381\" width=\"232\" height=\"24\" fill=\"#06b6d4\" rx=\"4\" />\n  <text x=\"20\" y=\"397\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">3. split-content (split x2)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"10287\" width=\"1432\" height=\"827\" fill=\"#f59e0b\" fill-opacity=\"0.08\" stroke=\"#f59e0b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10295\" width=\"160\" height=\"24\" fill=\"#f59e0b\" rx=\"4\" />\n  <text x=\"20\" y=\"10311\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">4. pricing (stack)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"11118\" width=\"1432\" height=\"735\" fill=\"#06b6d4\" fill-opacity=\"0.08\" stroke=\"#06b6d4\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"11126\" width=\"232\" height=\"24\" fill=\"#06b6d4\" rx=\"4\" />\n  <text x=\"20\" y=\"11142\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">5. split-content (split x2)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"11857\" width=\"1432\" height=\"221\" fill=\"#64748b\" fill-opacity=\"0.08\" stroke=\"#64748b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"11865\" width=\"152\" height=\"24\" fill=\"#64748b\" rx=\"4\" />\n  <text x=\"20\" y=\"11881\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">6. footer (stack)</text>\n</g>\n</svg>"
+}

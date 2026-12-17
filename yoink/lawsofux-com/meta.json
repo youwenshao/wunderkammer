@@ -1,0 +1,18 @@
+{
+  "url": "https://lawsofux.com/",
+  "host": "lawsofux.com",
+  "slug": "lawsofux-com",
+  "status": "succeeded",
+  "duration_sec": 9.27,
+  "stats": {
+    "title": "Home | Laws of UX",
+    "components": 6,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 4,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

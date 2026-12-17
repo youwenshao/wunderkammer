@@ -1,0 +1,18 @@
+{
+  "url": "https://palakonweb.in/",
+  "host": "palakonweb.in",
+  "slug": "palakonweb-in",
+  "status": "succeeded",
+  "duration_sec": 67.06,
+  "stats": {
+    "title": "Palak Sharma — designer who builds",
+    "components": 17,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

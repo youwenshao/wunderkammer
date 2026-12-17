@@ -1,0 +1,18 @@
+{
+  "url": "https://transitions.dev/",
+  "host": "transitions.dev",
+  "slug": "transitions-dev",
+  "status": "succeeded",
+  "duration_sec": 30.62,
+  "stats": {
+    "title": "Transitions.dev: UI transitions for AI agents",
+    "components": 21,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 10,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://iconsax.io/",
+  "host": "iconsax.io",
+  "slug": "iconsax-io",
+  "status": "succeeded",
+  "duration_sec": 58.71,
+  "stats": {
+    "title": "Iconsax",
+    "components": 26,
+    "palette_tokens": 11,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

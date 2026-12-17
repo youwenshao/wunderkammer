@@ -1,0 +1,18 @@
+{
+  "url": "https://illos.dev/",
+  "host": "illos.dev",
+  "slug": "illos-dev",
+  "status": "succeeded",
+  "duration_sec": 72.43,
+  "stats": {
+    "title": "Illos: animated illustrations for product sites · Illos.dev",
+    "components": 30,
+    "palette_tokens": 13,
+    "typography_roles": 7,
+    "bands": 2,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

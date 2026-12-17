@@ -1,0 +1,403 @@
+{
+  "components": [
+    {
+      "id": "comp-featurecard",
+      "name": "FeatureCard",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-152",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-2126",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-2139",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-2143",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-2147",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-2148",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-2153",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-2154",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-mediacard",
+      "name": "MediaCard",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        },
+        {
+          "name": "media2",
+          "kind": "media",
+          "required": true
+        },
+        {
+          "name": "media3",
+          "kind": "media",
+          "required": true
+        },
+        {
+          "name": "media4",
+          "kind": "media",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard2",
+      "name": "FeatureCard2",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-91",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-118",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-122",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-mediacard2",
+      "name": "MediaCard2",
+      "semanticCategory": "card",
+      "instanceCount": 5,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-44",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgb(255, 255, 255)"
+            },
+            "color": {
+              "before": "rgb(100, 116, 139)",
+              "after": "rgb(2, 6, 23)"
+            },
+            "boxShadow": {
+              "before": "none",
+              "after": "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px"
+            },
+            "outlineColor": {
+              "before": "rgb(100, 116, 139)",
+              "after": "rgb(2, 6, 23)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-48",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgb(255, 255, 255)"
+            },
+            "color": {
+              "before": "rgb(100, 116, 139)",
+              "after": "rgb(2, 6, 23)"
+            },
+            "boxShadow": {
+              "before": "none",
+              "after": "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px"
+            },
+            "outlineColor": {
+              "before": "rgb(100, 116, 139)",
+              "after": "rgb(2, 6, 23)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-52",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgb(255, 255, 255)"
+            },
+            "color": {
+              "before": "rgb(100, 116, 139)",
+              "after": "rgb(2, 6, 23)"
+            },
+            "boxShadow": {
+              "before": "none",
+              "after": "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px"
+            },
+            "outlineColor": {
+              "before": "rgb(100, 116, 139)",
+              "after": "rgb(2, 6, 23)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-56",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgb(255, 255, 255)"
+            },
+            "color": {
+              "before": "rgb(100, 116, 139)",
+              "after": "rgb(2, 6, 23)"
+            },
+            "boxShadow": {
+              "before": "none",
+              "after": "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px"
+            },
+            "outlineColor": {
+              "before": "rgb(100, 116, 139)",
+              "after": "rgb(2, 6, 23)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-featurecard3",
+      "name": "FeatureCard3",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-96",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-127",
+          "pseudoState": "focus",
+          "changes": {
+            "borderColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            },
+            "borderTopColor": {
+              "before": "rgb(203, 213, 225)",
+              "after": "rgb(100, 116, 139)"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

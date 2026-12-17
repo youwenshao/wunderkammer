@@ -1,0 +1,18 @@
+{
+  "url": "https://profiles.gallery/",
+  "host": "profiles.gallery",
+  "slug": "profiles-gallery",
+  "status": "succeeded",
+  "duration_sec": 16.58,
+  "stats": {
+    "title": "profiles.gallery · Startup banners, logos and launch videos",
+    "components": 13,
+    "palette_tokens": 13,
+    "typography_roles": 7,
+    "bands": 2,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

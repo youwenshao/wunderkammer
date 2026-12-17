@@ -1,0 +1,18 @@
+{
+  "url": "https://goo.gle/4AvUoCU",
+  "host": "goo.gle",
+  "slug": "goo-gle",
+  "status": "succeeded",
+  "duration_sec": 44.55,
+  "stats": {
+    "title": "Designing Google for the AI Era - Google Design",
+    "components": 9,
+    "palette_tokens": 6,
+    "typography_roles": 7,
+    "bands": 2,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

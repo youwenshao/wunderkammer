@@ -1,0 +1,66 @@
+{
+  "url": "https://huemint.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 908,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "canvas-showcase",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 904
+      },
+      "domRootNodeIds": [
+        "yn-2"
+      ],
+      "visualBoundaryY": [
+        596,
+        908
+      ],
+      "domBoundaryY": [
+        0,
+        900
+      ],
+      "agreementScore": 0.335,
+      "layoutKind": "canvas",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-canvasstage-inst-1"
+      ],
+      "hasCanvas": true
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "section",
+      "rect": {
+        "x": 120,
+        "y": 350,
+        "width": 550,
+        "height": 301
+      },
+      "domRootNodeIds": [
+        "yn-4"
+      ],
+      "visualBoundaryY": [
+        465,
+        545
+      ],
+      "domBoundaryY": [
+        350,
+        651
+      ],
+      "agreementScore": 0.266,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.301,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 908\" width=\"1440\" height=\"908\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"908\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"900\" fill=\"#6366f1\" fill-opacity=\"0.08\" stroke=\"#6366f1\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"232\" height=\"24\" fill=\"#6366f1\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. canvas-showcase (canvas)</text>\n</g>\n<g>\n  <rect x=\"124\" y=\"352\" width=\"542\" height=\"297\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"132\" y=\"360\" width=\"160\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"140\" y=\"376\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. section (stack)</text>\n</g>\n</svg>"
+}

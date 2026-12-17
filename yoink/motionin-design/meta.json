@@ -1,0 +1,18 @@
+{
+  "url": "https://motionin.design/",
+  "host": "motionin.design",
+  "slug": "motionin-design",
+  "status": "succeeded",
+  "duration_sec": 94.0,
+  "stats": {
+    "title": "Motion — Premium Interactive Web Sections",
+    "components": 13,
+    "palette_tokens": 12,
+    "typography_roles": 7,
+    "bands": 3,
+    "themePolarity": "light"
+  },
+  "attempt": 2,
+  "first_attempt_status": "failed",
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

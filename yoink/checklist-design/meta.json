@@ -1,0 +1,18 @@
+{
+  "url": "https://checklist.design/",
+  "host": "checklist.design",
+  "slug": "checklist-design",
+  "status": "succeeded",
+  "duration_sec": 10.99,
+  "stats": {
+    "title": "Checklist Design — Check every detail, ship better work",
+    "components": 8,
+    "palette_tokens": 12,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

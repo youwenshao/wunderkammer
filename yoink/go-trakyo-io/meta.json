@@ -1,0 +1,18 @@
+{
+  "url": "https://go.trakyo.io/motion-kit",
+  "host": "go.trakyo.io",
+  "slug": "go-trakyo-io",
+  "status": "succeeded",
+  "duration_sec": 12.32,
+  "stats": {
+    "title": "Motion Kit · Make $5,000 motion videos with one prompt",
+    "components": 8,
+    "palette_tokens": 10,
+    "typography_roles": 7,
+    "bands": 9,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

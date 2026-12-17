@@ -1,0 +1,18 @@
+{
+  "url": "https://amirmushich.com/lab/liquid-glass",
+  "host": "amirmushich.com",
+  "slug": "amirmushich-com",
+  "status": "succeeded",
+  "duration_sec": 41.81,
+  "stats": {
+    "title": "Liquid Glass Effect Generator for Photos | Amir Mushich",
+    "components": 5,
+    "palette_tokens": 7,
+    "typography_roles": 7,
+    "bands": 6,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

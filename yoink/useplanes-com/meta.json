@@ -1,0 +1,18 @@
+{
+  "url": "https://useplanes.com/",
+  "host": "useplanes.com",
+  "slug": "useplanes-com",
+  "status": "succeeded",
+  "duration_sec": 111.17,
+  "stats": {
+    "title": "Animated React components for shadcn/ui and Next.js · Planes",
+    "components": 17,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 2,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

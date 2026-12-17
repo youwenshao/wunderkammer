@@ -1,0 +1,18 @@
+{
+  "url": "https://lowkey.so/",
+  "host": "lowkey.so",
+  "slug": "lowkey-so",
+  "status": "succeeded",
+  "duration_sec": 73.92,
+  "stats": {
+    "title": "Lowkey - The best product launch videos",
+    "components": 3,
+    "palette_tokens": 6,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

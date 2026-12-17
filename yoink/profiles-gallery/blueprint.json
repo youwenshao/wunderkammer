@@ -1,0 +1,100 @@
+{
+  "url": "https://profiles.gallery/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 7013,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "header",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 60
+      },
+      "domRootNodeIds": [
+        "yn-5"
+      ],
+      "visualBoundaryY": [
+        0,
+        59
+      ],
+      "domBoundaryY": [
+        0,
+        60
+      ],
+      "agreementScore": 0.983,
+      "layoutKind": "grid",
+      "columnCount": 3,
+      "componentInstanceIds": [
+        "comp-actionbutton3-inst-1",
+        "comp-actionbutton3-inst-2",
+        "comp-navbar-inst-1",
+        "comp-navbar4-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "hero",
+      "rect": {
+        "x": 0,
+        "y": 60,
+        "width": 1425,
+        "height": 6953
+      },
+      "domRootNodeIds": [
+        "yn-58"
+      ],
+      "visualBoundaryY": [
+        6767,
+        7013
+      ],
+      "domBoundaryY": [
+        60,
+        7013
+      ],
+      "agreementScore": 0.035,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-featurecard3-inst-1",
+        "comp-featurecard3-inst-2",
+        "comp-contentblock4-inst-1",
+        "comp-contentblock4-inst-2",
+        "comp-contentblock4-inst-3",
+        "comp-contentblock4-inst-4",
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-actionbutton-inst-3",
+        "comp-actionbutton-inst-4",
+        "comp-actionbutton-inst-5",
+        "comp-actionbutton-inst-6",
+        "comp-actionbutton-inst-7",
+        "comp-actionbutton-inst-8",
+        "comp-actionbutton-inst-9",
+        "comp-actionbutton-inst-10",
+        "comp-actionbutton2-inst-1",
+        "comp-actionbutton2-inst-2",
+        "comp-actionbutton3-inst-3",
+        "comp-contentblock8-inst-1",
+        "comp-contentblock8-inst-2",
+        "comp-footer-inst-1",
+        "comp-navbar2-inst-1",
+        "comp-navbar3-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.509,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 7013\" width=\"1440\" height=\"7013\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"7013\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1417\" height=\"56\" fill=\"#3b82f6\" fill-opacity=\"0.08\" stroke=\"#3b82f6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"168\" height=\"24\" fill=\"#3b82f6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. header (grid x3)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"62\" width=\"1417\" height=\"6949\" fill=\"#8b5cf6\" fill-opacity=\"0.08\" stroke=\"#8b5cf6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"70\" width=\"160\" height=\"24\" fill=\"#8b5cf6\" rx=\"4\" />\n  <text x=\"20\" y=\"86\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. hero (split x2)</text>\n</g>\n</svg>"
+}

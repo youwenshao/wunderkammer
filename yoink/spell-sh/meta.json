@@ -1,0 +1,18 @@
+{
+  "url": "https://spell.sh/",
+  "host": "spell.sh",
+  "slug": "spell-sh",
+  "status": "succeeded",
+  "duration_sec": 25.88,
+  "stats": {
+    "title": "Spell UI",
+    "components": 7,
+    "palette_tokens": 7,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

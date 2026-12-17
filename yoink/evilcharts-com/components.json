@@ -1,0 +1,584 @@
+{
+  "components": [
+    {
+      "id": "comp-pricingcard",
+      "name": "PricingCard",
+      "semanticCategory": "pricing-tier",
+      "instanceCount": 7,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label9",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label10",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label11",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label12",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label13",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label14",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label15",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label16",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label17",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label18",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-pricingcard2",
+      "name": "PricingCard2",
+      "semanticCategory": "pricing-tier",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label9",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label10",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label11",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label12",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label13",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard",
+      "name": "FeatureCard",
+      "semanticCategory": "card",
+      "instanceCount": 5,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label9",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label10",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard2",
+      "name": "FeatureCard2",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard3",
+      "name": "FeatureCard3",
+      "semanticCategory": "card",
+      "instanceCount": 5,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-pricingcard3",
+      "name": "PricingCard3",
+      "semanticCategory": "pricing-tier",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": false
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard4",
+      "name": "FeatureCard4",
+      "semanticCategory": "card",
+      "instanceCount": 37,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard5",
+      "name": "FeatureCard5",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard6",
+      "name": "FeatureCard6",
+      "semanticCategory": "card",
+      "instanceCount": 7,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": false
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard7",
+      "name": "FeatureCard7",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard8",
+      "name": "FeatureCard8",
+      "semanticCategory": "card",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard9",
+      "name": "FeatureCard9",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    }
+  ]
+}

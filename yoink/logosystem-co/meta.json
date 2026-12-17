@@ -1,0 +1,18 @@
+{
+  "url": "https://logosystem.co/",
+  "host": "logosystem.co",
+  "slug": "logosystem-co",
+  "status": "succeeded",
+  "duration_sec": 27.72,
+  "stats": {
+    "title": "Logo Inspiration — 1,600+ Logos & Animated Logos | Logosystem",
+    "components": 12,
+    "palette_tokens": 8,
+    "typography_roles": 7,
+    "bands": 3,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

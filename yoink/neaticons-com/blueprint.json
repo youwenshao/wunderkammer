@@ -1,0 +1,444 @@
+{
+  "url": "https://neaticons.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 7699,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "hero",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      },
+      "domRootNodeIds": [
+        "yn-16"
+      ],
+      "visualBoundaryY": [
+        154,
+        326
+      ],
+      "domBoundaryY": [
+        0,
+        900
+      ],
+      "agreementScore": 0.191,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-featurecard-inst-5",
+        "comp-featurecard-inst-6",
+        "comp-featurecard-inst-7",
+        "comp-featurecard-inst-8",
+        "comp-featurecard-inst-9",
+        "comp-featurecard-inst-10",
+        "comp-featurecard-inst-11",
+        "comp-featurecard-inst-12",
+        "comp-featurecard-inst-13",
+        "comp-featurecard-inst-14",
+        "comp-featurecard4-inst-1",
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-actionbutton-inst-3",
+        "comp-featurecard7-inst-1",
+        "comp-featurecard7-inst-2",
+        "comp-featurecard7-inst-3",
+        "comp-featurecard7-inst-4",
+        "comp-featurecard7-inst-5",
+        "comp-featurecard7-inst-6",
+        "comp-actionbutton2-inst-1",
+        "comp-navbar-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "header",
+      "rect": {
+        "x": 440,
+        "y": 800,
+        "width": 560,
+        "height": 65
+      },
+      "domRootNodeIds": [
+        "yn-3"
+      ],
+      "visualBoundaryY": [
+        803,
+        861
+      ],
+      "domBoundaryY": [
+        797,
+        869
+      ],
+      "agreementScore": 0.806,
+      "layoutKind": "nav-bar",
+      "columnCount": 4,
+      "componentInstanceIds": [
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-actionbutton-inst-3",
+        "comp-actionbutton2-inst-1",
+        "comp-navbar-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-3",
+      "index": 2,
+      "role": "split-content",
+      "rect": {
+        "x": 80,
+        "y": 900,
+        "width": 1280,
+        "height": 900
+      },
+      "domRootNodeIds": [
+        "yn-825"
+      ],
+      "visualBoundaryY": [
+        1545,
+        2011
+      ],
+      "domBoundaryY": [
+        900,
+        1800
+      ],
+      "agreementScore": 0.23,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-15",
+        "comp-featurecard-inst-16",
+        "comp-featurecard3-inst-1",
+        "comp-featurecard3-inst-2",
+        "comp-featurecard3-inst-3",
+        "comp-featurecard3-inst-4",
+        "comp-featurecard3-inst-5",
+        "comp-featurecard3-inst-6",
+        "comp-featurecard5-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-4",
+      "index": 3,
+      "role": "split-content",
+      "rect": {
+        "x": 80,
+        "y": 1800,
+        "width": 1280,
+        "height": 900
+      },
+      "domRootNodeIds": [
+        "yn-855"
+      ],
+      "visualBoundaryY": [
+        2478,
+        2804
+      ],
+      "domBoundaryY": [
+        1800,
+        2700
+      ],
+      "agreementScore": 0.221,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-featurecard5-inst-2",
+        "comp-featurecard7-inst-7",
+        "comp-featurecard7-inst-8",
+        "comp-featurecard7-inst-9",
+        "comp-featurecard7-inst-10",
+        "comp-featurecard7-inst-11",
+        "comp-featurecard7-inst-12",
+        "comp-featurecard7-inst-13",
+        "comp-featurecard7-inst-14",
+        "comp-featurecard7-inst-15",
+        "comp-featurecard7-inst-16",
+        "comp-featurecard7-inst-17",
+        "comp-featurecard7-inst-18",
+        "comp-featurecard7-inst-19",
+        "comp-featurecard7-inst-20",
+        "comp-featurecard7-inst-21",
+        "comp-featurecard7-inst-22",
+        "comp-featurecard7-inst-23",
+        "comp-featurecard7-inst-24",
+        "comp-featurecard7-inst-25",
+        "comp-featurecard7-inst-26",
+        "comp-featurecard7-inst-27",
+        "comp-featurecard7-inst-28",
+        "comp-featurecard7-inst-29",
+        "comp-featurecard7-inst-30",
+        "comp-actionbutton3-inst-1",
+        "comp-actionbutton3-inst-2",
+        "comp-actionbutton3-inst-3",
+        "comp-actionbutton3-inst-4",
+        "comp-actionbutton3-inst-5",
+        "comp-actionbutton3-inst-6"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-5",
+      "index": 4,
+      "role": "split-content",
+      "rect": {
+        "x": 80,
+        "y": 2700,
+        "width": 1280,
+        "height": 1628
+      },
+      "domRootNodeIds": [
+        "yn-925"
+      ],
+      "visualBoundaryY": [
+        3795,
+        4176
+      ],
+      "domBoundaryY": [
+        2700,
+        4328
+      ],
+      "agreementScore": 0.234,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-featurecard2-inst-3",
+        "comp-featurecard2-inst-4",
+        "comp-featurecard2-inst-5",
+        "comp-featurecard2-inst-6",
+        "comp-featurecard2-inst-7",
+        "comp-featurecard2-inst-8",
+        "comp-featurecard2-inst-9",
+        "comp-featurecard2-inst-10",
+        "comp-featurecard2-inst-11",
+        "comp-featurecard2-inst-12",
+        "comp-featurecard2-inst-13",
+        "comp-featurecard2-inst-14",
+        "comp-featurecard2-inst-15",
+        "comp-featurecard2-inst-16",
+        "comp-featurecard2-inst-17",
+        "comp-featurecard2-inst-18",
+        "comp-featurecard2-inst-19",
+        "comp-featurecard2-inst-20",
+        "comp-featurecard2-inst-21",
+        "comp-featurecard2-inst-22",
+        "comp-featurecard2-inst-23",
+        "comp-featurecard2-inst-24",
+        "comp-featurecard2-inst-25",
+        "comp-featurecard2-inst-26",
+        "comp-featurecard2-inst-27",
+        "comp-featurecard2-inst-28",
+        "comp-featurecard2-inst-29",
+        "comp-featurecard2-inst-30",
+        "comp-featurecard2-inst-31",
+        "comp-featurecard2-inst-32",
+        "comp-featurecard2-inst-33",
+        "comp-featurecard2-inst-34",
+        "comp-featurecard2-inst-35",
+        "comp-featurecard2-inst-36",
+        "comp-featurecard2-inst-37",
+        "comp-featurecard2-inst-38",
+        "comp-featurecard2-inst-39",
+        "comp-featurecard2-inst-40",
+        "comp-featurecard2-inst-41",
+        "comp-featurecard2-inst-42",
+        "comp-featurecard2-inst-43",
+        "comp-featurecard2-inst-44",
+        "comp-featurecard2-inst-45",
+        "comp-featurecard2-inst-46",
+        "comp-featurecard2-inst-47",
+        "comp-featurecard2-inst-48",
+        "comp-featurecard2-inst-49",
+        "comp-featurecard2-inst-50",
+        "comp-featurecard2-inst-51",
+        "comp-featurecard2-inst-52",
+        "comp-featurecard2-inst-53",
+        "comp-featurecard2-inst-54",
+        "comp-featurecard2-inst-55",
+        "comp-featurecard2-inst-56",
+        "comp-featurecard2-inst-57",
+        "comp-featurecard2-inst-58",
+        "comp-featurecard2-inst-59",
+        "comp-featurecard2-inst-60",
+        "comp-featurecard2-inst-61",
+        "comp-featurecard2-inst-62",
+        "comp-featurecard6-inst-1",
+        "comp-featurecard6-inst-2",
+        "comp-featurecard6-inst-3",
+        "comp-featurecard6-inst-4",
+        "comp-featurecard6-inst-5",
+        "comp-featurecard6-inst-6",
+        "comp-featurecard6-inst-7",
+        "comp-featurecard6-inst-8",
+        "comp-featurecard6-inst-9",
+        "comp-featurecard6-inst-10",
+        "comp-actionbutton3-inst-7",
+        "comp-actionbutton4-inst-1",
+        "comp-actionbutton4-inst-2",
+        "comp-actionbutton4-inst-3",
+        "comp-actionbutton4-inst-4",
+        "comp-actionbutton4-inst-5",
+        "comp-actionbutton4-inst-6",
+        "comp-actionbutton4-inst-7",
+        "comp-actionbutton4-inst-8",
+        "comp-actionbutton4-inst-9",
+        "comp-actionbutton4-inst-10",
+        "comp-actionbutton4-inst-11",
+        "comp-actionbutton4-inst-12",
+        "comp-actionbutton4-inst-13",
+        "comp-actionbutton4-inst-14",
+        "comp-actionbutton4-inst-15",
+        "comp-actionbutton4-inst-16",
+        "comp-actionbutton4-inst-17",
+        "comp-actionbutton4-inst-18",
+        "comp-actionbutton4-inst-19",
+        "comp-actionbutton4-inst-20",
+        "comp-actionbutton4-inst-21",
+        "comp-actionbutton4-inst-22",
+        "comp-actionbutton4-inst-23",
+        "comp-actionbutton4-inst-24",
+        "comp-actionbutton4-inst-25",
+        "comp-actionbutton4-inst-26",
+        "comp-actionbutton4-inst-27",
+        "comp-actionbutton4-inst-28",
+        "comp-actionbutton4-inst-29",
+        "comp-actionbutton4-inst-30"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-6",
+      "index": 5,
+      "role": "pricing",
+      "rect": {
+        "x": 80,
+        "y": 4328,
+        "width": 1280,
+        "height": 924
+      },
+      "domRootNodeIds": [
+        "yn-1368"
+      ],
+      "visualBoundaryY": [
+        5103,
+        5467
+      ],
+      "domBoundaryY": [
+        4328,
+        5252
+      ],
+      "agreementScore": 0.131,
+      "layoutKind": "grid",
+      "columnCount": 3,
+      "componentInstanceIds": [
+        "comp-pricingcard-inst-1",
+        "comp-pricingcard-inst-2",
+        "comp-pricingcard-inst-3",
+        "comp-featurecard5-inst-3"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-7",
+      "index": 6,
+      "role": "split-content",
+      "rect": {
+        "x": 80,
+        "y": 5252,
+        "width": 1280,
+        "height": 900
+      },
+      "domRootNodeIds": [
+        "yn-1434"
+      ],
+      "visualBoundaryY": [
+        5915,
+        6372
+      ],
+      "domBoundaryY": [
+        5252,
+        6152
+      ],
+      "agreementScore": 0.212,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-featurecard8-inst-1",
+        "comp-featurecard8-inst-2",
+        "comp-featurecard8-inst-3"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-8",
+      "index": 7,
+      "role": "section",
+      "rect": {
+        "x": 80,
+        "y": 6152,
+        "width": 1280,
+        "height": 904
+      },
+      "domRootNodeIds": [
+        "yn-1456"
+      ],
+      "visualBoundaryY": [
+        6831,
+        7059
+      ],
+      "domBoundaryY": [
+        6152,
+        7052
+      ],
+      "agreementScore": 0.244,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard4-inst-2"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-9",
+      "index": 8,
+      "role": "footer",
+      "rect": {
+        "x": 80,
+        "y": 7052,
+        "width": 1280,
+        "height": 647
+      },
+      "domRootNodeIds": [
+        "yn-1463"
+      ],
+      "visualBoundaryY": [
+        7343,
+        7501
+      ],
+      "domBoundaryY": [
+        7052,
+        7699
+      ],
+      "agreementScore": 0.244,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-actionbutton2-inst-2",
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.279,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 7699\" width=\"1440\" height=\"7699\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"7699\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"896\" fill=\"#8b5cf6\" fill-opacity=\"0.08\" stroke=\"#8b5cf6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"136\" height=\"24\" fill=\"#8b5cf6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. hero (stack)</text>\n</g>\n<g>\n  <rect x=\"444\" y=\"802\" width=\"552\" height=\"61\" fill=\"#3b82f6\" fill-opacity=\"0.08\" stroke=\"#3b82f6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"452\" y=\"810\" width=\"192\" height=\"24\" fill=\"#3b82f6\" rx=\"4\" />\n  <text x=\"460\" y=\"826\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. header (nav-bar x4)</text>\n</g>\n<g>\n  <rect x=\"84\" y=\"902\" width=\"1272\" height=\"896\" fill=\"#06b6d4\" fill-opacity=\"0.08\" stroke=\"#06b6d4\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"92\" y=\"910\" width=\"232\" height=\"24\" fill=\"#06b6d4\" rx=\"4\" />\n  <text x=\"100\" y=\"926\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">3. split-content (split x2)</text>\n</g>\n<g>\n  <rect x=\"84\" y=\"1802\" width=\"1272\" height=\"896\" fill=\"#06b6d4\" fill-opacity=\"0.08\" stroke=\"#06b6d4\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"92\" y=\"1810\" width=\"232\" height=\"24\" fill=\"#06b6d4\" rx=\"4\" />\n  <text x=\"100\" y=\"1826\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">4. split-content (split x2)</text>\n</g>\n<g>\n  <rect x=\"84\" y=\"2702\" width=\"1272\" height=\"1624\" fill=\"#06b6d4\" fill-opacity=\"0.08\" stroke=\"#06b6d4\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"92\" y=\"2710\" width=\"232\" height=\"24\" fill=\"#06b6d4\" rx=\"4\" />\n  <text x=\"100\" y=\"2726\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">5. split-content (split x2)</text>\n</g>\n<g>\n  <rect x=\"84\" y=\"4330\" width=\"1272\" height=\"920\" fill=\"#f59e0b\" fill-opacity=\"0.08\" stroke=\"#f59e0b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"92\" y=\"4338\" width=\"176\" height=\"24\" fill=\"#f59e0b\" rx=\"4\" />\n  <text x=\"100\" y=\"4354\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">6. pricing (grid x3)</text>\n</g>\n<g>\n  <rect x=\"84\" y=\"5254\" width=\"1272\" height=\"896\" fill=\"#06b6d4\" fill-opacity=\"0.08\" stroke=\"#06b6d4\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"92\" y=\"5262\" width=\"232\" height=\"24\" fill=\"#06b6d4\" rx=\"4\" />\n  <text x=\"100\" y=\"5278\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">7. split-content (split x2)</text>\n</g>\n<g>\n  <rect x=\"84\" y=\"6154\" width=\"1272\" height=\"900\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"92\" y=\"6162\" width=\"160\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"100\" y=\"6178\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">8. section (stack)</text>\n</g>\n<g>\n  <rect x=\"84\" y=\"7054\" width=\"1272\" height=\"643\" fill=\"#64748b\" fill-opacity=\"0.08\" stroke=\"#64748b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"92\" y=\"7062\" width=\"176\" height=\"24\" fill=\"#64748b\" rx=\"4\" />\n  <text x=\"100\" y=\"7078\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">9. footer (split x2)</text>\n</g>\n</svg>"
+}

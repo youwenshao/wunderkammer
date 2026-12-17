@@ -1,0 +1,89 @@
+{
+  "url": "https://tweakcn.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 6081,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "pricing",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 6081
+      },
+      "domRootNodeIds": [
+        "yn-6"
+      ],
+      "visualBoundaryY": [
+        826,
+        1218
+      ],
+      "domBoundaryY": [
+        0,
+        6081
+      ],
+      "agreementScore": 0.064,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-mediacard-inst-1",
+        "comp-mediacard-inst-2",
+        "comp-mediacard-inst-3",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-featurecard2-inst-3",
+        "comp-featurecard2-inst-4",
+        "comp-featurecard2-inst-5",
+        "comp-featurecard3-inst-1",
+        "comp-featurecard3-inst-2",
+        "comp-featurecard4-inst-1",
+        "comp-featurecard4-inst-2",
+        "comp-featurecard4-inst-3",
+        "comp-featurecard5-inst-1",
+        "comp-featurecard5-inst-2",
+        "comp-featurecard5-inst-3",
+        "comp-featurecard5-inst-4",
+        "comp-featurecard5-inst-5",
+        "comp-featurecard5-inst-6",
+        "comp-featurecard5-inst-7",
+        "comp-featurecard5-inst-8",
+        "comp-featurecard5-inst-9",
+        "comp-featurecard6-inst-1",
+        "comp-featurecard6-inst-2",
+        "comp-featurecard6-inst-3",
+        "comp-featurecard7-inst-1",
+        "comp-featurecard7-inst-2",
+        "comp-featurecard8-inst-1",
+        "comp-featurecard8-inst-2",
+        "comp-featurecard8-inst-3",
+        "comp-featurecard9-inst-1",
+        "comp-featurecard9-inst-2",
+        "comp-featurecard9-inst-3",
+        "comp-featurecard9-inst-4",
+        "comp-featurecard9-inst-5",
+        "comp-featurecard9-inst-6",
+        "comp-featurecard9-inst-7",
+        "comp-featurecard9-inst-8",
+        "comp-featurecard9-inst-9",
+        "comp-featurecard10-inst-1",
+        "comp-featurecard10-inst-2",
+        "comp-featurecard10-inst-3",
+        "comp-featurecard10-inst-4",
+        "comp-contentblock12-inst-1",
+        "comp-contentblock12-inst-2",
+        "comp-navbar-inst-1",
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.064,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 6081\" width=\"1440\" height=\"6081\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"6081\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"6077\" fill=\"#f59e0b\" fill-opacity=\"0.08\" stroke=\"#f59e0b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"160\" height=\"24\" fill=\"#f59e0b\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. pricing (stack)</text>\n</g>\n</svg>"
+}

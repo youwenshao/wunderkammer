@@ -1,0 +1,18 @@
+{
+  "url": "https://horizonx.so/",
+  "host": "horizonx.so",
+  "slug": "horizonx-so",
+  "status": "succeeded",
+  "duration_sec": 111.46,
+  "stats": {
+    "title": "HorizonX | UI Kits, Textures, Shaders & Mockups for Vibe Coders",
+    "components": 31,
+    "palette_tokens": 13,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

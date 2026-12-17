@@ -1,0 +1,18 @@
+{
+  "url": "https://beui.dev/",
+  "host": "beui.dev",
+  "slug": "beui-dev",
+  "status": "succeeded",
+  "duration_sec": 38.85,
+  "stats": {
+    "title": "Animated Components for React, Next.js and React Native · beUI",
+    "components": 36,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 5,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://kobra.systems/",
+  "host": "kobra.systems",
+  "slug": "kobra-systems",
+  "status": "succeeded",
+  "duration_sec": 22.18,
+  "stats": {
+    "title": "Kobra / Motion components for React",
+    "components": 52,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 2,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

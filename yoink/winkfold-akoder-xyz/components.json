@@ -1,0 +1,313 @@
+{
+  "components": [
+    {
+      "id": "comp-contentblock1",
+      "name": "ContentBlock1",
+      "semanticCategory": "content-block",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton",
+      "name": "ActionButton",
+      "semanticCategory": "action-control",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton2",
+      "name": "ActionButton2",
+      "semanticCategory": "action-control",
+      "instanceCount": 36,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "media",
+          "kind": "media",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-canvasstage4",
+      "name": "CanvasStage4",
+      "semanticCategory": "canvas-stage",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-navbar",
+      "name": "Navbar",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-5",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-6",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(37, 35, 36)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-23",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundImage": {
+              "before": "linear-gradient(rgb(255, 255, 255) 0%, rgb(252, 251, 249) 56%, rgb(240, 237, 231) 100%)",
+              "after": "linear-gradient(rgb(255, 255, 255) 0%, rgb(255, 255, 255) 50%, rgb(244, 242, 236) 100%)"
+            },
+            "boxShadow": {
+              "before": "rgba(255, 255, 255, 0.98) 0px 1px 0.5px 0px inset, rgba(37, 35, 36, 0.067) 0px -2px 0px 0px inset, rgba(37, 35, 36, 0.094) 0px 0px 0px 1px, rgba(37, 35, 36, 0.08) 0px 1.5px 2.5px -0.5px, rgba(37, 35, 36, 0.14) 0px 6px 14px -6px",
+              "after": "rgb(255, 255, 255) 0px 1px 0.5px 0px inset, rgba(37, 35, 36, 0.075) 0px -2px 0px 0px inset, rgba(37, 35, 36, 0.125) 0px 0px 0px 1px, rgba(37, 35, 36, 0.1) 0px 3px 5px -1px, rgba(37, 35, 36, 0.18) 0px 10px 20px -8px"
+            },
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-23",
+          "pseudoState": "active",
+          "changes": {
+            "boxShadow": {
+              "before": "rgba(255, 255, 255, 0.98) 0px 1px 0.5px 0px inset, rgba(37, 35, 36, 0.067) 0px -2px 0px 0px inset, rgba(37, 35, 36, 0.094) 0px 0px 0px 1px, rgba(37, 35, 36, 0.08) 0px 1.5px 2.5px -0.5px, rgba(37, 35, 36, 0.14) 0px 6px 14px -6px",
+              "after": "rgba(37, 35, 36, 0.1) 0px 1.5px 2.5px 0px inset, rgba(37, 35, 36, 0.04) 0px -0.5px 0px 0px inset, rgba(37, 35, 36, 0.114) 0px 0px 0px 1px, rgba(37, 35, 36, 0.09) 0px 1px 2px 0px"
+            },
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-24",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(37, 35, 36)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-29",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(37, 35, 36)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-31",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-32",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(107, 103, 99)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-navbar2",
+      "name": "Navbar2",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-113",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgba(252, 251, 249, 0.78)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-canvasstage3",
+      "name": "CanvasStage3",
+      "semanticCategory": "canvas-stage",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    }
+  ]
+}

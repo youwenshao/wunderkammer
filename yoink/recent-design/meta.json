@@ -1,0 +1,18 @@
+{
+  "url": "https://recent.design/",
+  "host": "recent.design",
+  "slug": "recent-design",
+  "status": "succeeded",
+  "duration_sec": 129.96,
+  "stats": {
+    "title": "Recent — Design Inspiration",
+    "components": 9,
+    "palette_tokens": 1,
+    "typography_roles": 7,
+    "bands": 2,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

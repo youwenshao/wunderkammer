@@ -1,0 +1,18 @@
+{
+  "url": "https://slidshift.com/",
+  "host": "slidshift.com",
+  "slug": "slidshift-com",
+  "status": "succeeded",
+  "duration_sec": 32.21,
+  "stats": {
+    "title": "Presentation slides for Figma, PowerPoint, Keynote and AI · Slidshift",
+    "components": 10,
+    "palette_tokens": 8,
+    "typography_roles": 7,
+    "bands": 6,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

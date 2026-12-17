@@ -1,0 +1,110 @@
+{
+  "components": [
+    {
+      "id": "comp-featurecard",
+      "name": "FeatureCard",
+      "semanticCategory": "card",
+      "instanceCount": 49,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard2",
+      "name": "FeatureCard2",
+      "semanticCategory": "card",
+      "instanceCount": 31,
+      "isRepeated": true,
+      "slots": [],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard3",
+      "name": "FeatureCard3",
+      "semanticCategory": "card",
+      "instanceCount": 61,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard4",
+      "name": "FeatureCard4",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton",
+      "name": "ActionButton",
+      "semanticCategory": "action-control",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-158",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgba(0, 0, 0, 0.9)",
+              "after": "rgba(0, 0, 0, 0.91)"
+            },
+            "borderColor": {
+              "before": "rgba(0, 0, 0, 0.9)",
+              "after": "rgba(0, 0, 0, 0.91)"
+            },
+            "borderTopColor": {
+              "before": "rgba(0, 0, 0, 0.9)",
+              "after": "rgba(0, 0, 0, 0.91)"
+            },
+            "opacity": {
+              "before": "0.8",
+              "after": "0.814243"
+            },
+            "outlineColor": {
+              "before": "rgba(0, 0, 0, 0.9)",
+              "after": "rgba(0, 0, 0, 0.91)"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://3d.site.recordmee.com/",
+  "host": "3d.site.recordmee.com",
+  "slug": "3d-site-recordmee-com",
+  "status": "succeeded",
+  "duration_sec": 3.2,
+  "stats": {
+    "title": "Deployment Paused",
+    "components": 0,
+    "palette_tokens": 3,
+    "typography_roles": 7,
+    "bands": 0,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

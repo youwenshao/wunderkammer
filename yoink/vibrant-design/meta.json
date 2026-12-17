@@ -1,0 +1,18 @@
+{
+  "url": "https://vibrant.design/",
+  "host": "vibrant.design",
+  "slug": "vibrant-design",
+  "status": "succeeded",
+  "duration_sec": 26.27,
+  "stats": {
+    "title": "Vibrant Design - Best of the Internet",
+    "components": 6,
+    "palette_tokens": 5,
+    "typography_roles": 7,
+    "bands": 3,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

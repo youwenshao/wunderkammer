@@ -1,0 +1,254 @@
+{
+  "components": [
+    {
+      "id": "comp-contentblock1",
+      "name": "ContentBlock1",
+      "semanticCategory": "content-block",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label9",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label10",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label11",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label12",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label13",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label14",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label15",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label16",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label17",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label18",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label19",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label20",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-contentblock2",
+      "name": "ContentBlock2",
+      "semanticCategory": "content-block",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label9",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label10",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label11",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label12",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label13",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label14",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label15",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label16",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label17",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label18",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label19",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-canvasstage",
+      "name": "CanvasStage",
+      "semanticCategory": "canvas-stage",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-canvasstage2",
+      "name": "CanvasStage2",
+      "semanticCategory": "canvas-stage",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    }
+  ]
+}

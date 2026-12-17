@@ -1,0 +1,71 @@
+{
+  "url": "https://darkmodedesign.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 4868,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "section",
+      "rect": {
+        "x": 0,
+        "y": 88,
+        "width": 1440,
+        "height": 4726
+      },
+      "domRootNodeIds": [
+        "yn-12"
+      ],
+      "visualBoundaryY": [
+        53,
+        4868
+      ],
+      "domBoundaryY": [
+        88,
+        4814
+      ],
+      "agreementScore": 0.982,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-mediacard-inst-1",
+        "comp-mediacard-inst-2",
+        "comp-mediacard-inst-3",
+        "comp-mediacard-inst-4",
+        "comp-mediacard-inst-5",
+        "comp-mediacard-inst-6",
+        "comp-mediacard-inst-7",
+        "comp-mediacard-inst-8",
+        "comp-mediacard-inst-9",
+        "comp-mediacard-inst-10",
+        "comp-mediacard-inst-11",
+        "comp-mediacard-inst-12",
+        "comp-mediacard-inst-13",
+        "comp-mediacard-inst-14",
+        "comp-mediacard-inst-15",
+        "comp-mediacard-inst-16",
+        "comp-mediacard-inst-17",
+        "comp-mediacard-inst-18",
+        "comp-mediacard-inst-19",
+        "comp-mediacard-inst-20",
+        "comp-mediacard-inst-21",
+        "comp-mediacard-inst-22",
+        "comp-mediacard-inst-23",
+        "comp-mediacard-inst-24",
+        "comp-mediacard-inst-25",
+        "comp-mediacard-inst-26",
+        "comp-mediacard-inst-27",
+        "comp-mediacard-inst-28",
+        "comp-mediacard-inst-29",
+        "comp-mediacard-inst-30",
+        "comp-mediacard-inst-31",
+        "comp-mediacard-inst-32",
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.982,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 4868\" width=\"1440\" height=\"4868\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"4868\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"90\" width=\"1432\" height=\"4722\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"98\" width=\"160\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"20\" y=\"114\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. section (stack)</text>\n</g>\n</svg>"
+}

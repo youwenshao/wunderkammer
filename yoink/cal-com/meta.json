@@ -1,0 +1,18 @@
+{
+  "url": "https://cal.com/adeebrq/15min",
+  "host": "cal.com",
+  "slug": "cal-com",
+  "status": "succeeded",
+  "duration_sec": 6.96,
+  "stats": {
+    "title": "15 min meeting | Adeeb | Cal.com",
+    "components": 4,
+    "palette_tokens": 6,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

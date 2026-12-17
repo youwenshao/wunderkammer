@@ -1,0 +1,1450 @@
+{
+  "components": [
+    {
+      "id": "comp-featurecard",
+      "name": "FeatureCard",
+      "semanticCategory": "card",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon6",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon7",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon8",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": false
+        },
+        {
+          "name": "icon9",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon10",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon11",
+          "kind": "icon",
+          "required": false
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-74",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-75",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgba(0, 0, 0, 0.447)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "2.72727px",
+              "after": "4.54545px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-76",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-79",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgba(0, 0, 0, 0.447)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "2.72727px",
+              "after": "4.54545px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-74",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "3382",
+              "after": "3382"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-featurecard2",
+      "name": "FeatureCard2",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon6",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon7",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon8",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon9",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon10",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon11",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon12",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon13",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon14",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon15",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon16",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon17",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-pricingcard",
+      "name": "PricingCard",
+      "semanticCategory": "pricing-tier",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon6",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon7",
+          "kind": "icon",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-contentblock4",
+      "name": "ContentBlock4",
+      "semanticCategory": "content-block",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard3",
+      "name": "FeatureCard3",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "title2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "title3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "title4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard4",
+      "name": "FeatureCard4",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label9",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label10",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard5",
+      "name": "FeatureCard5",
+      "semanticCategory": "card",
+      "instanceCount": 6,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard6",
+      "name": "FeatureCard6",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": false
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard7",
+      "name": "FeatureCard7",
+      "semanticCategory": "card",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-footer",
+      "name": "Footer",
+      "semanticCategory": "footer-group",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel3",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel4",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel5",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel6",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel7",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel8",
+          "kind": "action",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard8",
+      "name": "FeatureCard8",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-contentblock12",
+      "name": "ContentBlock12",
+      "semanticCategory": "content-block",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard9",
+      "name": "FeatureCard9",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard10",
+      "name": "FeatureCard10",
+      "semanticCategory": "card",
+      "instanceCount": 6,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard11",
+      "name": "FeatureCard11",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-actionbutton",
+      "name": "ActionButton",
+      "semanticCategory": "action-control",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-25",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(10, 10, 10)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-39",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-40",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(10, 10, 10)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-actionbutton2",
+      "name": "ActionButton2",
+      "semanticCategory": "action-control",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard12",
+      "name": "FeatureCard12",
+      "semanticCategory": "card",
+      "instanceCount": 4,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard13",
+      "name": "FeatureCard13",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-contentblock20",
+      "name": "ContentBlock20",
+      "semanticCategory": "content-block",
+      "instanceCount": 5,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-contentblock21",
+      "name": "ContentBlock21",
+      "semanticCategory": "content-block",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard14",
+      "name": "FeatureCard14",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-navbar",
+      "name": "Navbar",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel3",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel4",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel5",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon6",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-25",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(10, 10, 10)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-30",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(115, 115, 115)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-35",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-36",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(10, 10, 10)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-37",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-38",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(115, 115, 115)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-39",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-40",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(10, 10, 10)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-42",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-43",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundImage": {
+              "before": "linear-gradient(rgb(50, 49, 55), rgb(32, 30, 37)), linear-gradient(rgb(75, 73, 81), rgb(49, 48, 58), rgb(24, 23, 27))",
+              "after": "linear-gradient(rgb(60, 59, 66), rgb(41, 39, 47)), linear-gradient(rgb(75, 73, 81), rgb(49, 48, 58), rgb(24, 23, 27))"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-43",
+          "pseudoState": "active",
+          "changes": {
+            "transform": {
+              "before": "none",
+              "after": "matrix(1, 0, 0, 1, 0, 0)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-29",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "3382",
+              "after": "3414"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-45",
+          "pseudoState": "expanded",
+          "changes": {
+            "domNodes": {
+              "before": "3382",
+              "after": "3422"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-navbar2",
+      "name": "Navbar2",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-navbar3",
+      "name": "Navbar3",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon6",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon7",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon8",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon9",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon10",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon11",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label9",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-navbar4",
+      "name": "Navbar4",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-footer2",
+      "name": "Footer2",
+      "semanticCategory": "footer-group",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel3",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel4",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel5",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel6",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel7",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel8",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "title2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel9",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel10",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel11",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel12",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel13",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel14",
+          "kind": "action",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    }
+  ]
+}

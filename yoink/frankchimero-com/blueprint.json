@@ -1,0 +1,143 @@
+{
+  "url": "https://frankchimero.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 7665,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "header",
+      "rect": {
+        "x": 80,
+        "y": 0,
+        "width": 1280,
+        "height": 74
+      },
+      "domRootNodeIds": [
+        "yn-2"
+      ],
+      "visualBoundaryY": [
+        0,
+        252
+      ],
+      "domBoundaryY": [
+        0,
+        74
+      ],
+      "agreementScore": 0.294,
+      "layoutKind": "nav-bar",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-navbar-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "section",
+      "rect": {
+        "x": 80,
+        "y": 74,
+        "width": 1280,
+        "height": 7464
+      },
+      "domRootNodeIds": [
+        "yn-10"
+      ],
+      "visualBoundaryY": [
+        646,
+        999
+      ],
+      "domBoundaryY": [
+        74,
+        7538
+      ],
+      "agreementScore": 0.047,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-contentblock1-inst-1",
+        "comp-contentblock1-inst-2",
+        "comp-mediacard-inst-1",
+        "comp-mediacard-inst-2",
+        "comp-mediacard-inst-3",
+        "comp-mediacard-inst-4",
+        "comp-mediacard-inst-5",
+        "comp-mediacard-inst-6",
+        "comp-mediacard-inst-7",
+        "comp-mediacard-inst-8",
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-featurecard-inst-5",
+        "comp-featurecard-inst-6",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-featurecard2-inst-3",
+        "comp-featurecard2-inst-4",
+        "comp-featurecard2-inst-5",
+        "comp-featurecard2-inst-6",
+        "comp-featurecard2-inst-7",
+        "comp-featurecard2-inst-8",
+        "comp-featurecard2-inst-9",
+        "comp-featurecard2-inst-10",
+        "comp-featurecard2-inst-11",
+        "comp-featurecard2-inst-12",
+        "comp-featurecard2-inst-13",
+        "comp-featurecard2-inst-14",
+        "comp-featurecard2-inst-15",
+        "comp-featurecard2-inst-16",
+        "comp-featurecard2-inst-17",
+        "comp-featurecard2-inst-18",
+        "comp-featurecard2-inst-19",
+        "comp-featurecard2-inst-20",
+        "comp-featurecard2-inst-21",
+        "comp-featurecard2-inst-22",
+        "comp-featurecard2-inst-23",
+        "comp-featurecard2-inst-24",
+        "comp-featurecard2-inst-25",
+        "comp-featurecard2-inst-26",
+        "comp-featurecard2-inst-27",
+        "comp-contentblock5-inst-1",
+        "comp-contentblock5-inst-2",
+        "comp-mediacard2-inst-1",
+        "comp-mediacard2-inst-2"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-3",
+      "index": 2,
+      "role": "footer",
+      "rect": {
+        "x": 80,
+        "y": 7586,
+        "width": 1280,
+        "height": 79
+      },
+      "domRootNodeIds": [
+        "yn-314"
+      ],
+      "visualBoundaryY": [
+        7586,
+        7665
+      ],
+      "domBoundaryY": [
+        7586,
+        7665
+      ],
+      "agreementScore": 1,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.447,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 7665\" width=\"1440\" height=\"7665\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"7665\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"84\" y=\"2\" width=\"1272\" height=\"70\" fill=\"#3b82f6\" fill-opacity=\"0.08\" stroke=\"#3b82f6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"92\" y=\"10\" width=\"192\" height=\"24\" fill=\"#3b82f6\" rx=\"4\" />\n  <text x=\"100\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. header (nav-bar x2)</text>\n</g>\n<g>\n  <rect x=\"84\" y=\"76\" width=\"1272\" height=\"7460\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"92\" y=\"84\" width=\"160\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"100\" y=\"100\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. section (stack)</text>\n</g>\n<g>\n  <rect x=\"84\" y=\"7588\" width=\"1272\" height=\"75\" fill=\"#64748b\" fill-opacity=\"0.08\" stroke=\"#64748b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"92\" y=\"7596\" width=\"176\" height=\"24\" fill=\"#64748b\" rx=\"4\" />\n  <text x=\"100\" y=\"7612\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">3. footer (split x2)</text>\n</g>\n</svg>"
+}

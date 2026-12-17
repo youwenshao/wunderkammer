@@ -1,0 +1,18 @@
+{
+  "url": "https://reverseui.com/",
+  "host": "reverseui.com",
+  "slug": "reverseui-com",
+  "status": "succeeded",
+  "duration_sec": 29.22,
+  "stats": {
+    "title": "Reverse UI | Premium Animated UI Components for Modern Apps",
+    "components": 4,
+    "palette_tokens": 11,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

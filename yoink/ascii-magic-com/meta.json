@@ -1,0 +1,18 @@
+{
+  "url": "https://ascii-magic.com/",
+  "host": "ascii-magic.com",
+  "slug": "ascii-magic-com",
+  "status": "succeeded",
+  "duration_sec": 75.99,
+  "stats": {
+    "title": "Free ASCII Art Generator, Image & Video to ASCII | ASCII Magic",
+    "components": 28,
+    "palette_tokens": 7,
+    "typography_roles": 7,
+    "bands": 16,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

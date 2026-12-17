@@ -1,0 +1,18 @@
+{
+  "url": "https://dub.sh/smoothui",
+  "host": "dub.sh",
+  "slug": "dub-sh",
+  "status": "succeeded",
+  "duration_sec": 129.84,
+  "stats": {
+    "title": "designs.here · Good designs. Yours to use.",
+    "components": 80,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 5,
+    "themePolarity": "light"
+  },
+  "attempt": 2,
+  "first_attempt_status": "failed",
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

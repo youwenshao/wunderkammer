@@ -1,0 +1,18 @@
+{
+  "url": "https://shots.so/",
+  "host": "shots.so",
+  "slug": "shots-so",
+  "status": "succeeded",
+  "duration_sec": 23.71,
+  "stats": {
+    "title": "Shots - Create Amazing Mockups",
+    "components": 23,
+    "palette_tokens": 10,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

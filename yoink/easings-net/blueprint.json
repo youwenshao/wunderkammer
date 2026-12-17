@@ -1,0 +1,48 @@
+{
+  "url": "https://easings.net/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 1044,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "hero",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1044
+      },
+      "domRootNodeIds": [
+        "yn-2"
+      ],
+      "visualBoundaryY": [
+        171,
+        276
+      ],
+      "domBoundaryY": [
+        0,
+        1044
+      ],
+      "agreementScore": 0.101,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-featurecard-inst-5",
+        "comp-featurecard-inst-6",
+        "comp-featurecard-inst-7",
+        "comp-featurecard-inst-8",
+        "comp-featurecard-inst-9",
+        "comp-featurecard-inst-10"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.101,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 1044\" width=\"1440\" height=\"1044\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"1044\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"1040\" fill=\"#8b5cf6\" fill-opacity=\"0.08\" stroke=\"#8b5cf6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"136\" height=\"24\" fill=\"#8b5cf6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. hero (stack)</text>\n</g>\n</svg>"
+}

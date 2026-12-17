@@ -1,0 +1,18 @@
+{
+  "url": "https://dialkit.dev/",
+  "host": "dialkit.dev",
+  "slug": "dialkit-dev",
+  "status": "succeeded",
+  "duration_sec": 61.11,
+  "stats": {
+    "title": "DialKit — Tune interfaces in real time",
+    "components": 28,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 4,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

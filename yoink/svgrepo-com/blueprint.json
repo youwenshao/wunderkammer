@@ -1,0 +1,39 @@
+{
+  "url": "https://svgrepo.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 900,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "footer",
+      "rect": {
+        "x": 0,
+        "y": 843,
+        "width": 1440,
+        "height": 57
+      },
+      "domRootNodeIds": [
+        "yn-9"
+      ],
+      "visualBoundaryY": [
+        850,
+        900
+      ],
+      "domBoundaryY": [
+        836,
+        900
+      ],
+      "agreementScore": 0.781,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.781,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 900\" width=\"1440\" height=\"900\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"900\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"845\" width=\"1432\" height=\"53\" fill=\"#64748b\" fill-opacity=\"0.08\" stroke=\"#64748b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"853\" width=\"176\" height=\"24\" fill=\"#64748b\" rx=\"4\" />\n  <text x=\"20\" y=\"869\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. footer (split x2)</text>\n</g>\n</svg>"
+}

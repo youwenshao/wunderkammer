@@ -1,0 +1,113 @@
+{
+  "url": "https://javii.es/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 900,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "canvas-showcase",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      },
+      "domRootNodeIds": [
+        "yn-4"
+      ],
+      "visualBoundaryY": [
+        653,
+        900
+      ],
+      "domBoundaryY": [
+        0,
+        900
+      ],
+      "agreementScore": 0.274,
+      "layoutKind": "canvas",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-contentblock1-inst-1",
+        "comp-contentblock1-inst-2",
+        "comp-contentblock2-inst-1",
+        "comp-contentblock2-inst-2",
+        "comp-contentblock2-inst-3",
+        "comp-canvasstage-inst-1",
+        "comp-canvasstage2-inst-1"
+      ],
+      "hasCanvas": true
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "hero",
+      "rect": {
+        "x": 411,
+        "y": 0,
+        "width": 618,
+        "height": 793
+      },
+      "domRootNodeIds": [
+        "yn-5"
+      ],
+      "visualBoundaryY": [
+        0,
+        166
+      ],
+      "domBoundaryY": [
+        0,
+        793
+      ],
+      "agreementScore": 0.209,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-contentblock1-inst-1",
+        "comp-contentblock1-inst-2",
+        "comp-contentblock2-inst-1",
+        "comp-contentblock2-inst-2",
+        "comp-contentblock2-inst-3"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-3",
+      "index": 2,
+      "role": "canvas-showcase",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      },
+      "domRootNodeIds": [
+        "yn-762"
+      ],
+      "visualBoundaryY": [
+        653,
+        900
+      ],
+      "domBoundaryY": [
+        0,
+        900
+      ],
+      "agreementScore": 0.274,
+      "layoutKind": "canvas",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-contentblock1-inst-1",
+        "comp-contentblock1-inst-2",
+        "comp-contentblock2-inst-1",
+        "comp-contentblock2-inst-2",
+        "comp-contentblock2-inst-3",
+        "comp-canvasstage-inst-1",
+        "comp-canvasstage2-inst-1"
+      ],
+      "hasCanvas": true
+    }
+  ],
+  "multimodalAgreement": 0.252,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 900\" width=\"1440\" height=\"900\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"900\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"896\" fill=\"#6366f1\" fill-opacity=\"0.08\" stroke=\"#6366f1\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"232\" height=\"24\" fill=\"#6366f1\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. canvas-showcase (canvas)</text>\n</g>\n<g>\n  <rect x=\"415\" y=\"2\" width=\"610\" height=\"789\" fill=\"#8b5cf6\" fill-opacity=\"0.08\" stroke=\"#8b5cf6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"423\" y=\"10\" width=\"136\" height=\"24\" fill=\"#8b5cf6\" rx=\"4\" />\n  <text x=\"431\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. hero (stack)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"896\" fill=\"#6366f1\" fill-opacity=\"0.08\" stroke=\"#6366f1\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"232\" height=\"24\" fill=\"#6366f1\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">3. canvas-showcase (canvas)</text>\n</g>\n</svg>"
+}

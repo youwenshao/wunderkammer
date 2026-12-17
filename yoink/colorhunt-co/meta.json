@@ -1,0 +1,18 @@
+{
+  "url": "https://colorhunt.co/",
+  "host": "colorhunt.co",
+  "slug": "colorhunt-co",
+  "status": "succeeded",
+  "duration_sec": 13.02,
+  "stats": {
+    "title": "Color Hunt - Color Palettes for Designers and Artists",
+    "components": 5,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 2,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

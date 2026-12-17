@@ -1,0 +1,18 @@
+{
+  "url": "https://lummi.ai/",
+  "host": "lummi.ai",
+  "slug": "lummi-ai",
+  "status": "succeeded",
+  "duration_sec": 36.65,
+  "stats": {
+    "title": "Lummi — Free AI Stock Images, Illustrations & 3D",
+    "components": 6,
+    "palette_tokens": 10,
+    "typography_roles": 7,
+    "bands": 4,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

@@ -1,0 +1,13 @@
+{
+  "account": "SYWwastooshort",
+  "user_id": "1342241049612312576",
+  "source": "X API v2 getUsersLikedPosts via connected X MCP",
+  "scope": "most recent 980 likes at fetch time (10 pages x 100; last page 80), all posted in 2026",
+  "fetched_likes": 980,
+  "pagination_complete": false,
+  "newest_liked_post_id": "2133322476205789280",
+  "oldest_liked_post_id": "2113133236356628932",
+  "order_in_raw_files": "likes order, most recently liked first",
+  "last_pagination_token": null,
+  "note": "last_pagination_token continues further back in like history if older likes are wanted."
+}

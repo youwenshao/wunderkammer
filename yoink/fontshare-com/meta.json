@@ -1,0 +1,18 @@
+{
+  "url": "https://fontshare.com/",
+  "host": "fontshare.com",
+  "slug": "fontshare-com",
+  "status": "succeeded",
+  "duration_sec": 10.43,
+  "stats": {
+    "title": "Fontshare: Quality Fonts. Free.",
+    "components": 10,
+    "palette_tokens": 5,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

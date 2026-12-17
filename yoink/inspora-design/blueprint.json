@@ -1,0 +1,150 @@
+{
+  "url": "https://inspora.design/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 4731,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "header",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 75
+      },
+      "domRootNodeIds": [
+        "yn-4"
+      ],
+      "visualBoundaryY": [
+        0,
+        58
+      ],
+      "domBoundaryY": [
+        0,
+        75
+      ],
+      "agreementScore": 0.773,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-navbar-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "split-content",
+      "rect": {
+        "x": 0,
+        "y": 75,
+        "width": 1440,
+        "height": 89
+      },
+      "domRootNodeIds": [
+        "yn-43"
+      ],
+      "visualBoundaryY": [
+        107,
+        172
+      ],
+      "domBoundaryY": [
+        75,
+        156
+      ],
+      "agreementScore": 0.505,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-navbar2-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-3",
+      "index": 2,
+      "role": "section",
+      "rect": {
+        "x": 0,
+        "y": 156,
+        "width": 1440,
+        "height": 4575
+      },
+      "domRootNodeIds": [
+        "yn-63"
+      ],
+      "visualBoundaryY": [
+        3854,
+        4160
+      ],
+      "domBoundaryY": [
+        156,
+        4731
+      ],
+      "agreementScore": 0.067,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-featurecard-inst-4",
+        "comp-featurecard-inst-5",
+        "comp-featurecard-inst-6",
+        "comp-featurecard-inst-7",
+        "comp-featurecard-inst-8",
+        "comp-featurecard-inst-9",
+        "comp-featurecard-inst-10",
+        "comp-featurecard-inst-11",
+        "comp-featurecard-inst-12",
+        "comp-featurecard-inst-13",
+        "comp-featurecard-inst-14",
+        "comp-featurecard-inst-15",
+        "comp-featurecard-inst-16",
+        "comp-featurecard-inst-17",
+        "comp-featurecard-inst-18",
+        "comp-featurecard-inst-19",
+        "comp-featurecard-inst-20",
+        "comp-featurecard-inst-21",
+        "comp-featurecard-inst-22",
+        "comp-featurecard-inst-23",
+        "comp-featurecard-inst-24",
+        "comp-featurecard-inst-25",
+        "comp-featurecard-inst-26",
+        "comp-featurecard-inst-27",
+        "comp-featurecard-inst-28",
+        "comp-featurecard-inst-29",
+        "comp-featurecard-inst-30",
+        "comp-featurecard-inst-31",
+        "comp-featurecard-inst-32",
+        "comp-featurecard-inst-33",
+        "comp-featurecard-inst-34",
+        "comp-featurecard-inst-35",
+        "comp-featurecard-inst-36",
+        "comp-featurecard-inst-37",
+        "comp-featurecard-inst-38",
+        "comp-featurecard-inst-39",
+        "comp-featurecard-inst-40",
+        "comp-featurecard-inst-41",
+        "comp-featurecard-inst-42",
+        "comp-featurecard-inst-43",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-featurecard2-inst-3",
+        "comp-featurecard2-inst-4",
+        "comp-featurecard2-inst-5",
+        "comp-featurecard3-inst-1",
+        "comp-featurecard3-inst-2",
+        "comp-featurecard3-inst-3",
+        "comp-featurecard3-inst-4"
+      ],
+      "hasCanvas": true
+    }
+  ],
+  "multimodalAgreement": 0.448,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 4731\" width=\"1440\" height=\"4731\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"4731\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1417\" height=\"71\" fill=\"#3b82f6\" fill-opacity=\"0.08\" stroke=\"#3b82f6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"152\" height=\"24\" fill=\"#3b82f6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. header (stack)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"77\" width=\"1432\" height=\"85\" fill=\"#06b6d4\" fill-opacity=\"0.08\" stroke=\"#06b6d4\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"85\" width=\"232\" height=\"24\" fill=\"#06b6d4\" rx=\"4\" />\n  <text x=\"20\" y=\"101\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. split-content (split x2)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"158\" width=\"1432\" height=\"4571\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"166\" width=\"160\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"20\" y=\"182\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">3. section (stack)</text>\n</g>\n</svg>"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://evilcharts.com/",
+  "host": "evilcharts.com",
+  "slug": "evilcharts-com",
+  "status": "succeeded",
+  "duration_sec": 11.76,
+  "stats": {
+    "title": "Evil Charts — Animated React Chart Components for shadcn/ui",
+    "components": 12,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 2,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

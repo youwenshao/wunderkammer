@@ -1,0 +1,18 @@
+{
+  "url": "https://craftwork.design/advent",
+  "host": "craftwork.design",
+  "slug": "craftwork-design",
+  "status": "succeeded",
+  "duration_sec": 182.06,
+  "stats": {
+    "title": "Advent Calendar 2026: 24 Days of Free Packs and Pro Deals • Craftwork",
+    "components": 15,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 2,
+  "first_attempt_status": "timeout",
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

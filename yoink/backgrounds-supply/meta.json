@@ -1,0 +1,18 @@
+{
+  "url": "https://backgrounds.supply/",
+  "host": "backgrounds.supply",
+  "slug": "backgrounds-supply",
+  "status": "succeeded",
+  "duration_sec": 288.87,
+  "stats": {
+    "title": "Backgrounds Supply | Jaw-Dropping Backgrounds for Your Projects",
+    "components": 30,
+    "palette_tokens": 15,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "dark"
+  },
+  "attempt": 2,
+  "first_attempt_status": "timeout",
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

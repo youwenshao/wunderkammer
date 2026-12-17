@@ -1,0 +1,18 @@
+{
+  "url": "https://affectui.com/",
+  "host": "affectui.com",
+  "slug": "affectui-com",
+  "status": "succeeded",
+  "duration_sec": 42.25,
+  "stats": {
+    "title": "affectUI · Agent-ready React UI for AI products",
+    "components": 27,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

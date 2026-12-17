@@ -1,0 +1,18 @@
+{
+  "url": "https://neaticons.com/",
+  "host": "neaticons.com",
+  "slug": "neaticons-com",
+  "status": "succeeded",
+  "duration_sec": 35.52,
+  "stats": {
+    "title": "Neat Icons: 8,676 icons (1,446 × 6 styles)",
+    "components": 15,
+    "palette_tokens": 4,
+    "typography_roles": 7,
+    "bands": 9,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

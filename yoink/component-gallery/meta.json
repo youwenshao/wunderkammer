@@ -1,0 +1,18 @@
+{
+  "url": "https://component.gallery/",
+  "host": "component.gallery",
+  "slug": "component-gallery",
+  "status": "succeeded",
+  "duration_sec": 5.48,
+  "stats": {
+    "title": "The Component Gallery",
+    "components": 6,
+    "palette_tokens": 6,
+    "typography_roles": 7,
+    "bands": 2,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

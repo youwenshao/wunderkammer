@@ -1,0 +1,192 @@
+{
+  "url": "https://uberdesigner.ai/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 6717,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "header",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 56
+      },
+      "domRootNodeIds": [
+        "yn-14"
+      ],
+      "visualBoundaryY": [
+        0,
+        52
+      ],
+      "domBoundaryY": [
+        0,
+        60
+      ],
+      "agreementScore": 0.867,
+      "layoutKind": "grid",
+      "columnCount": 24,
+      "componentInstanceIds": [
+        "comp-navbar2-inst-1",
+        "comp-navbar2-inst-2",
+        "comp-navbar2-inst-3",
+        "comp-navbar2-inst-4",
+        "comp-navbar3-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "pricing",
+      "rect": {
+        "x": 0,
+        "y": 60,
+        "width": 1440,
+        "height": 6440
+      },
+      "domRootNodeIds": [
+        "yn-225"
+      ],
+      "visualBoundaryY": [
+        6067,
+        6596
+      ],
+      "domBoundaryY": [
+        60,
+        6500
+      ],
+      "agreementScore": 0.066,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-featurecard-inst-3",
+        "comp-contentblock2-inst-1",
+        "comp-contentblock2-inst-2",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-navbar-inst-1",
+        "comp-navbar-inst-2",
+        "comp-mediacard-inst-1",
+        "comp-mediacard-inst-2",
+        "comp-mediacard-inst-3",
+        "comp-mediacard-inst-4",
+        "comp-mediacard-inst-5",
+        "comp-mediacard-inst-6",
+        "comp-mediacard-inst-7",
+        "comp-mediacard-inst-8",
+        "comp-mediacard-inst-9",
+        "comp-mediacard-inst-10",
+        "comp-mediacard-inst-11",
+        "comp-mediacard-inst-12",
+        "comp-contentblock7-inst-1",
+        "comp-contentblock7-inst-2",
+        "comp-mediacard2-inst-1",
+        "comp-mediacard2-inst-2",
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-contentblock10-inst-1",
+        "comp-contentblock10-inst-2",
+        "comp-contentblock10-inst-3",
+        "comp-mediacard3-inst-1",
+        "comp-mediacard3-inst-2",
+        "comp-mediacard3-inst-3",
+        "comp-mediacard3-inst-4",
+        "comp-featurecard3-inst-1",
+        "comp-featurecard3-inst-2",
+        "comp-featurecard3-inst-3",
+        "comp-featurecard3-inst-4",
+        "comp-featurecard3-inst-5",
+        "comp-contentblock13-inst-1",
+        "comp-contentblock13-inst-2",
+        "comp-contentblock13-inst-3",
+        "comp-contentblock13-inst-4",
+        "comp-contentblock13-inst-5",
+        "comp-contentblock13-inst-6",
+        "comp-contentblock13-inst-7",
+        "comp-contentblock13-inst-8",
+        "comp-contentblock14-inst-1",
+        "comp-contentblock14-inst-2",
+        "comp-featurecard4-inst-1",
+        "comp-featurecard4-inst-2",
+        "comp-featurecard4-inst-3",
+        "comp-featurecard4-inst-4",
+        "comp-featurecard5-inst-1",
+        "comp-featurecard5-inst-2",
+        "comp-contentblock17-inst-1",
+        "comp-contentblock17-inst-2",
+        "comp-mediacard4-inst-1",
+        "comp-mediacard4-inst-2",
+        "comp-mediacard4-inst-3",
+        "comp-footer-inst-1",
+        "comp-footer2-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-3",
+      "index": 2,
+      "role": "section",
+      "rect": {
+        "x": 0,
+        "y": 726,
+        "width": 1440,
+        "height": 174
+      },
+      "domRootNodeIds": [
+        "yn-3"
+      ],
+      "visualBoundaryY": [
+        820,
+        872
+      ],
+      "domBoundaryY": [
+        726,
+        900
+      ],
+      "agreementScore": 0.299,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard5-inst-1",
+        "comp-featurecard5-inst-2"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-4",
+      "index": 3,
+      "role": "footer",
+      "rect": {
+        "x": 0,
+        "y": 6596,
+        "width": 1440,
+        "height": 121
+      },
+      "domRootNodeIds": [
+        "yn-786"
+      ],
+      "visualBoundaryY": [
+        6649,
+        6717
+      ],
+      "domBoundaryY": [
+        6596,
+        6717
+      ],
+      "agreementScore": 0.562,
+      "layoutKind": "grid",
+      "columnCount": 24,
+      "componentInstanceIds": [
+        "comp-footer3-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.449,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 6717\" width=\"1440\" height=\"6717\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"6717\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"52\" fill=\"#3b82f6\" fill-opacity=\"0.08\" stroke=\"#3b82f6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"176\" height=\"24\" fill=\"#3b82f6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. header (grid x24)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"62\" width=\"1432\" height=\"6436\" fill=\"#f59e0b\" fill-opacity=\"0.08\" stroke=\"#f59e0b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"70\" width=\"160\" height=\"24\" fill=\"#f59e0b\" rx=\"4\" />\n  <text x=\"20\" y=\"86\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. pricing (stack)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"728\" width=\"1432\" height=\"170\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"736\" width=\"160\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"20\" y=\"752\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">3. section (stack)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"6598\" width=\"1432\" height=\"117\" fill=\"#64748b\" fill-opacity=\"0.08\" stroke=\"#64748b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"6606\" width=\"176\" height=\"24\" fill=\"#64748b\" rx=\"4\" />\n  <text x=\"20\" y=\"6622\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">4. footer (grid x24)</text>\n</g>\n</svg>"
+}

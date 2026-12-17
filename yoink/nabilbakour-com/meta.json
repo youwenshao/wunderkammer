@@ -1,0 +1,18 @@
+{
+  "url": "https://nabilbakour.com/",
+  "host": "nabilbakour.com",
+  "slug": "nabilbakour-com",
+  "status": "succeeded",
+  "duration_sec": 26.22,
+  "stats": {
+    "title": "Nabil Bakour",
+    "components": 5,
+    "palette_tokens": 6,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

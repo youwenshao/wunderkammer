@@ -1,0 +1,178 @@
+{
+  "url": "https://animate-ui.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 4732,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "header",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 80
+      },
+      "domRootNodeIds": [
+        "yn-4"
+      ],
+      "visualBoundaryY": [
+        0,
+        50
+      ],
+      "domBoundaryY": [
+        0,
+        80
+      ],
+      "agreementScore": 0.625,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-featurecard5-inst-1",
+        "comp-navbar-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "hero",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 688
+      },
+      "domRootNodeIds": [
+        "yn-81"
+      ],
+      "visualBoundaryY": [
+        50,
+        257
+      ],
+      "domBoundaryY": [
+        0,
+        688
+      ],
+      "agreementScore": 0.301,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-contentblock3-inst-1",
+        "comp-contentblock3-inst-2",
+        "comp-featurecard5-inst-1",
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-navbar-inst-1"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-3",
+      "index": 2,
+      "role": "section",
+      "rect": {
+        "x": 0,
+        "y": 784,
+        "width": 1425,
+        "height": 2700
+      },
+      "domRootNodeIds": [
+        "yn-164"
+      ],
+      "visualBoundaryY": [
+        851,
+        2527
+      ],
+      "domBoundaryY": [
+        784,
+        3484
+      ],
+      "agreementScore": 0.621,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard3-inst-1",
+        "comp-featurecard3-inst-2",
+        "comp-featurecard4-inst-1",
+        "comp-featurecard4-inst-2",
+        "comp-featurecard4-inst-3",
+        "comp-featurecard5-inst-2"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-4",
+      "index": 3,
+      "role": "section",
+      "rect": {
+        "x": 163,
+        "y": 3612,
+        "width": 1100,
+        "height": 940
+      },
+      "domRootNodeIds": [
+        "yn-399"
+      ],
+      "visualBoundaryY": [
+        4156,
+        4324
+      ],
+      "domBoundaryY": [
+        3612,
+        4552
+      ],
+      "agreementScore": 0.179,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-featurecard-inst-3",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-featurecard2-inst-3",
+        "comp-contentblock8-inst-1",
+        "comp-contentblock8-inst-2",
+        "comp-featurecard6-inst-1",
+        "comp-featurecard6-inst-2",
+        "comp-featurecard6-inst-3",
+        "comp-featurecard7-inst-1",
+        "comp-featurecard7-inst-2"
+      ],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-5",
+      "index": 4,
+      "role": "footer",
+      "rect": {
+        "x": 113,
+        "y": 4648,
+        "width": 1200,
+        "height": 84
+      },
+      "domRootNodeIds": [
+        "yn-534"
+      ],
+      "visualBoundaryY": [
+        4685,
+        4732
+      ],
+      "domBoundaryY": [
+        4648,
+        4732
+      ],
+      "agreementScore": 0.56,
+      "layoutKind": "split",
+      "columnCount": 2,
+      "componentInstanceIds": [
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.457,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 4732\" width=\"1440\" height=\"4732\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"4732\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1417\" height=\"76\" fill=\"#3b82f6\" fill-opacity=\"0.08\" stroke=\"#3b82f6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"176\" height=\"24\" fill=\"#3b82f6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. header (split x2)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"2\" width=\"1417\" height=\"684\" fill=\"#8b5cf6\" fill-opacity=\"0.08\" stroke=\"#8b5cf6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"136\" height=\"24\" fill=\"#8b5cf6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. hero (stack)</text>\n</g>\n<g>\n  <rect x=\"4\" y=\"786\" width=\"1417\" height=\"2696\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"794\" width=\"160\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"20\" y=\"810\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">3. section (stack)</text>\n</g>\n<g>\n  <rect x=\"167\" y=\"3614\" width=\"1092\" height=\"936\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"175\" y=\"3622\" width=\"160\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"183\" y=\"3638\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">4. section (stack)</text>\n</g>\n<g>\n  <rect x=\"117\" y=\"4650\" width=\"1192\" height=\"80\" fill=\"#64748b\" fill-opacity=\"0.08\" stroke=\"#64748b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"125\" y=\"4658\" width=\"176\" height=\"24\" fill=\"#64748b\" rx=\"4\" />\n  <text x=\"133\" y=\"4674\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">5. footer (split x2)</text>\n</g>\n</svg>"
+}

@@ -1,0 +1,785 @@
+{
+  "components": [
+    {
+      "id": "comp-featurecard",
+      "name": "FeatureCard",
+      "semanticCategory": "card",
+      "instanceCount": 10,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-22",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-22",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-24",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-28",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-28",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-30",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-34",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-34",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-36",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-41",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-41",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-43",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-47",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-47",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-49",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-53",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-53",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-55",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-60",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-60",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-62",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-66",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-66",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-68",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-72",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-72",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-74",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-79",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-79",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-81",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-85",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-85",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-87",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-91",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-91",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-93",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-98",
+          "pseudoState": "hover",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-98",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "borderTopColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            },
+            "outlineColor": {
+              "before": "rgb(20, 115, 230)",
+              "after": "rgb(9, 90, 186)"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

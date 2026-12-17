@@ -1,0 +1,18 @@
+{
+  "url": "https://realtimecolors.com/",
+  "host": "realtimecolors.com",
+  "slug": "realtimecolors-com",
+  "status": "succeeded",
+  "duration_sec": 8.54,
+  "stats": {
+    "title": "Realtime Colors",
+    "components": 19,
+    "palette_tokens": 8,
+    "typography_roles": 7,
+    "bands": 12,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

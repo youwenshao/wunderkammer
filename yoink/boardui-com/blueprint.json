@@ -1,0 +1,9 @@
+{
+  "url": "https://boardui.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 17339,
+  "bands": [],
+  "multimodalAgreement": 1,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 17339\" width=\"1440\" height=\"17339\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"17339\" fill=\"#f8fafc\" />\n  \n</svg>"
+}

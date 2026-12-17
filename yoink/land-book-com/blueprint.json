@@ -1,0 +1,66 @@
+{
+  "url": "https://land-book.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 900,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "hero",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 831
+      },
+      "domRootNodeIds": [
+        "yn-2"
+      ],
+      "visualBoundaryY": [
+        368,
+        831
+      ],
+      "domBoundaryY": [
+        0,
+        831
+      ],
+      "agreementScore": 0.557,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [],
+      "hasCanvas": false
+    },
+    {
+      "id": "band-2",
+      "index": 1,
+      "role": "footer",
+      "rect": {
+        "x": 240,
+        "y": 831,
+        "width": 960,
+        "height": 69
+      },
+      "domRootNodeIds": [
+        "yn-22"
+      ],
+      "visualBoundaryY": [
+        831,
+        900
+      ],
+      "domBoundaryY": [
+        831,
+        900
+      ],
+      "agreementScore": 1,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.779,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 900\" width=\"1440\" height=\"900\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"900\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"827\" fill=\"#8b5cf6\" fill-opacity=\"0.08\" stroke=\"#8b5cf6\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"136\" height=\"24\" fill=\"#8b5cf6\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. hero (stack)</text>\n</g>\n<g>\n  <rect x=\"244\" y=\"833\" width=\"952\" height=\"65\" fill=\"#64748b\" fill-opacity=\"0.08\" stroke=\"#64748b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"252\" y=\"841\" width=\"152\" height=\"24\" fill=\"#64748b\" rx=\"4\" />\n  <text x=\"260\" y=\"857\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">2. footer (stack)</text>\n</g>\n</svg>"
+}

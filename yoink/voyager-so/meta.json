@@ -1,0 +1,18 @@
+{
+  "url": "https://voyager.so/",
+  "host": "voyager.so",
+  "slug": "voyager-so",
+  "status": "succeeded",
+  "duration_sec": 199.03,
+  "stats": {
+    "title": "Voyager: the AI studio for video, animation, music and 3D",
+    "components": 14,
+    "palette_tokens": 10,
+    "typography_roles": 7,
+    "bands": 3,
+    "themePolarity": "dark"
+  },
+  "attempt": 2,
+  "first_attempt_status": "timeout",
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

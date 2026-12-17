@@ -1,0 +1,18 @@
+{
+  "url": "https://svgrepo.com/",
+  "host": "svgrepo.com",
+  "slug": "svgrepo-com",
+  "status": "succeeded",
+  "duration_sec": 19.73,
+  "stats": {
+    "title": "Vercel Security Checkpoint",
+    "components": 1,
+    "palette_tokens": 3,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

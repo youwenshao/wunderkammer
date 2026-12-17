@@ -1,0 +1,845 @@
+{
+  "components": [
+    {
+      "id": "comp-featurecard",
+      "name": "FeatureCard",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label9",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label10",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label11",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label12",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label13",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label14",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label15",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label16",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label17",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label18",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label19",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-153",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgb(17, 17, 17)",
+              "after": "rgb(18, 18, 18)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-164",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgba(30, 30, 30, 0.082)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(166, 166, 166)"
+            },
+            "borderColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(166, 166, 166)"
+            },
+            "borderTopColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(166, 166, 166)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(166, 166, 166)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-170",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgba(30, 30, 30, 0.035)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(162, 162, 162)"
+            },
+            "borderColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(162, 162, 162)"
+            },
+            "borderTopColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(162, 162, 162)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(162, 162, 162)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-172",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgba(30, 30, 30, 0.067)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            },
+            "borderColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            },
+            "borderTopColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-174",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgba(30, 30, 30, 0.067)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            },
+            "borderColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            },
+            "borderTopColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-176",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgba(30, 30, 30, 0.13)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(169, 169, 169)"
+            },
+            "borderColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(169, 169, 169)"
+            },
+            "borderTopColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(169, 169, 169)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(169, 169, 169)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-178",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgba(30, 30, 30, 0.13)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(169, 169, 169)"
+            },
+            "borderColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(169, 169, 169)"
+            },
+            "borderTopColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(169, 169, 169)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(169, 169, 169)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-180",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgba(30, 30, 30, 0.098)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(167, 167, 167)"
+            },
+            "borderColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(167, 167, 167)"
+            },
+            "borderTopColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(167, 167, 167)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(167, 167, 167)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-182",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgba(30, 30, 30, 0.047)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(163, 163, 163)"
+            },
+            "borderColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(163, 163, 163)"
+            },
+            "borderTopColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(163, 163, 163)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(163, 163, 163)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-184",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgba(0, 0, 0, 0)",
+              "after": "rgba(30, 30, 30, 0.098)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(167, 167, 167)"
+            },
+            "borderColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(167, 167, 167)"
+            },
+            "borderTopColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(167, 167, 167)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(167, 167, 167)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-featurecard2",
+      "name": "FeatureCard2",
+      "semanticCategory": "card",
+      "instanceCount": 2,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label6",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label7",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label8",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label9",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "name": "label10",
+          "kind": "text",
+          "required": false
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard3",
+      "name": "FeatureCard3",
+      "semanticCategory": "card",
+      "instanceCount": 44,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard4",
+      "name": "FeatureCard4",
+      "semanticCategory": "card",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-featurecard5",
+      "name": "FeatureCard5",
+      "semanticCategory": "card",
+      "instanceCount": 26,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-navbar",
+      "name": "Navbar",
+      "semanticCategory": "navigation",
+      "instanceCount": 3,
+      "isRepeated": true,
+      "slots": [
+        {
+          "name": "title",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-navbar2",
+      "name": "Navbar2",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "label",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label2",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label3",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label4",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "actionLabel",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel2",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "description",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "label5",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "actionLabel3",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel4",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "actionLabel5",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon4",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "actionLabel6",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon5",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "actionLabel7",
+          "kind": "action",
+          "required": true
+        },
+        {
+          "name": "icon6",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon7",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": [
+        {
+          "nodeId": "yn-23",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgb(30, 30, 30)",
+              "after": "rgb(31, 31, 31)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(171, 171, 171)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.06)",
+              "after": "rgba(255, 255, 255, 0.067)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.06)",
+              "after": "rgba(255, 255, 255, 0.067)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(171, 171, 171)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-25",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.06)",
+              "after": "rgba(255, 255, 255, 0.063)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.06)",
+              "after": "rgba(255, 255, 255, 0.063)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-25",
+          "pseudoState": "active",
+          "changes": {
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.06)",
+              "after": "rgba(255, 255, 255, 0.063)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.06)",
+              "after": "rgba(255, 255, 255, 0.063)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-28",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(162, 162, 162)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(162, 162, 162)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-29",
+          "pseudoState": "hover",
+          "changes": {
+            "backgroundImage": {
+              "before": "linear-gradient(135deg, rgba(255, 100, 200, 0.1), rgba(100, 200, 255, 0.1))",
+              "after": "linear-gradient(135deg, rgba(255, 100, 200, 0.2), rgba(100, 200, 255, 0.2))"
+            },
+            "boxShadow": {
+              "before": "rgba(255, 105, 180, 0.38) 0px 0px 9.08895px 2.77224px",
+              "after": "rgba(255, 105, 180, 0.43) 0px 0px 11.1276px 3.2819px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-29",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(255, 150, 220)",
+              "after": "rgb(255, 151, 220)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 150, 220, 0.3)",
+              "after": "rgba(255, 150, 220, 0.306)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 150, 220, 0.3)",
+              "after": "rgba(255, 150, 220, 0.306)"
+            },
+            "boxShadow": {
+              "before": "rgba(255, 105, 180, 0.38) 0px 0px 9.08895px 2.77224px",
+              "after": "rgba(255, 105, 180, 0.49) 0px 0px 13.5496px 3.88741px"
+            },
+            "outlineColor": {
+              "before": "rgb(255, 150, 220)",
+              "after": "rgb(255, 151, 220)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-29",
+          "pseudoState": "active",
+          "changes": {
+            "boxShadow": {
+              "before": "rgba(255, 105, 180, 0.38) 0px 0px 9.08895px 2.77224px",
+              "after": "rgba(255, 105, 180, 0.5) 0px 0px 13.9959px 3.99896px"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-33",
+          "pseudoState": "focus",
+          "changes": {
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.06)",
+              "after": "rgba(255, 255, 255, 0.063)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.06)",
+              "after": "rgba(255, 255, 255, 0.063)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(165, 165, 165)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-87",
+          "pseudoState": "focus",
+          "changes": {
+            "backgroundColor": {
+              "before": "rgb(30, 30, 30)",
+              "after": "rgb(36, 36, 36)"
+            },
+            "color": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(225, 225, 225)"
+            },
+            "borderColor": {
+              "before": "rgba(255, 255, 255, 0.06)",
+              "after": "rgba(255, 255, 255, 0.114)"
+            },
+            "borderTopColor": {
+              "before": "rgba(255, 255, 255, 0.06)",
+              "after": "rgba(255, 255, 255, 0.114)"
+            },
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(225, 225, 225)"
+            }
+          }
+        },
+        {
+          "nodeId": "yn-88",
+          "pseudoState": "focus",
+          "changes": {
+            "outlineColor": {
+              "before": "rgb(160, 160, 160)",
+              "after": "rgb(16, 16, 16)"
+            },
+            "outlineWidth": {
+              "before": "3px",
+              "after": "5px"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "comp-canvasstage2",
+      "name": "CanvasStage2",
+      "semanticCategory": "canvas-stage",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "canvasStage",
+          "kind": "canvas",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-navbar3",
+      "name": "Navbar3",
+      "semanticCategory": "navigation",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [
+        {
+          "name": "icon",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon2",
+          "kind": "icon",
+          "required": true
+        },
+        {
+          "name": "icon3",
+          "kind": "icon",
+          "required": true
+        }
+      ],
+      "interactionStates": []
+    },
+    {
+      "id": "comp-footer",
+      "name": "Footer",
+      "semanticCategory": "footer-group",
+      "instanceCount": 1,
+      "isRepeated": false,
+      "slots": [],
+      "interactionStates": []
+    }
+  ]
+}

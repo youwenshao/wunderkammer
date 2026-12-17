@@ -1,0 +1,55 @@
+{
+  "url": "https://nabilbakour.com/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 900,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "section",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 900
+      },
+      "domRootNodeIds": [
+        "yn-3"
+      ],
+      "visualBoundaryY": [
+        0,
+        900
+      ],
+      "domBoundaryY": [
+        0,
+        900
+      ],
+      "agreementScore": 1,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-mediacard-inst-1",
+        "comp-mediacard-inst-2",
+        "comp-mediacard-inst-3",
+        "comp-mediacard-inst-4",
+        "comp-mediacard-inst-5",
+        "comp-mediacard-inst-6",
+        "comp-mediacard-inst-7",
+        "comp-mediacard2-inst-1",
+        "comp-mediacard2-inst-2",
+        "comp-mediacard2-inst-3",
+        "comp-mediacard2-inst-4",
+        "comp-mediacard2-inst-5",
+        "comp-mediacard2-inst-6",
+        "comp-mediacard2-inst-7",
+        "comp-navbar-inst-1",
+        "comp-navbar2-inst-1",
+        "comp-navbar3-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 1,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 900\" width=\"1440\" height=\"900\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"900\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1417\" height=\"896\" fill=\"#94a3b8\" fill-opacity=\"0.08\" stroke=\"#94a3b8\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"160\" height=\"24\" fill=\"#94a3b8\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. section (stack)</text>\n</g>\n</svg>"
+}

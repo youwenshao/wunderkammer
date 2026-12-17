@@ -1,0 +1,18 @@
+{
+  "url": "https://toolcraft.sh/",
+  "host": "toolcraft.sh",
+  "slug": "toolcraft-sh",
+  "status": "succeeded",
+  "duration_sec": 21.8,
+  "stats": {
+    "title": "Toolcraft – Build your own design apps with AI.",
+    "components": 25,
+    "palette_tokens": 16,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

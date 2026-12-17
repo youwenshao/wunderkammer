@@ -1,0 +1,18 @@
+{
+  "url": "https://magicui.design/",
+  "host": "magicui.design",
+  "slug": "magicui-design",
+  "status": "succeeded",
+  "duration_sec": 22.0,
+  "stats": {
+    "title": "Magic UI",
+    "components": 6,
+    "palette_tokens": 2,
+    "typography_roles": 7,
+    "bands": 8,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://uizze.com/",
+  "host": "uizze.com",
+  "slug": "uizze-com",
+  "status": "succeeded",
+  "duration_sec": 8.76,
+  "stats": {
+    "title": "Uizze: UI taste for AI agents",
+    "components": 8,
+    "palette_tokens": 7,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

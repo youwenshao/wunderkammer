@@ -1,0 +1,18 @@
+{
+  "url": "https://inspicado.com/",
+  "host": "inspicado.com",
+  "slug": "inspicado-com",
+  "status": "succeeded",
+  "duration_sec": 22.23,
+  "stats": {
+    "title": "we’ll be back · inspicado",
+    "components": 3,
+    "palette_tokens": 4,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

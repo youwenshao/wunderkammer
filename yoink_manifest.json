@@ -1,0 +1,3874 @@
+[
+  {
+    "url": "https://21st.dev/",
+    "host": "21st.dev",
+    "slug": "21st-dev",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "timeout",
+    "error": "timeout after 150s",
+    "duration_sec": 150.2,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "retry": {
+      "status": "timeout",
+      "error": "timeout after 420s",
+      "duration_sec": 420.14
+    },
+    "resource_slug": "21st-dev",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://3d.site.recordmee.com/",
+    "host": "3d.site.recordmee.com",
+    "slug": "3d-site-recordmee-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 3.2,
+    "artifacts": {
+      "tokens": "yoink/3d-site-recordmee-com/tokens.json",
+      "components": "yoink/3d-site-recordmee-com/components.json",
+      "blueprint": "yoink/3d-site-recordmee-com/blueprint.json",
+      "desktop": "yoink/3d-site-recordmee-com/desktop.png"
+    },
+    "stats": {
+      "title": "Deployment Paused",
+      "components": 0,
+      "palette_tokens": 3,
+      "typography_roles": 7,
+      "bands": 0,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "3d-site-recordmee-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://60fps.design/",
+    "host": "60fps.design",
+    "slug": "60fps-design",
+    "ref_count": 5,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 201.19,
+    "artifacts": {
+      "tokens": "yoink/60fps-design/tokens.json",
+      "components": "yoink/60fps-design/components.json",
+      "blueprint": "yoink/60fps-design/blueprint.json",
+      "desktop": "yoink/60fps-design/desktop.png"
+    },
+    "stats": {
+      "title": "60fps: UI animations from the best iOS apps",
+      "components": 8,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "60fps-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://8bitcn.com/",
+    "host": "8bitcn.com",
+    "slug": "8bitcn-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 11.96,
+    "artifacts": {
+      "tokens": "yoink/8bitcn-com/tokens.json",
+      "components": "yoink/8bitcn-com/components.json",
+      "blueprint": "yoink/8bitcn-com/blueprint.json",
+      "desktop": "yoink/8bitcn-com/desktop.png"
+    },
+    "stats": {
+      "title": "Retro UI library - 8bitcn/ui",
+      "components": 23,
+      "palette_tokens": 2,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "8bitcn-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://affectui.com/",
+    "host": "affectui.com",
+    "slug": "affectui-com",
+    "ref_count": 6,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 42.25,
+    "artifacts": {
+      "tokens": "yoink/affectui-com/tokens.json",
+      "components": "yoink/affectui-com/components.json",
+      "blueprint": "yoink/affectui-com/blueprint.json",
+      "desktop": "yoink/affectui-com/desktop.png"
+    },
+    "stats": {
+      "title": "affectUI · Agent-ready React UI for AI products",
+      "components": 27,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "affectui-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://aligncanvas.com/",
+    "host": "aligncanvas.com",
+    "slug": "aligncanvas-com",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "timeout",
+    "error": "timeout after 150s",
+    "duration_sec": 150.15,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "retry": {
+      "status": "timeout",
+      "error": "timeout after 420s",
+      "duration_sec": 420.14
+    },
+    "resource_slug": "aligncanvas-com",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://amirmushich.com/lab/liquid-glass",
+    "host": "amirmushich.com",
+    "slug": "amirmushich-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 41.81,
+    "artifacts": {
+      "tokens": "yoink/amirmushich-com/tokens.json",
+      "components": "yoink/amirmushich-com/components.json",
+      "blueprint": "yoink/amirmushich-com/blueprint.json",
+      "desktop": "yoink/amirmushich-com/desktop.png"
+    },
+    "stats": {
+      "title": "Liquid Glass Effect Generator for Photos | Amir Mushich",
+      "components": 5,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 6,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "amirmushich-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://animate-ui.com/",
+    "host": "animate-ui.com",
+    "slug": "animate-ui-com",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 37.7,
+    "artifacts": {
+      "tokens": "yoink/animate-ui-com/tokens.json",
+      "components": "yoink/animate-ui-com/components.json",
+      "blueprint": "yoink/animate-ui-com/blueprint.json",
+      "desktop": "yoink/animate-ui-com/desktop.png"
+    },
+    "stats": {
+      "title": "Animate UI - Animated primitives for React",
+      "components": 12,
+      "palette_tokens": 0,
+      "typography_roles": 7,
+      "bands": 5,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "animate-ui-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://animista.net/",
+    "host": "animista.net",
+    "slug": "animista-net",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 12.58,
+    "artifacts": {
+      "tokens": "yoink/animista-net/tokens.json",
+      "components": "yoink/animista-net/components.json",
+      "blueprint": "yoink/animista-net/blueprint.json",
+      "desktop": "yoink/animista-net/desktop.png"
+    },
+    "stats": {
+      "title": "Animista - On-Demand CSS Animations Library",
+      "components": 12,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 9,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "animista-net",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://ascii-magic.com/",
+    "host": "ascii-magic.com",
+    "slug": "ascii-magic-com",
+    "ref_count": 5,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 75.99,
+    "artifacts": {
+      "tokens": "yoink/ascii-magic-com/tokens.json",
+      "components": "yoink/ascii-magic-com/components.json",
+      "blueprint": "yoink/ascii-magic-com/blueprint.json",
+      "desktop": "yoink/ascii-magic-com/desktop.png"
+    },
+    "stats": {
+      "title": "Free ASCII Art Generator, Image & Video to ASCII | ASCII Magic",
+      "components": 28,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 16,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "ascii-magic-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://backgrounds.supply/",
+    "host": "backgrounds.supply",
+    "slug": "backgrounds-supply",
+    "ref_count": 3,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 288.87,
+    "artifacts": {
+      "tokens": "yoink/backgrounds-supply/tokens.json",
+      "components": "yoink/backgrounds-supply/components.json",
+      "blueprint": "yoink/backgrounds-supply/blueprint.json",
+      "desktop": "yoink/backgrounds-supply/desktop.png"
+    },
+    "stats": {
+      "title": "Backgrounds Supply | Jaw-Dropping Backgrounds for Your Projects",
+      "components": 30,
+      "palette_tokens": 15,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 2,
+    "first_attempt_status": "timeout",
+    "first_attempt_error": "timeout after 150s",
+    "resource_slug": "backgrounds-supply",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://bencho.dev/",
+    "host": "bencho.dev",
+    "slug": "bencho-dev",
+    "ref_count": 7,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 116.76,
+    "artifacts": {
+      "tokens": "yoink/bencho-dev/tokens.json",
+      "components": "yoink/bencho-dev/components.json",
+      "blueprint": "yoink/bencho-dev/blueprint.json",
+      "desktop": "yoink/bencho-dev/desktop.png"
+    },
+    "stats": {
+      "title": "Interactive UI Components for React | Bencho",
+      "components": 33,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "bencho-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://beui.dev/",
+    "host": "beui.dev",
+    "slug": "beui-dev",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 38.85,
+    "artifacts": {
+      "tokens": "yoink/beui-dev/tokens.json",
+      "components": "yoink/beui-dev/components.json",
+      "blueprint": "yoink/beui-dev/blueprint.json",
+      "desktop": "yoink/beui-dev/desktop.png"
+    },
+    "stats": {
+      "title": "Animated Components for React, Next.js and React Native · beUI",
+      "components": 36,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 5,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "beui-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://blobmaker.app/",
+    "host": "blobmaker.app",
+    "slug": "blobmaker-app",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "failed",
+    "error": "capture failed: ECTION_CLOSED at https://blobmaker.app/\nCall log:\n  - navigating to \"https://blobmaker.app/\", waiting until \"domcontentloaded\"\n\n    at captureSingleBreakpoint (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:67:20)\n    at async capturePage (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:136:25)\n    at async crawlSite (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:176:33)\n    at async Command.<anonymous> (/workspace/x-uiux-curation/tools/yoink/dist/cli.js:60:25)\n    at async Command.parseAsync (/workspace/x-uiux-curation/tools/yoink/node_modules/.pnpm/commander@13.1.0/node_modules/commander/lib/command.js:1104:5) {\n  log: [\n    '  - navigating to \"https://blobmaker.app/\", waiting until \"domcontentloaded\"'\n  ],\n  name: 'Error'\n}\n",
+    "duration_sec": 16.88,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "retry": {
+      "status": "failed",
+      "error": "capture failed: ECTION_CLOSED at https://blobmaker.app/\nCall log:\n  - navigating to \"https://blobmaker.app/\", waiting until \"domcontentloaded\"\n\n    at captureSingleBreakpoint (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:67:20)\n    at async capturePage (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:136:25)\n    at async crawlSite (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:176:33)\n    at async Command.<anonymous> (/workspace/x-uiux-curation/tools/yoink/dist/cli.js:60:25)\n    at async Command.parseAsync (/workspace/x-uiux-curation/tools/yoink/node_modules/.pnpm/commander@13.1.0/node_modules/commander/lib/command.js:1104:5) {\n  log: [\n    '  - navigating to \"https://blobmaker.app/\", waiting until \"domcontentloaded\"'\n  ],\n  name: 'Error'\n}\n",
+      "duration_sec": 17.04
+    },
+    "resource_slug": "blobmaker-app",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://boardui.com/",
+    "host": "boardui.com",
+    "slug": "boardui-com",
+    "ref_count": 4,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 148.23,
+    "artifacts": {
+      "tokens": "yoink/boardui-com/tokens.json",
+      "components": "yoink/boardui-com/components.json",
+      "blueprint": "yoink/boardui-com/blueprint.json",
+      "desktop": "yoink/boardui-com/desktop.png"
+    },
+    "stats": {
+      "title": "BoardUI - React Design System for Dashboards",
+      "components": 80,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 0,
+      "themePolarity": "light"
+    },
+    "attempt": 2,
+    "first_attempt_status": "timeout",
+    "first_attempt_error": "timeout after 150s",
+    "resource_slug": "boardui-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://cal.com/adeebrq/15min",
+    "host": "cal.com",
+    "slug": "cal-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 6.96,
+    "artifacts": {
+      "tokens": "yoink/cal-com/tokens.json",
+      "components": "yoink/cal-com/components.json",
+      "blueprint": "yoink/cal-com/blueprint.json",
+      "desktop": "yoink/cal-com/desktop.png"
+    },
+    "stats": {
+      "title": "15 min meeting | Adeeb | Cal.com",
+      "components": 4,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "cal-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://checklist.design/",
+    "host": "checklist.design",
+    "slug": "checklist-design",
+    "ref_count": 3,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 10.99,
+    "artifacts": {
+      "tokens": "yoink/checklist-design/tokens.json",
+      "components": "yoink/checklist-design/components.json",
+      "blueprint": "yoink/checklist-design/blueprint.json",
+      "desktop": "yoink/checklist-design/desktop.png"
+    },
+    "stats": {
+      "title": "Checklist Design — Check every detail, ship better work",
+      "components": 8,
+      "palette_tokens": 12,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "checklist-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://codeshape.vercel.app/",
+    "host": "codeshape.vercel.app",
+    "slug": "codeshape-vercel-app",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 4.49,
+    "artifacts": {
+      "tokens": "yoink/codeshape-vercel-app/tokens.json",
+      "components": "yoink/codeshape-vercel-app/components.json",
+      "blueprint": "yoink/codeshape-vercel-app/blueprint.json",
+      "desktop": "yoink/codeshape-vercel-app/desktop.png"
+    },
+    "stats": {
+      "title": "codeshape: read prose like code",
+      "components": 7,
+      "palette_tokens": 13,
+      "typography_roles": 7,
+      "bands": 4,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "codeshape-vercel-app",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://collletttivo.it/",
+    "host": "collletttivo.it",
+    "slug": "collletttivo-it",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 14.38,
+    "artifacts": {
+      "tokens": "yoink/collletttivo-it/tokens.json",
+      "components": "yoink/collletttivo-it/components.json",
+      "blueprint": "yoink/collletttivo-it/blueprint.json",
+      "desktop": "yoink/collletttivo-it/desktop.png"
+    },
+    "stats": {
+      "title": "Collletttivo",
+      "components": 10,
+      "palette_tokens": 3,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "collletttivo-it",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://colorhunt.co/",
+    "host": "colorhunt.co",
+    "slug": "colorhunt-co",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 13.02,
+    "artifacts": {
+      "tokens": "yoink/colorhunt-co/tokens.json",
+      "components": "yoink/colorhunt-co/components.json",
+      "blueprint": "yoink/colorhunt-co/blueprint.json",
+      "desktop": "yoink/colorhunt-co/desktop.png"
+    },
+    "stats": {
+      "title": "Color Hunt - Color Palettes for Designers and Artists",
+      "components": 5,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "colorhunt-co",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://component.gallery/",
+    "host": "component.gallery",
+    "slug": "component-gallery",
+    "ref_count": 3,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 5.48,
+    "artifacts": {
+      "tokens": "yoink/component-gallery/tokens.json",
+      "components": "yoink/component-gallery/components.json",
+      "blueprint": "yoink/component-gallery/blueprint.json",
+      "desktop": "yoink/component-gallery/desktop.png"
+    },
+    "stats": {
+      "title": "The Component Gallery",
+      "components": 6,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "component-gallery",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://cosmos.so/",
+    "host": "cosmos.so",
+    "slug": "cosmos-so",
+    "ref_count": 3,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 39.42,
+    "artifacts": {
+      "tokens": "yoink/cosmos-so/tokens.json",
+      "components": "yoink/cosmos-so/components.json",
+      "blueprint": "yoink/cosmos-so/blueprint.json",
+      "desktop": "yoink/cosmos-so/desktop.png"
+    },
+    "stats": {
+      "title": "Cosmos",
+      "components": 16,
+      "palette_tokens": 0,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "cosmos-so",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://craftwork.design/advent",
+    "host": "craftwork.design",
+    "slug": "craftwork-design",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 182.06,
+    "artifacts": {
+      "tokens": "yoink/craftwork-design/tokens.json",
+      "components": "yoink/craftwork-design/components.json",
+      "blueprint": "yoink/craftwork-design/blueprint.json",
+      "desktop": "yoink/craftwork-design/desktop.png"
+    },
+    "stats": {
+      "title": "Advent Calendar 2026: 24 Days of Free Packs and Pro Deals • Craftwork",
+      "components": 15,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 2,
+    "first_attempt_status": "timeout",
+    "first_attempt_error": "timeout after 150s",
+    "resource_slug": "craftwork-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://cta.gallery/",
+    "host": "cta.gallery",
+    "slug": "cta-gallery",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 37.36,
+    "artifacts": {
+      "tokens": "yoink/cta-gallery/tokens.json",
+      "components": "yoink/cta-gallery/components.json",
+      "blueprint": "yoink/cta-gallery/blueprint.json",
+      "desktop": "yoink/cta-gallery/desktop.png"
+    },
+    "stats": {
+      "title": "CTA.gallery | The Best Call-to-Action Inspiration for Designers",
+      "components": 9,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "cta-gallery",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://cult-ui.com/",
+    "host": "cult-ui.com",
+    "slug": "cult-ui-com",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 14.39,
+    "artifacts": {
+      "tokens": "yoink/cult-ui-com/tokens.json",
+      "components": "yoink/cult-ui-com/components.json",
+      "blueprint": "yoink/cult-ui-com/blueprint.json",
+      "desktop": "yoink/cult-ui-com/desktop.png"
+    },
+    "stats": {
+      "title": "Cult UI – Shadcn UI Components, Blocks & Templates",
+      "components": 13,
+      "palette_tokens": 1,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "cult-ui-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://daoho.dev/",
+    "host": "daoho.dev",
+    "slug": "daoho-dev",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 6.85,
+    "artifacts": {
+      "tokens": "yoink/daoho-dev/tokens.json",
+      "components": "yoink/daoho-dev/components.json",
+      "blueprint": "yoink/daoho-dev/blueprint.json",
+      "desktop": "yoink/daoho-dev/desktop.png"
+    },
+    "stats": {
+      "title": "Dao Ho",
+      "components": 6,
+      "palette_tokens": 2,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "daoho-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://darkmodedesign.com/",
+    "host": "darkmodedesign.com",
+    "slug": "darkmodedesign-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 6.76,
+    "artifacts": {
+      "tokens": "yoink/darkmodedesign-com/tokens.json",
+      "components": "yoink/darkmodedesign-com/components.json",
+      "blueprint": "yoink/darkmodedesign-com/blueprint.json",
+      "desktop": "yoink/darkmodedesign-com/desktop.png"
+    },
+    "stats": {
+      "title": "Dark Mode Design 🌘 Handpicked website inspiration",
+      "components": 2,
+      "palette_tokens": 1,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "darkmodedesign-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://deck.gallery/",
+    "host": "deck.gallery",
+    "slug": "deck-gallery",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 19.47,
+    "artifacts": {
+      "tokens": "yoink/deck-gallery/tokens.json",
+      "components": "yoink/deck-gallery/components.json",
+      "blueprint": "yoink/deck-gallery/blueprint.json",
+      "desktop": "yoink/deck-gallery/desktop.png"
+    },
+    "stats": {
+      "title": "Just a moment...",
+      "components": 1,
+      "palette_tokens": 3,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "deck-gallery",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://designbookmark.com/m",
+    "host": "designbookmark.com",
+    "slug": "designbookmark-com",
+    "ref_count": 4,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 232.68,
+    "artifacts": {
+      "tokens": "yoink/designbookmark-com/tokens.json",
+      "components": "yoink/designbookmark-com/components.json",
+      "blueprint": "yoink/designbookmark-com/blueprint.json",
+      "desktop": "yoink/designbookmark-com/desktop.png"
+    },
+    "stats": {
+      "title": "Animated UI Components with Code | DesignBookmark Motion",
+      "components": 9,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "designbookmark-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://details.so/mcp",
+    "host": "details.so",
+    "slug": "details-so",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 11.16,
+    "artifacts": {
+      "tokens": "yoink/details-so/tokens.json",
+      "components": "yoink/details-so/components.json",
+      "blueprint": "yoink/details-so/blueprint.json",
+      "desktop": "yoink/details-so/desktop.png"
+    },
+    "stats": {
+      "title": "Details MCP — Design MCP server for your AI | Details.so",
+      "components": 34,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "details-so",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://dialkit.dev/",
+    "host": "dialkit.dev",
+    "slug": "dialkit-dev",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 61.11,
+    "artifacts": {
+      "tokens": "yoink/dialkit-dev/tokens.json",
+      "components": "yoink/dialkit-dev/components.json",
+      "blueprint": "yoink/dialkit-dev/blueprint.json",
+      "desktop": "yoink/dialkit-dev/desktop.png"
+    },
+    "stats": {
+      "title": "DialKit — Tune interfaces in real time",
+      "components": 28,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 4,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "dialkit-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://djectstudio.com/",
+    "host": "djectstudio.com",
+    "slug": "djectstudio-com",
+    "ref_count": 3,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 17.13,
+    "artifacts": {
+      "tokens": "yoink/djectstudio-com/tokens.json",
+      "components": "yoink/djectstudio-com/components.json",
+      "blueprint": "yoink/djectstudio-com/blueprint.json",
+      "desktop": "yoink/djectstudio-com/desktop.png"
+    },
+    "stats": {
+      "title": "DjectStudio | Framer Templates, Figma UI Kits & Design Assets",
+      "components": 7,
+      "palette_tokens": 12,
+      "typography_roles": 7,
+      "bands": 7,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "djectstudio-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://dotforge.vercel.app/",
+    "host": "dotforge.vercel.app",
+    "slug": "dotforge-vercel-app",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 40.53,
+    "artifacts": {
+      "tokens": "yoink/dotforge-vercel-app/tokens.json",
+      "components": "yoink/dotforge-vercel-app/components.json",
+      "blueprint": "yoink/dotforge-vercel-app/blueprint.json",
+      "desktop": "yoink/dotforge-vercel-app/desktop.png"
+    },
+    "stats": {
+      "title": "DotForge — Real-Time Dither Animation Builder",
+      "components": 10,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "dotforge-vercel-app",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://dub.sh/smoothui",
+    "host": "dub.sh",
+    "slug": "dub-sh",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 129.84,
+    "artifacts": {
+      "tokens": "yoink/dub-sh/tokens.json",
+      "components": "yoink/dub-sh/components.json",
+      "blueprint": "yoink/dub-sh/blueprint.json",
+      "desktop": "yoink/dub-sh/desktop.png"
+    },
+    "stats": {
+      "title": "designs.here · Good designs. Yours to use.",
+      "components": 80,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 5,
+      "themePolarity": "light"
+    },
+    "attempt": 2,
+    "first_attempt_status": "failed",
+    "first_attempt_error": "capture failed:  30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n\n    at captureSingleBreakpoint (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:92:41)\n    at async capturePage (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:136:25)\n    at async crawlSite (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:176:33)\n    at async Command.<anonymous> (/workspace/x-uiux-curation/tools/yoink/dist/cli.js:60:25)\n    at async Command.parseAsync (/workspace/x-uiux-curation/tools/yoink/node_modules/.pnpm/commander@13.1.0/node_modules/commander/lib/command.js:1104:5) {\n  log: [\n    '  - taking page screenshot',\n    '  - waiting for fonts to load...',\n    '  - fonts loaded'\n  ],\n  name: 'TimeoutError'\n}\n",
+    "resource_slug": "dub-sh",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://easings.net/",
+    "host": "easings.net",
+    "slug": "easings-net",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 6.08,
+    "artifacts": {
+      "tokens": "yoink/easings-net/tokens.json",
+      "components": "yoink/easings-net/components.json",
+      "blueprint": "yoink/easings-net/blueprint.json",
+      "desktop": "yoink/easings-net/desktop.png"
+    },
+    "stats": {
+      "title": "Easing Functions Cheat Sheet",
+      "components": 1,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "easings-net",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://erencanarica.com/",
+    "host": "erencanarica.com",
+    "slug": "erencanarica-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 25.36,
+    "artifacts": {
+      "tokens": "yoink/erencanarica-com/tokens.json",
+      "components": "yoink/erencanarica-com/components.json",
+      "blueprint": "yoink/erencanarica-com/blueprint.json",
+      "desktop": "yoink/erencanarica-com/desktop.png"
+    },
+    "stats": {
+      "title": "Erencan Arica - Design Engineer",
+      "components": 8,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 4,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "erencanarica-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://evilcharts.com/",
+    "host": "evilcharts.com",
+    "slug": "evilcharts-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 11.76,
+    "artifacts": {
+      "tokens": "yoink/evilcharts-com/tokens.json",
+      "components": "yoink/evilcharts-com/components.json",
+      "blueprint": "yoink/evilcharts-com/blueprint.json",
+      "desktop": "yoink/evilcharts-com/desktop.png"
+    },
+    "stats": {
+      "title": "Evil Charts — Animated React Chart Components for shadcn/ui",
+      "components": 12,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "evilcharts-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://fontshare.com/",
+    "host": "fontshare.com",
+    "slug": "fontshare-com",
+    "ref_count": 3,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 10.43,
+    "artifacts": {
+      "tokens": "yoink/fontshare-com/tokens.json",
+      "components": "yoink/fontshare-com/components.json",
+      "blueprint": "yoink/fontshare-com/blueprint.json",
+      "desktop": "yoink/fontshare-com/desktop.png"
+    },
+    "stats": {
+      "title": "Fontshare: Quality Fonts. Free.",
+      "components": 10,
+      "palette_tokens": 5,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "fontshare-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://footer.design/",
+    "host": "footer.design",
+    "slug": "footer-design",
+    "ref_count": 3,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 8.53,
+    "artifacts": {
+      "tokens": "yoink/footer-design/tokens.json",
+      "components": "yoink/footer-design/components.json",
+      "blueprint": "yoink/footer-design/blueprint.json",
+      "desktop": "yoink/footer-design/desktop.png"
+    },
+    "stats": {
+      "title": "Footer — The only footer gallery on earth.",
+      "components": 6,
+      "palette_tokens": 4,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "footer-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://frankchimero.com/",
+    "host": "frankchimero.com",
+    "slug": "frankchimero-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 23.61,
+    "artifacts": {
+      "tokens": "yoink/frankchimero-com/tokens.json",
+      "components": "yoink/frankchimero-com/components.json",
+      "blueprint": "yoink/frankchimero-com/blueprint.json",
+      "desktop": "yoink/frankchimero-com/desktop.png"
+    },
+    "stats": {
+      "title": "Frank Chimero",
+      "components": 8,
+      "palette_tokens": 13,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "frankchimero-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://glisse.kelvinzhang.com/",
+    "host": "glisse.kelvinzhang.com",
+    "slug": "glisse-kelvinzhang-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 11.33,
+    "artifacts": {
+      "tokens": "yoink/glisse-kelvinzhang-com/tokens.json",
+      "components": "yoink/glisse-kelvinzhang-com/components.json",
+      "blueprint": "yoink/glisse-kelvinzhang-com/blueprint.json",
+      "desktop": "yoink/glisse-kelvinzhang-com/desktop.png"
+    },
+    "stats": {
+      "title": "Glisse — Liquid Glass for React",
+      "components": 10,
+      "palette_tokens": 9,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "glisse-kelvinzhang-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://go.trakyo.io/motion-kit",
+    "host": "go.trakyo.io",
+    "slug": "go-trakyo-io",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 12.32,
+    "artifacts": {
+      "tokens": "yoink/go-trakyo-io/tokens.json",
+      "components": "yoink/go-trakyo-io/components.json",
+      "blueprint": "yoink/go-trakyo-io/blueprint.json",
+      "desktop": "yoink/go-trakyo-io/desktop.png"
+    },
+    "stats": {
+      "title": "Motion Kit · Make $5,000 motion videos with one prompt",
+      "components": 8,
+      "palette_tokens": 10,
+      "typography_roles": 7,
+      "bands": 9,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "go-trakyo-io",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://godly.website/",
+    "host": "godly.website",
+    "slug": "godly-website",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "failed",
+    "error": "capture failed: MPTY_RESPONSE at https://godly.website/\nCall log:\n  - navigating to \"https://godly.website/\", waiting until \"domcontentloaded\"\n\n    at captureSingleBreakpoint (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:67:20)\n    at async capturePage (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:136:25)\n    at async crawlSite (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:176:33)\n    at async Command.<anonymous> (/workspace/x-uiux-curation/tools/yoink/dist/cli.js:60:25)\n    at async Command.parseAsync (/workspace/x-uiux-curation/tools/yoink/node_modules/.pnpm/commander@13.1.0/node_modules/commander/lib/command.js:1104:5) {\n  log: [\n    '  - navigating to \"https://godly.website/\", waiting until \"domcontentloaded\"'\n  ],\n  name: 'Error'\n}\n",
+    "duration_sec": 1.31,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "retry": {
+      "status": "failed",
+      "error": "capture failed: MPTY_RESPONSE at https://godly.website/\nCall log:\n  - navigating to \"https://godly.website/\", waiting until \"domcontentloaded\"\n\n    at captureSingleBreakpoint (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:67:20)\n    at async capturePage (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:136:25)\n    at async crawlSite (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:176:33)\n    at async Command.<anonymous> (/workspace/x-uiux-curation/tools/yoink/dist/cli.js:60:25)\n    at async Command.parseAsync (/workspace/x-uiux-curation/tools/yoink/node_modules/.pnpm/commander@13.1.0/node_modules/commander/lib/command.js:1104:5) {\n  log: [\n    '  - navigating to \"https://godly.website/\", waiting until \"domcontentloaded\"'\n  ],\n  name: 'Error'\n}\n",
+      "duration_sec": 0.87
+    },
+    "resource_slug": "godly-website",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://goo.gle/4AvUoCU",
+    "host": "goo.gle",
+    "slug": "goo-gle",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 44.55,
+    "artifacts": {
+      "tokens": "yoink/goo-gle/tokens.json",
+      "components": "yoink/goo-gle/components.json",
+      "blueprint": "yoink/goo-gle/blueprint.json",
+      "desktop": "yoink/goo-gle/desktop.png"
+    },
+    "stats": {
+      "title": "Designing Google for the AI Era - Google Design",
+      "components": 9,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "goo-gle",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://grainient.supply/",
+    "host": "grainient.supply",
+    "slug": "grainient-supply",
+    "ref_count": 6,
+    "relevance": "core",
+    "status": "timeout",
+    "error": "timeout after 150s",
+    "duration_sec": 150.18,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "retry": {
+      "status": "timeout",
+      "error": "timeout after 420s",
+      "duration_sec": 420.14
+    },
+    "resource_slug": "grainient-supply",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://hextaui.com/",
+    "host": "hextaui.com",
+    "slug": "hextaui-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 20.5,
+    "artifacts": {
+      "tokens": "yoink/hextaui-com/tokens.json",
+      "components": "yoink/hextaui-com/components.json",
+      "blueprint": "yoink/hextaui-com/blueprint.json",
+      "desktop": "yoink/hextaui-com/desktop.png"
+    },
+    "stats": {
+      "title": "HextaUI — React components and blocks for shadcn/ui",
+      "components": 17,
+      "palette_tokens": 1,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "hextaui-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://heyyashd-skills.pages.dev/",
+    "host": "heyyashd-skills.pages.dev",
+    "slug": "heyyashd-skills-pages-dev",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 4.05,
+    "artifacts": {
+      "tokens": "yoink/heyyashd-skills-pages-dev/tokens.json",
+      "components": "yoink/heyyashd-skills-pages-dev/components.json",
+      "blueprint": "yoink/heyyashd-skills-pages-dev/blueprint.json",
+      "desktop": "yoink/heyyashd-skills-pages-dev/desktop.png"
+    },
+    "stats": {
+      "title": "Brand Reel Studio v10 and D3 Motion Pro · @heyyashd",
+      "components": 3,
+      "palette_tokens": 10,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "heyyashd-skills-pages-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://horizonx.so/",
+    "host": "horizonx.so",
+    "slug": "horizonx-so",
+    "ref_count": 4,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 111.46,
+    "artifacts": {
+      "tokens": "yoink/horizonx-so/tokens.json",
+      "components": "yoink/horizonx-so/components.json",
+      "blueprint": "yoink/horizonx-so/blueprint.json",
+      "desktop": "yoink/horizonx-so/desktop.png"
+    },
+    "stats": {
+      "title": "HorizonX | UI Kits, Textures, Shaders & Mockups for Vibe Coders",
+      "components": 31,
+      "palette_tokens": 13,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "horizonx-so",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://huemint.com/",
+    "host": "huemint.com",
+    "slug": "huemint-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 19.53,
+    "artifacts": {
+      "tokens": "yoink/huemint-com/tokens.json",
+      "components": "yoink/huemint-com/components.json",
+      "blueprint": "yoink/huemint-com/blueprint.json",
+      "desktop": "yoink/huemint-com/desktop.png"
+    },
+    "stats": {
+      "title": "Huemint - AI color palette generator",
+      "components": 1,
+      "palette_tokens": 5,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "huemint-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://hugeicons.com/",
+    "host": "hugeicons.com",
+    "slug": "hugeicons-com",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 14.57,
+    "artifacts": {
+      "tokens": "yoink/hugeicons-com/tokens.json",
+      "components": "yoink/hugeicons-com/components.json",
+      "blueprint": "yoink/hugeicons-com/blueprint.json",
+      "desktop": "yoink/hugeicons-com/desktop.png"
+    },
+    "stats": {
+      "title": "Hugeicons – 66,000+ Free & Pro SVG Icons for UI Design",
+      "components": 20,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 4,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "hugeicons-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://icones.js.org/",
+    "host": "icones.js.org",
+    "slug": "icones-js-org",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 23.73,
+    "artifacts": {
+      "tokens": "yoink/icones-js-org/tokens.json",
+      "components": "yoink/icones-js-org/components.json",
+      "blueprint": "yoink/icones-js-org/blueprint.json",
+      "desktop": "yoink/icones-js-org/desktop.png"
+    },
+    "stats": {
+      "title": "Icônes",
+      "components": 9,
+      "palette_tokens": 4,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "icones-js-org",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://iconoir.com/",
+    "host": "iconoir.com",
+    "slug": "iconoir-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 20.89,
+    "artifacts": {
+      "tokens": "yoink/iconoir-com/tokens.json",
+      "components": "yoink/iconoir-com/components.json",
+      "blueprint": "yoink/iconoir-com/blueprint.json",
+      "desktop": "yoink/iconoir-com/desktop.png"
+    },
+    "stats": {
+      "title": "Iconoir: 1,671 Free Icons – Open Source SVG Icon Library",
+      "components": 13,
+      "palette_tokens": 10,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "iconoir-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://iconsax.io/",
+    "host": "iconsax.io",
+    "slug": "iconsax-io",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 58.71,
+    "artifacts": {
+      "tokens": "yoink/iconsax-io/tokens.json",
+      "components": "yoink/iconsax-io/components.json",
+      "blueprint": "yoink/iconsax-io/blueprint.json",
+      "desktop": "yoink/iconsax-io/desktop.png"
+    },
+    "stats": {
+      "title": "Iconsax",
+      "components": 26,
+      "palette_tokens": 11,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "iconsax-io",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://ideogram.ai/",
+    "host": "ideogram.ai",
+    "slug": "ideogram-ai",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 21.08,
+    "artifacts": {
+      "tokens": "yoink/ideogram-ai/tokens.json",
+      "components": "yoink/ideogram-ai/components.json",
+      "blueprint": "yoink/ideogram-ai/blueprint.json",
+      "desktop": "yoink/ideogram-ai/desktop.png"
+    },
+    "stats": {
+      "title": "Ideogram | AI image generator, editing apps and video models",
+      "components": 25,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "ideogram-ai",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://illos.dev/",
+    "host": "illos.dev",
+    "slug": "illos-dev",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 72.43,
+    "artifacts": {
+      "tokens": "yoink/illos-dev/tokens.json",
+      "components": "yoink/illos-dev/components.json",
+      "blueprint": "yoink/illos-dev/blueprint.json",
+      "desktop": "yoink/illos-dev/desktop.png"
+    },
+    "stats": {
+      "title": "Illos: animated illustrations for product sites · Illos.dev",
+      "components": 30,
+      "palette_tokens": 13,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "illos-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://inspicado.com/",
+    "host": "inspicado.com",
+    "slug": "inspicado-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 22.23,
+    "artifacts": {
+      "tokens": "yoink/inspicado-com/tokens.json",
+      "components": "yoink/inspicado-com/components.json",
+      "blueprint": "yoink/inspicado-com/blueprint.json",
+      "desktop": "yoink/inspicado-com/desktop.png"
+    },
+    "stats": {
+      "title": "we’ll be back · inspicado",
+      "components": 3,
+      "palette_tokens": 4,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "inspicado-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://inspora.design/",
+    "host": "inspora.design",
+    "slug": "inspora-design",
+    "ref_count": 6,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 138.97,
+    "artifacts": {
+      "tokens": "yoink/inspora-design/tokens.json",
+      "components": "yoink/inspora-design/components.json",
+      "blueprint": "yoink/inspora-design/blueprint.json",
+      "desktop": "yoink/inspora-design/desktop.png"
+    },
+    "stats": {
+      "title": "Design, Website & Logo Inspiration | Inspora",
+      "components": 6,
+      "palette_tokens": 10,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "inspora-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://isocons.app/",
+    "host": "isocons.app",
+    "slug": "isocons-app",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 32.74,
+    "artifacts": {
+      "tokens": "yoink/isocons-app/tokens.json",
+      "components": "yoink/isocons-app/components.json",
+      "blueprint": "yoink/isocons-app/blueprint.json",
+      "desktop": "yoink/isocons-app/desktop.png"
+    },
+    "stats": {
+      "title": "Isocons: Free Isometric SVG Icons",
+      "components": 4,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "isocons-app",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://javii.es/",
+    "host": "javii.es",
+    "slug": "javii-es",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 67.52,
+    "artifacts": {
+      "tokens": "yoink/javii-es/tokens.json",
+      "components": "yoink/javii-es/components.json",
+      "blueprint": "yoink/javii-es/blueprint.json",
+      "desktop": "yoink/javii-es/desktop.png"
+    },
+    "stats": {
+      "title": "javi",
+      "components": 4,
+      "palette_tokens": 3,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "javii-es",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://jitter.video/",
+    "host": "jitter.video",
+    "slug": "jitter-video",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 86.31,
+    "artifacts": {
+      "tokens": "yoink/jitter-video/tokens.json",
+      "components": "yoink/jitter-video/components.json",
+      "blueprint": "yoink/jitter-video/blueprint.json",
+      "desktop": "yoink/jitter-video/desktop.png"
+    },
+    "stats": {
+      "title": "Jitter · A fast and simple motion design tool on the web",
+      "components": 33,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "jitter-video",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://kobra.systems/",
+    "host": "kobra.systems",
+    "slug": "kobra-systems",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 22.18,
+    "artifacts": {
+      "tokens": "yoink/kobra-systems/tokens.json",
+      "components": "yoink/kobra-systems/components.json",
+      "blueprint": "yoink/kobra-systems/blueprint.json",
+      "desktop": "yoink/kobra-systems/desktop.png"
+    },
+    "stats": {
+      "title": "Kobra / Motion components for React",
+      "components": 52,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "kobra-systems",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://koshish.dev/ranch/leaf-shadow",
+    "host": "koshish.dev",
+    "slug": "koshish-dev",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "timeout",
+    "error": "timeout after 150s",
+    "duration_sec": 150.11,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "resource_slug": "koshish-dev",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://land-book.com/",
+    "host": "land-book.com",
+    "slug": "land-book-com",
+    "ref_count": 4,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 56.35,
+    "artifacts": {
+      "tokens": "yoink/land-book-com/tokens.json",
+      "components": "yoink/land-book-com/components.json",
+      "blueprint": "yoink/land-book-com/blueprint.json",
+      "desktop": "yoink/land-book-com/desktop.png"
+    },
+    "stats": {
+      "title": "Just a moment...",
+      "components": 1,
+      "palette_tokens": 3,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "land-book-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://landdding.com/",
+    "host": "landdding.com",
+    "slug": "landdding-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 12.41,
+    "artifacts": {
+      "tokens": "yoink/landdding-com/tokens.json",
+      "components": "yoink/landdding-com/components.json",
+      "blueprint": "yoink/landdding-com/blueprint.json",
+      "desktop": "yoink/landdding-com/desktop.png"
+    },
+    "stats": {
+      "title": "Inspirational new website designs - Landdding",
+      "components": 16,
+      "palette_tokens": 14,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "landdding-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://lapa.ninja/",
+    "host": "lapa.ninja",
+    "slug": "lapa-ninja",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 3.04,
+    "artifacts": {
+      "tokens": "yoink/lapa-ninja/tokens.json",
+      "components": "yoink/lapa-ninja/components.json",
+      "blueprint": "yoink/lapa-ninja/blueprint.json",
+      "desktop": "yoink/lapa-ninja/desktop.png"
+    },
+    "stats": {
+      "title": "Attention Required! | Cloudflare",
+      "components": 2,
+      "palette_tokens": 5,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "lapa-ninja",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://lawsofux.com/",
+    "host": "lawsofux.com",
+    "slug": "lawsofux-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 9.27,
+    "artifacts": {
+      "tokens": "yoink/lawsofux-com/tokens.json",
+      "components": "yoink/lawsofux-com/components.json",
+      "blueprint": "yoink/lawsofux-com/blueprint.json",
+      "desktop": "yoink/lawsofux-com/desktop.png"
+    },
+    "stats": {
+      "title": "Home | Laws of UX",
+      "components": 6,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 4,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "lawsofux-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://libraries.dev/",
+    "host": "libraries.dev",
+    "slug": "libraries-dev",
+    "ref_count": 4,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 34.17,
+    "artifacts": {
+      "tokens": "yoink/libraries-dev/tokens.json",
+      "components": "yoink/libraries-dev/components.json",
+      "blueprint": "yoink/libraries-dev/blueprint.json",
+      "desktop": "yoink/libraries-dev/desktop.png"
+    },
+    "stats": {
+      "title": "Libraries.dev: Libraries and models for next-gen UI",
+      "components": 14,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 9,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "libraries-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://logosystem.co/",
+    "host": "logosystem.co",
+    "slug": "logosystem-co",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 27.72,
+    "artifacts": {
+      "tokens": "yoink/logosystem-co/tokens.json",
+      "components": "yoink/logosystem-co/components.json",
+      "blueprint": "yoink/logosystem-co/blueprint.json",
+      "desktop": "yoink/logosystem-co/desktop.png"
+    },
+    "stats": {
+      "title": "Logo Inspiration — 1,600+ Logos & Animated Logos | Logosystem",
+      "components": 12,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "logosystem-co",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://lottiefiles.com/",
+    "host": "lottiefiles.com",
+    "slug": "lottiefiles-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 88.7,
+    "artifacts": {
+      "tokens": "yoink/lottiefiles-com/tokens.json",
+      "components": "yoink/lottiefiles-com/components.json",
+      "blueprint": "yoink/lottiefiles-com/blueprint.json",
+      "desktop": "yoink/lottiefiles-com/desktop.png"
+    },
+    "stats": {
+      "title": "LottieFiles: Download Free lightweight animations for website & apps.",
+      "components": 28,
+      "palette_tokens": 11,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "lottiefiles-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://lowkey.so/",
+    "host": "lowkey.so",
+    "slug": "lowkey-so",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 73.92,
+    "artifacts": {
+      "tokens": "yoink/lowkey-so/tokens.json",
+      "components": "yoink/lowkey-so/components.json",
+      "blueprint": "yoink/lowkey-so/blueprint.json",
+      "desktop": "yoink/lowkey-so/desktop.png"
+    },
+    "stats": {
+      "title": "Lowkey - The best product launch videos",
+      "components": 3,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "lowkey-so",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://lucide.dev/",
+    "host": "lucide.dev",
+    "slug": "lucide-dev",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 23.1,
+    "artifacts": {
+      "tokens": "yoink/lucide-dev/tokens.json",
+      "components": "yoink/lucide-dev/components.json",
+      "blueprint": "yoink/lucide-dev/blueprint.json",
+      "desktop": "yoink/lucide-dev/desktop.png"
+    },
+    "stats": {
+      "title": "Lucide",
+      "components": 10,
+      "palette_tokens": 12,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "lucide-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://lummi.ai/",
+    "host": "lummi.ai",
+    "slug": "lummi-ai",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 36.65,
+    "artifacts": {
+      "tokens": "yoink/lummi-ai/tokens.json",
+      "components": "yoink/lummi-ai/components.json",
+      "blueprint": "yoink/lummi-ai/blueprint.json",
+      "desktop": "yoink/lummi-ai/desktop.png"
+    },
+    "stats": {
+      "title": "Lummi — Free AI Stock Images, Illustrations & 3D",
+      "components": 6,
+      "palette_tokens": 10,
+      "typography_roles": 7,
+      "bands": 4,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "lummi-ai",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://magicui.design/",
+    "host": "magicui.design",
+    "slug": "magicui-design",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 22.0,
+    "artifacts": {
+      "tokens": "yoink/magicui-design/tokens.json",
+      "components": "yoink/magicui-design/components.json",
+      "blueprint": "yoink/magicui-design/blueprint.json",
+      "desktop": "yoink/magicui-design/desktop.png"
+    },
+    "stats": {
+      "title": "Magic UI",
+      "components": 6,
+      "palette_tokens": 2,
+      "typography_roles": 7,
+      "bands": 8,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "magicui-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://marked.dev/",
+    "host": "marked.dev",
+    "slug": "marked-dev",
+    "ref_count": 1,
+    "relevance": "borderline",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 47.28,
+    "artifacts": {
+      "tokens": "yoink/marked-dev/tokens.json",
+      "components": "yoink/marked-dev/components.json",
+      "blueprint": "yoink/marked-dev/blueprint.json",
+      "desktop": "yoink/marked-dev/desktop.png"
+    },
+    "stats": {
+      "title": "marked.dev · Give your coding agent your design taste",
+      "components": 22,
+      "palette_tokens": 11,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "marked-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://memorabl.es/",
+    "host": "memorabl.es",
+    "slug": "memorabl-es",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 13.42,
+    "artifacts": {
+      "tokens": "yoink/memorabl-es/tokens.json",
+      "components": "yoink/memorabl-es/components.json",
+      "blueprint": "yoink/memorabl-es/blueprint.json",
+      "desktop": "yoink/memorabl-es/desktop.png"
+    },
+    "stats": {
+      "title": "Memorables — Curated Design Inspiration",
+      "components": 12,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 10,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "memorabl-es",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://midjourney.com/",
+    "host": "midjourney.com",
+    "slug": "midjourney-com",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 20.95,
+    "artifacts": {
+      "tokens": "yoink/midjourney-com/tokens.json",
+      "components": "yoink/midjourney-com/components.json",
+      "blueprint": "yoink/midjourney-com/blueprint.json",
+      "desktop": "yoink/midjourney-com/desktop.png"
+    },
+    "stats": {
+      "title": "Just a moment...",
+      "components": 1,
+      "palette_tokens": 3,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "midjourney-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://minimal.gallery/",
+    "host": "minimal.gallery",
+    "slug": "minimal-gallery",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 7.47,
+    "artifacts": {
+      "tokens": "yoink/minimal-gallery/tokens.json",
+      "components": "yoink/minimal-gallery/components.json",
+      "blueprint": "yoink/minimal-gallery/blueprint.json",
+      "desktop": "yoink/minimal-gallery/desktop.png"
+    },
+    "stats": {
+      "title": "Minimal Gallery – Hand-picked web design inspiration, premium templates, tools and more",
+      "components": 7,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "minimal-gallery",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://mobbin.com/",
+    "host": "mobbin.com",
+    "slug": "mobbin-com",
+    "ref_count": 4,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 63.19,
+    "artifacts": {
+      "tokens": "yoink/mobbin-com/tokens.json",
+      "components": "yoink/mobbin-com/components.json",
+      "blueprint": "yoink/mobbin-com/blueprint.json",
+      "desktop": "yoink/mobbin-com/desktop.png"
+    },
+    "stats": {
+      "title": "Mobbin — UI & UX design inspiration for mobile & web apps",
+      "components": 20,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "mobbin-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://modulify.ai/",
+    "host": "modulify.ai",
+    "slug": "modulify-ai",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 47.36,
+    "artifacts": {
+      "tokens": "yoink/modulify-ai/tokens.json",
+      "components": "yoink/modulify-ai/components.json",
+      "blueprint": "yoink/modulify-ai/blueprint.json",
+      "desktop": "yoink/modulify-ai/desktop.png"
+    },
+    "stats": {
+      "title": "Build a Website or Web App With AI | Modulify",
+      "components": 16,
+      "palette_tokens": 15,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "modulify-ai",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://morflax.studio/effects",
+    "host": "morflax.studio",
+    "slug": "morflax-studio",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 9.58,
+    "artifacts": {
+      "tokens": "yoink/morflax-studio/tokens.json",
+      "components": "yoink/morflax-studio/components.json",
+      "blueprint": "yoink/morflax-studio/blueprint.json",
+      "desktop": "yoink/morflax-studio/desktop.png"
+    },
+    "stats": {
+      "title": "Image & Video Effects - Morflax Studio",
+      "components": 6,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "morflax-studio",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://motion-primitives.com/",
+    "host": "motion-primitives.com",
+    "slug": "motion-primitives-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 46.07,
+    "artifacts": {
+      "tokens": "yoink/motion-primitives-com/tokens.json",
+      "components": "yoink/motion-primitives-com/components.json",
+      "blueprint": "yoink/motion-primitives-com/blueprint.json",
+      "desktop": "yoink/motion-primitives-com/desktop.png"
+    },
+    "stats": {
+      "title": "Motion-Primitives - UI kit to make beautiful, animated interfaces, faster.",
+      "components": 4,
+      "palette_tokens": 2,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "motion-primitives-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://motionin.design/",
+    "host": "motionin.design",
+    "slug": "motionin-design",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 94.0,
+    "artifacts": {
+      "tokens": "yoink/motionin-design/tokens.json",
+      "components": "yoink/motionin-design/components.json",
+      "blueprint": "yoink/motionin-design/blueprint.json",
+      "desktop": "yoink/motionin-design/desktop.png"
+    },
+    "stats": {
+      "title": "Motion — Premium Interactive Web Sections",
+      "components": 13,
+      "palette_tokens": 12,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "light"
+    },
+    "attempt": 2,
+    "first_attempt_status": "failed",
+    "first_attempt_error": "capture failed:  30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n\n    at captureSingleBreakpoint (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:91:41)\n    at async capturePage (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:136:25)\n    at async crawlSite (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:176:33)\n    at async Command.<anonymous> (/workspace/x-uiux-curation/tools/yoink/dist/cli.js:60:25)\n    at async Command.parseAsync (/workspace/x-uiux-curation/tools/yoink/node_modules/.pnpm/commander@13.1.0/node_modules/commander/lib/command.js:1104:5) {\n  log: [\n    '  - taking page screenshot',\n    '  - waiting for fonts to load...',\n    '  - fonts loaded'\n  ],\n  name: 'TimeoutError'\n}\n",
+    "resource_slug": "motionin-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://motionvideo.xyz/",
+    "host": "motionvideo.xyz",
+    "slug": "motionvideo-xyz",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 86.32,
+    "artifacts": {
+      "tokens": "yoink/motionvideo-xyz/tokens.json",
+      "components": "yoink/motionvideo-xyz/components.json",
+      "blueprint": "yoink/motionvideo-xyz/blueprint.json",
+      "desktop": "yoink/motionvideo-xyz/desktop.png"
+    },
+    "stats": {
+      "title": "Motion video inspiration | MotionVideo",
+      "components": 9,
+      "palette_tokens": 0,
+      "typography_roles": 7,
+      "bands": 7,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "motionvideo-xyz",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://movin.design/",
+    "host": "movin.design",
+    "slug": "movin-design",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 73.73,
+    "artifacts": {
+      "tokens": "yoink/movin-design/tokens.json",
+      "components": "yoink/movin-design/components.json",
+      "blueprint": "yoink/movin-design/blueprint.json",
+      "desktop": "yoink/movin-design/desktop.png"
+    },
+    "stats": {
+      "title": "movin.design: motion design inspiration, components and tools",
+      "components": 37,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "movin-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://nabilbakour.com/",
+    "host": "nabilbakour.com",
+    "slug": "nabilbakour-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 26.22,
+    "artifacts": {
+      "tokens": "yoink/nabilbakour-com/tokens.json",
+      "components": "yoink/nabilbakour-com/components.json",
+      "blueprint": "yoink/nabilbakour-com/blueprint.json",
+      "desktop": "yoink/nabilbakour-com/desktop.png"
+    },
+    "stats": {
+      "title": "Nabil Bakour",
+      "components": 5,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "nabilbakour-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://neaticons.com/",
+    "host": "neaticons.com",
+    "slug": "neaticons-com",
+    "ref_count": 5,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 35.52,
+    "artifacts": {
+      "tokens": "yoink/neaticons-com/tokens.json",
+      "components": "yoink/neaticons-com/components.json",
+      "blueprint": "yoink/neaticons-com/blueprint.json",
+      "desktop": "yoink/neaticons-com/desktop.png"
+    },
+    "stats": {
+      "title": "Neat Icons: 8,676 icons (1,446 × 6 styles)",
+      "components": 15,
+      "palette_tokens": 4,
+      "typography_roles": 7,
+      "bands": 9,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "neaticons-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://obsidianui.dev/",
+    "host": "obsidianui.dev",
+    "slug": "obsidianui-dev",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 21.44,
+    "artifacts": {
+      "tokens": "yoink/obsidianui-dev/tokens.json",
+      "components": "yoink/obsidianui-dev/components.json",
+      "blueprint": "yoink/obsidianui-dev/blueprint.json",
+      "desktop": "yoink/obsidianui-dev/desktop.png"
+    },
+    "stats": {
+      "title": "ObsidianUI - React & Tailwind CSS Components Library",
+      "components": 11,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 5,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "obsidianui-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://one.design/",
+    "host": "one.design",
+    "slug": "one-design",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 24.58,
+    "artifacts": {
+      "tokens": "yoink/one-design/tokens.json",
+      "components": "yoink/one-design/components.json",
+      "blueprint": "yoink/one-design/blueprint.json",
+      "desktop": "yoink/one-design/desktop.png"
+    },
+    "stats": {
+      "title": "One Design · The creator’s studio in a tab",
+      "components": 23,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "one-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://originkit.dev/",
+    "host": "originkit.dev",
+    "slug": "originkit-dev",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 11.08,
+    "artifacts": {
+      "tokens": "yoink/originkit-dev/tokens.json",
+      "components": "yoink/originkit-dev/components.json",
+      "blueprint": "yoink/originkit-dev/blueprint.json",
+      "desktop": "yoink/originkit-dev/desktop.png"
+    },
+    "stats": {
+      "title": "Originkit — Free Animated component library for modern websites",
+      "components": 9,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "originkit-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://oxyn.space/",
+    "host": "oxyn.space",
+    "slug": "oxyn-space",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 11.48,
+    "artifacts": {
+      "tokens": "yoink/oxyn-space/tokens.json",
+      "components": "yoink/oxyn-space/components.json",
+      "blueprint": "yoink/oxyn-space/blueprint.json",
+      "desktop": "yoink/oxyn-space/desktop.png"
+    },
+    "stats": {
+      "title": "oxyn: AI Thinking Loaders & Loading Animations for React",
+      "components": 8,
+      "palette_tokens": 0,
+      "typography_roles": 7,
+      "bands": 5,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "oxyn-space",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://palakonweb.in/",
+    "host": "palakonweb.in",
+    "slug": "palakonweb-in",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 67.06,
+    "artifacts": {
+      "tokens": "yoink/palakonweb-in/tokens.json",
+      "components": "yoink/palakonweb-in/components.json",
+      "blueprint": "yoink/palakonweb-in/blueprint.json",
+      "desktop": "yoink/palakonweb-in/desktop.png"
+    },
+    "stats": {
+      "title": "Palak Sharma — designer who builds",
+      "components": 17,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "palakonweb-in",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://park-ui.com/",
+    "host": "park-ui.com",
+    "slug": "park-ui-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "failed",
+    "error": "capture failed: R_CONNECTION_CLOSED at https://park-ui.com/\nCall log:\n  - navigating to \"https://park-ui.com/\", waiting until \"domcontentloaded\"\n\n    at captureSingleBreakpoint (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:67:20)\n    at async capturePage (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:136:25)\n    at async crawlSite (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:176:33)\n    at async Command.<anonymous> (/workspace/x-uiux-curation/tools/yoink/dist/cli.js:60:25)\n    at async Command.parseAsync (/workspace/x-uiux-curation/tools/yoink/node_modules/.pnpm/commander@13.1.0/node_modules/commander/lib/command.js:1104:5) {\n  log: [\n    '  - navigating to \"https://park-ui.com/\", waiting until \"domcontentloaded\"'\n  ],\n  name: 'Error'\n}\n",
+    "duration_sec": 16.73,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "retry": {
+      "status": "failed",
+      "error": "capture failed: R_CONNECTION_CLOSED at https://park-ui.com/\nCall log:\n  - navigating to \"https://park-ui.com/\", waiting until \"domcontentloaded\"\n\n    at captureSingleBreakpoint (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:67:20)\n    at async capturePage (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:136:25)\n    at async crawlSite (/workspace/x-uiux-curation/tools/yoink/dist/stages/capture/index.js:176:33)\n    at async Command.<anonymous> (/workspace/x-uiux-curation/tools/yoink/dist/cli.js:60:25)\n    at async Command.parseAsync (/workspace/x-uiux-curation/tools/yoink/node_modules/.pnpm/commander@13.1.0/node_modules/commander/lib/command.js:1104:5) {\n  log: [\n    '  - navigating to \"https://park-ui.com/\", waiting until \"domcontentloaded\"'\n  ],\n  name: 'Error'\n}\n",
+      "duration_sec": 16.83
+    },
+    "resource_slug": "park-ui-com",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://playgrnd.tools/",
+    "host": "playgrnd.tools",
+    "slug": "playgrnd-tools",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 4.77,
+    "artifacts": {
+      "tokens": "yoink/playgrnd-tools/tokens.json",
+      "components": "yoink/playgrnd-tools/components.json",
+      "blueprint": "yoink/playgrnd-tools/blueprint.json",
+      "desktop": "yoink/playgrnd-tools/desktop.png"
+    },
+    "stats": {
+      "title": "playgrnd — tiny tools for making weird, beautiful things",
+      "components": 4,
+      "palette_tokens": 2,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "playgrnd-tools",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://premotio.com/",
+    "host": "premotio.com",
+    "slug": "premotio-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 30.34,
+    "artifacts": {
+      "tokens": "yoink/premotio-com/tokens.json",
+      "components": "yoink/premotio-com/components.json",
+      "blueprint": "yoink/premotio-com/blueprint.json",
+      "desktop": "yoink/premotio-com/desktop.png"
+    },
+    "stats": {
+      "title": "premotio — finished design into polished motion",
+      "components": 9,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "premotio-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://profiles.gallery/",
+    "host": "profiles.gallery",
+    "slug": "profiles-gallery",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 16.58,
+    "artifacts": {
+      "tokens": "yoink/profiles-gallery/tokens.json",
+      "components": "yoink/profiles-gallery/components.json",
+      "blueprint": "yoink/profiles-gallery/blueprint.json",
+      "desktop": "yoink/profiles-gallery/desktop.png"
+    },
+    "stats": {
+      "title": "profiles.gallery · Startup banners, logos and launch videos",
+      "components": 13,
+      "palette_tokens": 13,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "profiles-gallery",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://ranky.dev/",
+    "host": "ranky.dev",
+    "slug": "ranky-dev",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 10.45,
+    "artifacts": {
+      "tokens": "yoink/ranky-dev/tokens.json",
+      "components": "yoink/ranky-dev/components.json",
+      "blueprint": "yoink/ranky-dev/blueprint.json",
+      "desktop": "yoink/ranky-dev/desktop.png"
+    },
+    "stats": {
+      "title": "SEO audit tool that checks every deploy | Ranky",
+      "components": 30,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "ranky-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://reactbits.dev/",
+    "host": "reactbits.dev",
+    "slug": "reactbits-dev",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 83.52,
+    "artifacts": {
+      "tokens": "yoink/reactbits-dev/tokens.json",
+      "components": "yoink/reactbits-dev/components.json",
+      "blueprint": "yoink/reactbits-dev/blueprint.json",
+      "desktop": "yoink/reactbits-dev/desktop.png"
+    },
+    "stats": {
+      "title": "React Bits — Free Animated React Components",
+      "components": 35,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "reactbits-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://readymag.com/",
+    "host": "readymag.com",
+    "slug": "readymag-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 50.23,
+    "artifacts": {
+      "tokens": "yoink/readymag-com/tokens.json",
+      "components": "yoink/readymag-com/components.json",
+      "blueprint": "yoink/readymag-com/blueprint.json",
+      "desktop": "yoink/readymag-com/desktop.png"
+    },
+    "stats": {
+      "title": "Readymag – the design tool for outstanding websites",
+      "components": 16,
+      "palette_tokens": 12,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "readymag-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://realtimecolors.com/",
+    "host": "realtimecolors.com",
+    "slug": "realtimecolors-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 8.54,
+    "artifacts": {
+      "tokens": "yoink/realtimecolors-com/tokens.json",
+      "components": "yoink/realtimecolors-com/components.json",
+      "blueprint": "yoink/realtimecolors-com/blueprint.json",
+      "desktop": "yoink/realtimecolors-com/desktop.png"
+    },
+    "stats": {
+      "title": "Realtime Colors",
+      "components": 19,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 12,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "realtimecolors-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://recent.design/",
+    "host": "recent.design",
+    "slug": "recent-design",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 129.96,
+    "artifacts": {
+      "tokens": "yoink/recent-design/tokens.json",
+      "components": "yoink/recent-design/components.json",
+      "blueprint": "yoink/recent-design/blueprint.json",
+      "desktop": "yoink/recent-design/desktop.png"
+    },
+    "stats": {
+      "title": "Recent — Design Inspiration",
+      "components": 9,
+      "palette_tokens": 1,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "recent-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://recordmee.com/",
+    "host": "recordmee.com",
+    "slug": "recordmee-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 3.26,
+    "artifacts": {
+      "tokens": "yoink/recordmee-com/tokens.json",
+      "components": "yoink/recordmee-com/components.json",
+      "blueprint": "yoink/recordmee-com/blueprint.json",
+      "desktop": "yoink/recordmee-com/desktop.png"
+    },
+    "stats": {
+      "title": "Deployment Paused",
+      "components": 0,
+      "palette_tokens": 3,
+      "typography_roles": 7,
+      "bands": 0,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "recordmee-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://reelfolio.io/",
+    "host": "reelfolio.io",
+    "slug": "reelfolio-io",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 56.44,
+    "artifacts": {
+      "tokens": "yoink/reelfolio-io/tokens.json",
+      "components": "yoink/reelfolio-io/components.json",
+      "blueprint": "yoink/reelfolio-io/blueprint.json",
+      "desktop": "yoink/reelfolio-io/desktop.png"
+    },
+    "stats": {
+      "title": "Reelfolio: Portfolio Reel and Showreel Maker",
+      "components": 26,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 13,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "reelfolio-io",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://refero.design/",
+    "host": "refero.design",
+    "slug": "refero-design",
+    "ref_count": 3,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 53.63,
+    "artifacts": {
+      "tokens": "yoink/refero-design/tokens.json",
+      "components": "yoink/refero-design/components.json",
+      "blueprint": "yoink/refero-design/blueprint.json",
+      "desktop": "yoink/refero-design/desktop.png"
+    },
+    "stats": {
+      "title": "Refero — UI/UX Design Inspiration for Your Next Project",
+      "components": 12,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "refero-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://refs.video/",
+    "host": "refs.video",
+    "slug": "refs-video",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 42.56,
+    "artifacts": {
+      "tokens": "yoink/refs-video/tokens.json",
+      "components": "yoink/refs-video/components.json",
+      "blueprint": "yoink/refs-video/blueprint.json",
+      "desktop": "yoink/refs-video/desktop.png"
+    },
+    "stats": {
+      "title": "Refs: launch video examples, measured shot by shot",
+      "components": 19,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "refs-video",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://reverseui.com/",
+    "host": "reverseui.com",
+    "slug": "reverseui-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 29.22,
+    "artifacts": {
+      "tokens": "yoink/reverseui-com/tokens.json",
+      "components": "yoink/reverseui-com/components.json",
+      "blueprint": "yoink/reverseui-com/blueprint.json",
+      "desktop": "yoink/reverseui-com/desktop.png"
+    },
+    "stats": {
+      "title": "Reverse UI | Premium Animated UI Components for Modern Apps",
+      "components": 4,
+      "palette_tokens": 11,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "reverseui-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://rive.app/",
+    "host": "rive.app",
+    "slug": "rive-app",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "timeout",
+    "error": "timeout after 150s",
+    "duration_sec": 150.14,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "resource_slug": "rive-app",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://saaspo.com/",
+    "host": "saaspo.com",
+    "slug": "saaspo-com",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 49.32,
+    "artifacts": {
+      "tokens": "yoink/saaspo-com/tokens.json",
+      "components": "yoink/saaspo-com/components.json",
+      "blueprint": "yoink/saaspo-com/blueprint.json",
+      "desktop": "yoink/saaspo-com/desktop.png"
+    },
+    "stats": {
+      "title": "The best SaaS Web Design Inspiration | Saaspo",
+      "components": 11,
+      "palette_tokens": 4,
+      "typography_roles": 7,
+      "bands": 5,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "saaspo-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://sceneries.ai/",
+    "host": "sceneries.ai",
+    "slug": "sceneries-ai",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 101.56,
+    "artifacts": {
+      "tokens": "yoink/sceneries-ai/tokens.json",
+      "components": "yoink/sceneries-ai/components.json",
+      "blueprint": "yoink/sceneries-ai/blueprint.json",
+      "desktop": "yoink/sceneries-ai/desktop.png"
+    },
+    "stats": {
+      "title": "Sceneries – Curated AI Images & Prompts",
+      "components": 13,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "sceneries-ai",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://scrolltide.co/",
+    "host": "scrolltide.co",
+    "slug": "scrolltide-co",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "timeout",
+    "error": "timeout after 150s",
+    "duration_sec": 150.19,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "resource_slug": "scrolltide-co",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://shadergradient.co/",
+    "host": "shadergradient.co",
+    "slug": "shadergradient-co",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "timeout",
+    "error": "timeout after 150s",
+    "duration_sec": 150.11,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "resource_slug": "shadergradient-co",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://shotbase.com/",
+    "host": "shotbase.com",
+    "slug": "shotbase-com",
+    "ref_count": 3,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 81.21,
+    "artifacts": {
+      "tokens": "yoink/shotbase-com/tokens.json",
+      "components": "yoink/shotbase-com/components.json",
+      "blueprint": "yoink/shotbase-com/blueprint.json",
+      "desktop": "yoink/shotbase-com/desktop.png"
+    },
+    "stats": {
+      "title": "Shotbase — Capture, Record, Edit, and Share in One Place",
+      "components": 24,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "shotbase-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://shotreel.app/",
+    "host": "shotreel.app",
+    "slug": "shotreel-app",
+    "ref_count": 5,
+    "relevance": "core",
+    "status": "timeout",
+    "error": "timeout after 150s",
+    "duration_sec": 150.15,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "retry": {
+      "status": "timeout",
+      "error": "timeout after 420s",
+      "duration_sec": 420.14
+    },
+    "resource_slug": "shotreel-app",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://shots.so/",
+    "host": "shots.so",
+    "slug": "shots-so",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 23.71,
+    "artifacts": {
+      "tokens": "yoink/shots-so/tokens.json",
+      "components": "yoink/shots-so/components.json",
+      "blueprint": "yoink/shots-so/blueprint.json",
+      "desktop": "yoink/shots-so/desktop.png"
+    },
+    "stats": {
+      "title": "Shots - Create Amazing Mockups",
+      "components": 23,
+      "palette_tokens": 10,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "shots-so",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://skill.lounchpad.com/",
+    "host": "skill.lounchpad.com",
+    "slug": "skill-lounchpad-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 6.88,
+    "artifacts": {
+      "tokens": "yoink/skill-lounchpad-com/tokens.json",
+      "components": "yoink/skill-lounchpad-com/components.json",
+      "blueprint": "yoink/skill-lounchpad-com/blueprint.json",
+      "desktop": "yoink/skill-lounchpad-com/desktop.png"
+    },
+    "stats": {
+      "title": "Deployment Paused",
+      "components": 0,
+      "palette_tokens": 3,
+      "typography_roles": 7,
+      "bands": 0,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "skill-lounchpad-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://slidshift.com/",
+    "host": "slidshift.com",
+    "slug": "slidshift-com",
+    "ref_count": 5,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 32.21,
+    "artifacts": {
+      "tokens": "yoink/slidshift-com/tokens.json",
+      "components": "yoink/slidshift-com/components.json",
+      "blueprint": "yoink/slidshift-com/blueprint.json",
+      "desktop": "yoink/slidshift-com/desktop.png"
+    },
+    "stats": {
+      "title": "Presentation slides for Figma, PowerPoint, Keynote and AI · Slidshift",
+      "components": 10,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 6,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "slidshift-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://smoothui.dev/",
+    "host": "smoothui.dev",
+    "slug": "smoothui-dev",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 35.27,
+    "artifacts": {
+      "tokens": "yoink/smoothui-dev/tokens.json",
+      "components": "yoink/smoothui-dev/components.json",
+      "blueprint": "yoink/smoothui-dev/blueprint.json",
+      "desktop": "yoink/smoothui-dev/desktop.png"
+    },
+    "stats": {
+      "title": "SmoothUI - Animated React Components for shadcn/ui | Motion & Tailwind",
+      "components": 41,
+      "palette_tokens": 1,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "smoothui-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://spell.sh/",
+    "host": "spell.sh",
+    "slug": "spell-sh",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 25.88,
+    "artifacts": {
+      "tokens": "yoink/spell-sh/tokens.json",
+      "components": "yoink/spell-sh/components.json",
+      "blueprint": "yoink/spell-sh/blueprint.json",
+      "desktop": "yoink/spell-sh/desktop.png"
+    },
+    "stats": {
+      "title": "Spell UI",
+      "components": 7,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "spell-sh",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://spottedinprod.com/",
+    "host": "spottedinprod.com",
+    "slug": "spottedinprod-com",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 54.71,
+    "artifacts": {
+      "tokens": "yoink/spottedinprod-com/tokens.json",
+      "components": "yoink/spottedinprod-com/components.json",
+      "blueprint": "yoink/spottedinprod-com/blueprint.json",
+      "desktop": "yoink/spottedinprod-com/desktop.png"
+    },
+    "stats": {
+      "title": "Spotted in Prod — The very best of iOS",
+      "components": 11,
+      "palette_tokens": 3,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "spottedinprod-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://squoosh.app/",
+    "host": "squoosh.app",
+    "slug": "squoosh-app",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 22.72,
+    "artifacts": {
+      "tokens": "yoink/squoosh-app/tokens.json",
+      "components": "yoink/squoosh-app/components.json",
+      "blueprint": "yoink/squoosh-app/blueprint.json",
+      "desktop": "yoink/squoosh-app/desktop.png"
+    },
+    "stats": {
+      "title": "Squoosh",
+      "components": 4,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "squoosh-app",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://storyset.com/",
+    "host": "storyset.com",
+    "slug": "storyset-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 16.17,
+    "artifacts": {
+      "tokens": "yoink/storyset-com/tokens.json",
+      "components": "yoink/storyset-com/components.json",
+      "blueprint": "yoink/storyset-com/blueprint.json",
+      "desktop": "yoink/storyset-com/desktop.png"
+    },
+    "stats": {
+      "title": "Storyset | Customize, animate and download illustration for free",
+      "components": 7,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "storyset-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://svgl.app/",
+    "host": "svgl.app",
+    "slug": "svgl-app",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 14.26,
+    "artifacts": {
+      "tokens": "yoink/svgl-app/tokens.json",
+      "components": "yoink/svgl-app/components.json",
+      "blueprint": "yoink/svgl-app/blueprint.json",
+      "desktop": "yoink/svgl-app/desktop.png"
+    },
+    "stats": {
+      "title": "A beautiful library with SVG logos - Svgl",
+      "components": 9,
+      "palette_tokens": 2,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "svgl-app",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://svgrepo.com/",
+    "host": "svgrepo.com",
+    "slug": "svgrepo-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 19.73,
+    "artifacts": {
+      "tokens": "yoink/svgrepo-com/tokens.json",
+      "components": "yoink/svgrepo-com/components.json",
+      "blueprint": "yoink/svgrepo-com/blueprint.json",
+      "desktop": "yoink/svgrepo-com/desktop.png"
+    },
+    "stats": {
+      "title": "Vercel Security Checkpoint",
+      "components": 1,
+      "palette_tokens": 3,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "svgrepo-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://thecreativesystem.io/espace/r/hd3k6nx",
+    "host": "thecreativesystem.io",
+    "slug": "thecreativesystem-io",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 4.73,
+    "artifacts": {
+      "tokens": "yoink/thecreativesystem-io/tokens.json",
+      "components": "yoink/thecreativesystem-io/components.json",
+      "blueprint": "yoink/thecreativesystem-io/blueprint.json",
+      "desktop": "yoink/thecreativesystem-io/desktop.png"
+    },
+    "stats": {
+      "title": "Your resource is ready",
+      "components": 0,
+      "palette_tokens": 5,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "thecreativesystem-io",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://theinternetdesigns.com/",
+    "host": "theinternetdesigns.com",
+    "slug": "theinternetdesigns-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 23.1,
+    "artifacts": {
+      "tokens": "yoink/theinternetdesigns-com/tokens.json",
+      "components": "yoink/theinternetdesigns-com/components.json",
+      "blueprint": "yoink/theinternetdesigns-com/blueprint.json",
+      "desktop": "yoink/theinternetdesigns-com/desktop.png"
+    },
+    "stats": {
+      "title": "The Internet Designs | UI Inspiration from X & Pinterest",
+      "components": 3,
+      "palette_tokens": 2,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "theinternetdesigns-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://tivollem.com/res/prggufq",
+    "host": "tivollem.com",
+    "slug": "tivollem-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 3.75,
+    "artifacts": {
+      "tokens": "yoink/tivollem-com/tokens.json",
+      "components": "yoink/tivollem-com/components.json",
+      "blueprint": "yoink/tivollem-com/blueprint.json",
+      "desktop": "yoink/tivollem-com/desktop.png"
+    },
+    "stats": {
+      "title": "Your resource is ready",
+      "components": 0,
+      "palette_tokens": 5,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "tivollem-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://toolcraft.sh/",
+    "host": "toolcraft.sh",
+    "slug": "toolcraft-sh",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 21.8,
+    "artifacts": {
+      "tokens": "yoink/toolcraft-sh/tokens.json",
+      "components": "yoink/toolcraft-sh/components.json",
+      "blueprint": "yoink/toolcraft-sh/blueprint.json",
+      "desktop": "yoink/toolcraft-sh/desktop.png"
+    },
+    "stats": {
+      "title": "Toolcraft – Build your own design apps with AI.",
+      "components": 25,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "toolcraft-sh",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://transitions.dev/",
+    "host": "transitions.dev",
+    "slug": "transitions-dev",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 30.62,
+    "artifacts": {
+      "tokens": "yoink/transitions-dev/tokens.json",
+      "components": "yoink/transitions-dev/components.json",
+      "blueprint": "yoink/transitions-dev/blueprint.json",
+      "desktop": "yoink/transitions-dev/desktop.png"
+    },
+    "stats": {
+      "title": "Transitions.dev: UI transitions for AI agents",
+      "components": 21,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 10,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "transitions-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://tweakcn.com/",
+    "host": "tweakcn.com",
+    "slug": "tweakcn-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 43.9,
+    "artifacts": {
+      "tokens": "yoink/tweakcn-com/tokens.json",
+      "components": "yoink/tweakcn-com/components.json",
+      "blueprint": "yoink/tweakcn-com/blueprint.json",
+      "desktop": "yoink/tweakcn-com/desktop.png"
+    },
+    "stats": {
+      "title": "Beautiful themes for shadcn/ui — tweakcn | Theme Editor & Generator",
+      "components": 14,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "tweakcn-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://typescale.com/",
+    "host": "typescale.com",
+    "slug": "typescale-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 9.56,
+    "artifacts": {
+      "tokens": "yoink/typescale-com/tokens.json",
+      "components": "yoink/typescale-com/components.json",
+      "blueprint": "yoink/typescale-com/blueprint.json",
+      "desktop": "yoink/typescale-com/desktop.png"
+    },
+    "stats": {
+      "title": "Typescale - Create stunning typography, generate CSS, and find inspiration.",
+      "components": 5,
+      "palette_tokens": 11,
+      "typography_roles": 7,
+      "bands": 4,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "typescale-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://uberdesigner.ai/",
+    "host": "uberdesigner.ai",
+    "slug": "uberdesigner-ai",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 16.21,
+    "artifacts": {
+      "tokens": "yoink/uberdesigner-ai/tokens.json",
+      "components": "yoink/uberdesigner-ai/components.json",
+      "blueprint": "yoink/uberdesigner-ai/blueprint.json",
+      "desktop": "yoink/uberdesigner-ai/desktop.png"
+    },
+    "stats": {
+      "title": "uberdesigner – AI Website Templates & UI Components for Claude, Codex & Cursor",
+      "components": 22,
+      "palette_tokens": 14,
+      "typography_roles": 7,
+      "bands": 4,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "uberdesigner-ai",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://ui-journey.bymona.dev/",
+    "host": "ui-journey.bymona.dev",
+    "slug": "ui-journey-bymona-dev",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 7.0,
+    "artifacts": {
+      "tokens": "yoink/ui-journey-bymona-dev/tokens.json",
+      "components": "yoink/ui-journey-bymona-dev/components.json",
+      "blueprint": "yoink/ui-journey-bymona-dev/blueprint.json",
+      "desktop": "yoink/ui-journey-bymona-dev/desktop.png"
+    },
+    "stats": {
+      "title": "UI Journey Review",
+      "components": 5,
+      "palette_tokens": 0,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "ui-journey-bymona-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://ui-skills.com/",
+    "host": "ui-skills.com",
+    "slug": "ui-skills-com",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 7.9,
+    "artifacts": {
+      "tokens": "yoink/ui-skills-com/tokens.json",
+      "components": "yoink/ui-skills-com/components.json",
+      "blueprint": "yoink/ui-skills-com/blueprint.json",
+      "desktop": "yoink/ui-skills-com/desktop.png"
+    },
+    "stats": {
+      "title": "UI Skills for Design Engineers | UI Skills",
+      "components": 10,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "ui-skills-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://ui.aceternity.com/",
+    "host": "ui.aceternity.com",
+    "slug": "ui-aceternity-com",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 85.51,
+    "artifacts": {
+      "tokens": "yoink/ui-aceternity-com/tokens.json",
+      "components": "yoink/ui-aceternity-com/components.json",
+      "blueprint": "yoink/ui-aceternity-com/blueprint.json",
+      "desktop": "yoink/ui-aceternity-com/desktop.png"
+    },
+    "stats": {
+      "title": "Aceternity UI — React & Tailwind CSS Component Library",
+      "components": 29,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "ui-aceternity-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://ui.shadcn.com/",
+    "host": "ui.shadcn.com",
+    "slug": "ui-shadcn-com",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 12.81,
+    "artifacts": {
+      "tokens": "yoink/ui-shadcn-com/tokens.json",
+      "components": "yoink/ui-shadcn-com/components.json",
+      "blueprint": "yoink/ui-shadcn-com/blueprint.json",
+      "desktop": "yoink/ui-shadcn-com/desktop.png"
+    },
+    "stats": {
+      "title": "shadcn/ui - The Foundation for your Design System",
+      "components": 13,
+      "palette_tokens": 2,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "ui-shadcn-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://uiarc.dev/",
+    "host": "uiarc.dev",
+    "slug": "uiarc-dev",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 56.01,
+    "artifacts": {
+      "tokens": "yoink/uiarc-dev/tokens.json",
+      "components": "yoink/uiarc-dev/components.json",
+      "blueprint": "yoink/uiarc-dev/blueprint.json",
+      "desktop": "yoink/uiarc-dev/desktop.png"
+    },
+    "stats": {
+      "title": "Arc UI: the React UI library your AI agents can build with",
+      "components": 16,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "uiarc-dev",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://uiverse.io/",
+    "host": "uiverse.io",
+    "slug": "uiverse-io",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 2.2,
+    "artifacts": {
+      "tokens": "yoink/uiverse-io/tokens.json",
+      "components": "yoink/uiverse-io/components.json",
+      "blueprint": "yoink/uiverse-io/blueprint.json",
+      "desktop": "yoink/uiverse-io/desktop.png"
+    },
+    "stats": {
+      "title": "Attention Required! | Cloudflare",
+      "components": 2,
+      "palette_tokens": 5,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "uiverse-io",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://uizze.com/",
+    "host": "uizze.com",
+    "slug": "uizze-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 8.76,
+    "artifacts": {
+      "tokens": "yoink/uizze-com/tokens.json",
+      "components": "yoink/uizze-com/components.json",
+      "blueprint": "yoink/uizze-com/blueprint.json",
+      "desktop": "yoink/uizze-com/desktop.png"
+    },
+    "stats": {
+      "title": "Uizze: UI taste for AI agents",
+      "components": 8,
+      "palette_tokens": 7,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "uizze-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://unicorn.studio/",
+    "host": "unicorn.studio",
+    "slug": "unicorn-studio",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "timeout",
+    "error": "timeout after 150s",
+    "duration_sec": 150.13,
+    "artifacts": {},
+    "stats": {},
+    "attempt": 1,
+    "resource_slug": "unicorn-studio",
+    "artifacts_present": false
+  },
+  {
+    "url": "https://useplanes.com/",
+    "host": "useplanes.com",
+    "slug": "useplanes-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 111.17,
+    "artifacts": {
+      "tokens": "yoink/useplanes-com/tokens.json",
+      "components": "yoink/useplanes-com/components.json",
+      "blueprint": "yoink/useplanes-com/blueprint.json",
+      "desktop": "yoink/useplanes-com/desktop.png"
+    },
+    "stats": {
+      "title": "Animated React components for shadcn/ui and Next.js · Planes",
+      "components": 17,
+      "palette_tokens": 16,
+      "typography_roles": 7,
+      "bands": 2,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "useplanes-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://vibrant.design/",
+    "host": "vibrant.design",
+    "slug": "vibrant-design",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 26.27,
+    "artifacts": {
+      "tokens": "yoink/vibrant-design/tokens.json",
+      "components": "yoink/vibrant-design/components.json",
+      "blueprint": "yoink/vibrant-design/blueprint.json",
+      "desktop": "yoink/vibrant-design/desktop.png"
+    },
+    "stats": {
+      "title": "Vibrant Design - Best of the Internet",
+      "components": 6,
+      "palette_tokens": 5,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "vibrant-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://voyager.so/",
+    "host": "voyager.so",
+    "slug": "voyager-so",
+    "ref_count": 2,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 199.03,
+    "artifacts": {
+      "tokens": "yoink/voyager-so/tokens.json",
+      "components": "yoink/voyager-so/components.json",
+      "blueprint": "yoink/voyager-so/blueprint.json",
+      "desktop": "yoink/voyager-so/desktop.png"
+    },
+    "stats": {
+      "title": "Voyager: the AI studio for video, animation, music and 3D",
+      "components": 14,
+      "palette_tokens": 10,
+      "typography_roles": 7,
+      "bands": 3,
+      "themePolarity": "dark"
+    },
+    "attempt": 2,
+    "first_attempt_status": "timeout",
+    "first_attempt_error": "timeout after 150s",
+    "resource_slug": "voyager-so",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://wedoflow.com/",
+    "host": "wedoflow.com",
+    "slug": "wedoflow-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 20.25,
+    "artifacts": {
+      "tokens": "yoink/wedoflow-com/tokens.json",
+      "components": "yoink/wedoflow-com/components.json",
+      "blueprint": "yoink/wedoflow-com/blueprint.json",
+      "desktop": "yoink/wedoflow-com/desktop.png"
+    },
+    "stats": {
+      "title": "Premium Webflow Template Designs | Wedoflow",
+      "components": 7,
+      "palette_tokens": 14,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "dark"
+    },
+    "attempt": 1,
+    "resource_slug": "wedoflow-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://whirrls.com/",
+    "host": "whirrls.com",
+    "slug": "whirrls-com",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 48.4,
+    "artifacts": {
+      "tokens": "yoink/whirrls-com/tokens.json",
+      "components": "yoink/whirrls-com/components.json",
+      "blueprint": "yoink/whirrls-com/blueprint.json",
+      "desktop": "yoink/whirrls-com/desktop.png"
+    },
+    "stats": {
+      "title": "Whirrls",
+      "components": 20,
+      "palette_tokens": 8,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "whirrls-com",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://winkfold.akoder.xyz/",
+    "host": "winkfold.akoder.xyz",
+    "slug": "winkfold-akoder-xyz",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 15.7,
+    "artifacts": {
+      "tokens": "yoink/winkfold-akoder-xyz/tokens.json",
+      "components": "yoink/winkfold-akoder-xyz/components.json",
+      "blueprint": "yoink/winkfold-akoder-xyz/blueprint.json",
+      "desktop": "yoink/winkfold-akoder-xyz/desktop.png"
+    },
+    "stats": {
+      "title": "Winkfold — Animated SVG Avatars for React, RSC & the Web",
+      "components": 7,
+      "palette_tokens": 6,
+      "typography_roles": 7,
+      "bands": 6,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "winkfold-akoder-xyz",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://wobli.space/",
+    "host": "wobli.space",
+    "slug": "wobli-space",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 16.01,
+    "artifacts": {
+      "tokens": "yoink/wobli-space/tokens.json",
+      "components": "yoink/wobli-space/components.json",
+      "blueprint": "yoink/wobli-space/blueprint.json",
+      "desktop": "yoink/wobli-space/desktop.png"
+    },
+    "stats": {
+      "title": "Free Animated Isometric Illustrations, Customizable · wobli",
+      "components": 15,
+      "palette_tokens": 9,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "wobli-space",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://wonderlist.design/",
+    "host": "wonderlist.design",
+    "slug": "wonderlist-design",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 45.73,
+    "artifacts": {
+      "tokens": "yoink/wonderlist-design/tokens.json",
+      "components": "yoink/wonderlist-design/components.json",
+      "blueprint": "yoink/wonderlist-design/blueprint.json",
+      "desktop": "yoink/wonderlist-design/desktop.png"
+    },
+    "stats": {
+      "title": "127 Premium Figma Website Designs | Wonderlist",
+      "components": 18,
+      "palette_tokens": 14,
+      "typography_roles": 7,
+      "bands": 1,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "wonderlist-design",
+    "artifacts_present": true
+  },
+  {
+    "url": "https://wowww.art/",
+    "host": "wowww.art",
+    "slug": "wowww-art",
+    "ref_count": 1,
+    "relevance": "core",
+    "status": "succeeded",
+    "error": null,
+    "duration_sec": 70.62,
+    "artifacts": {
+      "tokens": "yoink/wowww-art/tokens.json",
+      "components": "yoink/wowww-art/components.json",
+      "blueprint": "yoink/wowww-art/blueprint.json",
+      "desktop": "yoink/wowww-art/desktop.png"
+    },
+    "stats": {
+      "title": "wowww Studio",
+      "components": 23,
+      "palette_tokens": 14,
+      "typography_roles": 7,
+      "bands": 10,
+      "themePolarity": "light"
+    },
+    "attempt": 1,
+    "resource_slug": "wowww-art",
+    "artifacts_present": true
+  }
+]

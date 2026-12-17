@@ -1,0 +1,18 @@
+{
+  "url": "https://premotio.com/",
+  "host": "premotio.com",
+  "slug": "premotio-com",
+  "status": "succeeded",
+  "duration_sec": 30.34,
+  "stats": {
+    "title": "premotio — finished design into polished motion",
+    "components": 9,
+    "palette_tokens": 7,
+    "typography_roles": 7,
+    "bands": 1,
+    "themePolarity": "light"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

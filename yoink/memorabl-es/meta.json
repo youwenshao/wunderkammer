@@ -1,0 +1,18 @@
+{
+  "url": "https://memorabl.es/",
+  "host": "memorabl.es",
+  "slug": "memorabl-es",
+  "status": "succeeded",
+  "duration_sec": 13.42,
+  "stats": {
+    "title": "Memorables — Curated Design Inspiration",
+    "components": 12,
+    "palette_tokens": 6,
+    "typography_roles": 7,
+    "bands": 10,
+    "themePolarity": "dark"
+  },
+  "attempt": 1,
+  "first_attempt_status": null,
+  "tool": "youwenshao/yoink 0.1.0 (capture -> normalize -> distill; desktop 1440x900 only)"
+}

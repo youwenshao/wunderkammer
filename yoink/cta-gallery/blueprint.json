@@ -1,0 +1,71 @@
+{
+  "url": "https://cta.gallery/",
+  "pathname": "/",
+  "viewportWidth": 1440,
+  "pageHeight": 4701,
+  "bands": [
+    {
+      "id": "band-1",
+      "index": 0,
+      "role": "pricing",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 4701
+      },
+      "domRootNodeIds": [
+        "yn-2"
+      ],
+      "visualBoundaryY": [
+        4417,
+        4618
+      ],
+      "domBoundaryY": [
+        0,
+        4701
+      ],
+      "agreementScore": 0.043,
+      "layoutKind": "stack",
+      "columnCount": 1,
+      "componentInstanceIds": [
+        "comp-mediacard-inst-1",
+        "comp-mediacard-inst-2",
+        "comp-mediacard-inst-3",
+        "comp-mediacard2-inst-1",
+        "comp-mediacard2-inst-2",
+        "comp-mediacard2-inst-3",
+        "comp-mediacard2-inst-4",
+        "comp-mediacard2-inst-5",
+        "comp-mediacard2-inst-6",
+        "comp-mediacard2-inst-7",
+        "comp-mediacard2-inst-8",
+        "comp-mediacard2-inst-9",
+        "comp-mediacard2-inst-10",
+        "comp-mediacard2-inst-11",
+        "comp-mediacard2-inst-12",
+        "comp-mediacard2-inst-13",
+        "comp-mediacard2-inst-14",
+        "comp-mediacard2-inst-15",
+        "comp-mediacard2-inst-16",
+        "comp-mediacard3-inst-1",
+        "comp-mediacard3-inst-2",
+        "comp-mediacard3-inst-3",
+        "comp-mediacard4-inst-1",
+        "comp-mediacard4-inst-2",
+        "comp-mediacard4-inst-3",
+        "comp-featurecard-inst-1",
+        "comp-featurecard-inst-2",
+        "comp-actionbutton-inst-1",
+        "comp-actionbutton-inst-2",
+        "comp-featurecard2-inst-1",
+        "comp-featurecard2-inst-2",
+        "comp-navbar-inst-1",
+        "comp-footer-inst-1"
+      ],
+      "hasCanvas": false
+    }
+  ],
+  "multimodalAgreement": 0.043,
+  "annotatedSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1440 4701\" width=\"1440\" height=\"4701\">\n  <rect x=\"0\" y=\"0\" width=\"1440\" height=\"4701\" fill=\"#f8fafc\" />\n  <g>\n  <rect x=\"4\" y=\"2\" width=\"1432\" height=\"4697\" fill=\"#f59e0b\" fill-opacity=\"0.08\" stroke=\"#f59e0b\" stroke-width=\"2\" rx=\"6\" />\n  <rect x=\"12\" y=\"10\" width=\"160\" height=\"24\" fill=\"#f59e0b\" rx=\"4\" />\n  <text x=\"20\" y=\"26\" fill=\"#ffffff\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"600\">1. pricing (stack)</text>\n</g>\n</svg>"
+}
