@@ -90,8 +90,9 @@ for f in (ROOT / 'raw').rglob('*.json'):
 
 LINK = re.compile(r'!?\[[^\]]*\]\(([^)\s]+)(?:\s+"[^"]*")?\)')
 checked = 0
+SKIP_DIRS = {'.git', 'node_modules', 'dist'}
 for f in list(ROOT.rglob('*.md')):
-    if '.git' in f.parts: continue
+    if any(part in SKIP_DIRS for part in f.parts): continue
     text = f.read_text(encoding='utf-8')
     body = re.sub(r'````.*?````', '', text, flags=re.S)
     body = re.sub(r'```.*?```', '', body, flags=re.S)
