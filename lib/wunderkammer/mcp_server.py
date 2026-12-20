@@ -7,7 +7,7 @@ from pathlib import Path
 
 from wunderkammer import catalogue
 from wunderkammer.awwwards import listing_url
-from wunderkammer.jobs import enqueue_job, get_job, started_today
+from wunderkammer.jobs import enqueue_job, get_job, normalize_tech_tags, started_today
 
 PROTOCOL = "2024-11-05"
 
@@ -72,6 +72,7 @@ TOOLS = [
                 "url": {"type": "string"},
                 "bands": {"type": "array", "items": {"type": "string"}},
                 "freshness": {"type": "string", "enum": ["reuse", "refresh"]},
+                "tech_tags": {"type": "array", "items": {"type": "string"}},
             },
             "required": ["url"],
         },
@@ -252,5 +253,11 @@ class McpApp:
                 return {"status": "ready", "slug": slug, "cache": "hit"}
         if started_today(self.runtime) >= self.daily_cap:
             return {"status": "daily_cap", "cap": self.daily_cap}
-        job = enqueue_job(self.runtime, url, bands, freshness)
-        return {"job_id": job["job_id"], "status": "queued", "bands": bands}
+        tech_tags = normalize_tech_tags(args.get("tech_tags"))
+        if not tech_tags:
+            slug = catalogue.find_existing_slug(self.library, url)
+            site = catalogue.get_site(self.library, slug) if slug else None
+            if site:
+                tech_tags = normalize_tech_tags(site.get("technologies"))
+        job = enqueue_job(self.runtime, url, bands, freshness, tech_tags)
+        return {"job_id": job["job_id"], "status": "queued", "bands": bands, "tech_tags": tech_tags}

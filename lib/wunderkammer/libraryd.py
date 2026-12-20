@@ -13,7 +13,7 @@ import yaml
 
 from wunderkammer import catalogue
 from wunderkammer.awwwards import AwwwardsClient
-from wunderkammer.jobs import enqueue_job, get_job
+from wunderkammer.jobs import enqueue_job, get_job, normalize_tech_tags
 from wunderkammer.mcp_server import McpApp
 from wunderkammer.sqlite_index import connect, connect_runtime, fts_query
 
@@ -104,7 +104,13 @@ def make_handler(state: LibraryState):
                 bands = body.get("bands") or ["hero"]
                 if "hero" not in bands:
                     bands = ["hero", *bands]
-                job = enqueue_job(state.runtime, body["url"], bands, body.get("freshness") or "reuse")
+                job = enqueue_job(
+                    state.runtime,
+                    body["url"],
+                    bands,
+                    body.get("freshness") or "reuse",
+                    normalize_tech_tags(body.get("tech_tags")),
+                )
                 self._send(202, {"job_id": job["job_id"], "status": "queued"})
                 return
             if parsed.path != "/mcp":

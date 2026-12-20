@@ -10,8 +10,9 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from wunderkammer.ingest import IngestError, ingest_yoink_output
-from wunderkammer.jobs import claim_job, get_job, started_today, update_job
+from wunderkammer.jobs import claim_job, get_job, normalize_tech_tags, started_today, update_job
 from wunderkammer.sites import slug_from_host
+from wunderkammer.sqlite_index import connect
 
 
 class WorkerError(Exception):
@@ -22,9 +23,69 @@ def default_ir_root() -> Path:
     return Path(os.environ.get("YOINK_IR_DIR", Path.home() / ".local" / "share" / "wunderkammer" / "yoink-jobs"))
 
 
-def run_lift_section(url: str, out_dir: Path, bands: list[str], *, yoink_bin: str, timeout: int) -> None:
+def lift_section_command(
+    yoink_bin: str,
+    url: str,
+    out_dir: Path,
+    bands: list[str],
+    tech_tags: list[str] | None = None,
+) -> list[str]:
+    cmd = [
+        yoink_bin,
+        "lift-section",
+        url,
+        "--out",
+        str(out_dir),
+        "--bands",
+        ",".join(bands),
+        "--slim-wunderkammer",
+    ]
+    tags = normalize_tech_tags(tech_tags)
+    if tags:
+        cmd.extend(["--tech-tags", ",".join(tags)])
+    return cmd
+
+
+def resolve_tech_tags(job: dict, library_db: Path, runtime_conn) -> list[str]:
+    tags = normalize_tech_tags(job.get("tech_tags"))
+    if tags:
+        return tags
+    url = job["url"]
+    if library_db.is_file():
+        library = connect(library_db)
+        try:
+            row = library.execute(
+                "SELECT technologies_json FROM sites WHERE live_url = ? OR awwwards_url = ?",
+                (url, url),
+            ).fetchone()
+        finally:
+            library.close()
+        if row:
+            tags = normalize_tech_tags(json.loads(row["technologies_json"] or "[]"))
+            if tags:
+                return tags
+    for cached in runtime_conn.execute(
+        "SELECT parsed_json FROM awwwards_cache WHERE kind = 'detail'"
+    ):
+        parsed = json.loads(cached["parsed_json"])
+        if parsed.get("live_url") == url or parsed.get("awwwards_url") == url:
+            tags = normalize_tech_tags(parsed.get("technologies"))
+            if tags:
+                return tags
+    return []
+
+
+def run_lift_section(
+    url: str,
+    out_dir: Path,
+    bands: list[str],
+    *,
+    yoink_bin: str,
+    timeout: int,
+    tech_tags: list[str] | None = None,
+) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
-    cmd = [yoink_bin, "lift-section", url, "--out", str(out_dir), "--bands", ",".join(bands)]
+    cmd = lift_section_command(yoink_bin, url, out_dir, bands, tech_tags)
     proc = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
     if proc.returncode != 0:
         raise WorkerError(proc.stderr.strip() or proc.stdout.strip() or "yoink lift-section failed")
@@ -52,6 +113,7 @@ def process_one(
     bands = job["bands"] or ["hero"]
     if "hero" not in bands:
         bands = ["hero", *bands]
+    tech_tags = resolve_tech_tags(job, library_db, runtime_conn)
     try:
         update_job(runtime_conn, job_id, stage="capture", progress=0.2)
         if runner:
@@ -63,6 +125,7 @@ def process_one(
                 bands,
                 yoink_bin=yoink_bin or os.environ.get("YOINK_BIN", "yoink"),
                 timeout=timeout,
+                tech_tags=tech_tags,
             )
         update_job(runtime_conn, job_id, stage="persist", progress=0.8)
         host = urlparse(job["url"]).hostname or "site"

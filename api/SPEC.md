@@ -106,7 +106,7 @@ Default bands are `hero` plus any requested band. Daily cap defaults to 40 start
 
 ## Lift contract
 
-Lifted code is structural: layout, Tailwind, type, colour, and motion, with neutralized placeholder copy and no asset bytes. `yoinkd` calls `yoink lift-section <url> --out <dir> --bands <comma-separated>`.
+Lifted code is structural: layout, Tailwind, type, colour, and motion, with neutralized placeholder copy and no asset bytes. `yoinkd` calls `yoink lift-section <url> --out <dir> --bands <comma-separated> --slim-wunderkammer`, and adds `--tech-tags <comma-separated>` when Awwwards technology tags are on the job or in catalogue metadata. `yoink` leaves `--slim-wunderkammer` off unless the caller asks for it.
 
 ## Non-goals
 

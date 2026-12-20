@@ -48,7 +48,7 @@ A cache hit (`freshness=reuse` and the live URL is already yoinked) returns `{st
 
 1. Search and read from the git checkout (`sites.jsonl`, `resources/`, `yoink/`).
 2. To request a new lift, call the Mac mini only if Tailscale and the bearer token are available:
-   `POST /v1/jobs` with `{"url":"https://example.com/","bands":["hero"],"freshness":"reuse"}`.
+   `POST /v1/jobs` with `{"url":"https://example.com/","bands":["hero"],"freshness":"reuse","tech_tags":["GSAP"]}`.
 3. If the Mac mini is unreachable, do not scrape Awwwards and do not start Chrome. Leave the job for a tailnet agent.
 
 ## Persist to GitHub
@@ -67,7 +67,9 @@ The helper switches from `main` onto `ingest/awwwards`, commits `yoink/`, `resou
 `yoinkd` invokes:
 
 ```bash
-yoink lift-section <url> --out <dir> --bands hero,footer
+yoink lift-section <url> --out <dir> --bands hero,footer --slim-wunderkammer
 ```
+
+`yoinkd` always passes `--slim-wunderkammer` so the five slim files are written next to `sections/`, `fonts.json`, and `libraries.json`. When the job or catalogue metadata has Awwwards technology tags, it also passes `--tech-tags GSAP,Lottie`. `--slim-wunderkammer` stays off by default in `yoink` itself.
 
 The output directory must contain the five slim files (`tokens.json`, `components.json`, `blueprint.json`, `meta.json`, `desktop.png`) and may contain `sections/<band-id>.tsx`, `.json`, and `.webp`, plus `fonts.json`, `libraries.json`, and `narrative.json`. Lifted TSX uses neutralized placeholder copy and no embedded asset bytes.

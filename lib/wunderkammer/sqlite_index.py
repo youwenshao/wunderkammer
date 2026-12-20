@@ -102,7 +102,8 @@ CREATE TABLE IF NOT EXISTS jobs (
   error TEXT,
   created_at REAL NOT NULL,
   started_at REAL,
-  finished_at REAL
+  finished_at REAL,
+  tech_tags_json TEXT NOT NULL DEFAULT '[]'
 );
 CREATE TABLE IF NOT EXISTS job_days (
   day TEXT PRIMARY KEY,
@@ -122,6 +123,9 @@ def connect(db_path: Path) -> sqlite3.Connection:
 def connect_runtime(db_path: Path) -> sqlite3.Connection:
     conn = connect(db_path)
     conn.executescript(RUNTIME_SCHEMA)
+    columns = {row[1] for row in conn.execute("PRAGMA table_info(jobs)")}
+    if "tech_tags_json" not in columns:
+        conn.execute("ALTER TABLE jobs ADD COLUMN tech_tags_json TEXT NOT NULL DEFAULT '[]'")
     conn.commit()
     return conn
 

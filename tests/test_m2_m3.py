@@ -23,7 +23,7 @@ from wunderkammer.jobs import enqueue_job  # noqa: E402
 from wunderkammer.libraryd import LibraryState, serve  # noqa: E402
 from wunderkammer.sqlite_index import connect, connect_runtime, rebuild_library  # noqa: E402
 from wunderkammer.sync_branch import SyncError, sync_ingest_branch  # noqa: E402
-from wunderkammer.yoinkd import process_one  # noqa: E402
+from wunderkammer.yoinkd import lift_section_command, process_one  # noqa: E402
 
 FIXTURES = ROOT / "tests" / "fixtures"
 
@@ -298,6 +298,59 @@ class ServiceTests(unittest.TestCase):
                 runner=runner,
             )
             self.assertEqual(capped["status"], "daily_cap")
+            runtime.close()
+
+    def test_lift_section_command_passes_slim_flag_and_tech_tags(self) -> None:
+        plain = lift_section_command("yoink", "https://example.test/", Path("/tmp/out"), ["hero"])
+        self.assertIn("--slim-wunderkammer", plain)
+        self.assertNotIn("--tech-tags", plain)
+        tagged = lift_section_command(
+            "yoink",
+            "https://quynh.moe/",
+            Path("/tmp/out"),
+            ["hero", "footer"],
+            ["GSAP", "Lottie"],
+        )
+        self.assertEqual(tagged[tagged.index("--tech-tags") + 1], "GSAP,Lottie")
+        self.assertIn("--slim-wunderkammer", tagged)
+
+    def test_worker_invokes_yoink_with_catalogue_tech_tags(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = make_repo(Path(tmp))
+            sites = root / "sites.jsonl"
+            row = json.loads(sites.read_text().splitlines()[0])
+            row["technologies"] = ["GSAP", "Vite"]
+            sites.write_text(json.dumps(row) + "\n", encoding="utf-8")
+            rebuild_library(root, root / ".index" / "library.sqlite")
+            runtime = connect_runtime(root / ".index" / "runtime.sqlite")
+            enqueue_job(runtime, "https://example.test/", ["hero"], "refresh")
+            record = Path(tmp) / "argv.json"
+            stub = Path(tmp) / "yoink-stub"
+            stub.write_text(
+                "#!/usr/bin/env python3\n"
+                "import json, sys\n"
+                "from pathlib import Path\n"
+                f"sys.path.insert(0, {str(ROOT / 'tests')!r})\n"
+                "from helpers import write_lift_output\n"
+                "args = sys.argv[1:]\n"
+                f"Path({str(record)!r}).write_text(json.dumps(args))\n"
+                "out = Path(args[args.index('--out') + 1])\n"
+                "write_lift_output(out, args[1])\n",
+                encoding="utf-8",
+            )
+            stub.chmod(0o755)
+            result = process_one(
+                root,
+                runtime,
+                root / ".index" / "library.sqlite",
+                yoink_bin=str(stub),
+                daily_cap=40,
+                ir_root=Path(tmp) / "ir",
+            )
+            self.assertEqual(result["status"], "ready", result)
+            argv = json.loads(record.read_text())
+            self.assertIn("--slim-wunderkammer", argv)
+            self.assertEqual(argv[argv.index("--tech-tags") + 1], "GSAP,Vite")
             runtime.close()
 
     def test_sync_helper_never_commits_main(self) -> None:

@@ -12,12 +12,27 @@ def utc_day(ts: float | None = None) -> str:
     return datetime.fromtimestamp(ts or time.time(), tz=timezone.utc).strftime("%Y-%m-%d")
 
 
-def enqueue_job(conn, url: str, bands: list[str], freshness: str = "reuse") -> dict:
+def normalize_tech_tags(tags) -> list[str]:
+    if not tags:
+        return []
+    if isinstance(tags, str):
+        parts = tags.split(",")
+    else:
+        parts = list(tags)
+    cleaned = []
+    for part in parts:
+        text = str(part).strip()
+        if text and text not in cleaned:
+            cleaned.append(text)
+    return cleaned
+
+
+def enqueue_job(conn, url: str, bands: list[str], freshness: str = "reuse", tech_tags=None) -> dict:
     job_id = uuid.uuid4().hex
     conn.execute(
-        """INSERT INTO jobs(job_id, url, bands_json, freshness, status, progress, stage, created_at)
-           VALUES (?,?,?,?, 'queued', 0, 'queued', ?)""",
-        (job_id, url, json.dumps(bands), freshness, time.time()),
+        """INSERT INTO jobs(job_id, url, bands_json, freshness, status, progress, stage, created_at, tech_tags_json)
+           VALUES (?,?,?,?, 'queued', 0, 'queued', ?, ?)""",
+        (job_id, url, json.dumps(bands), freshness, time.time(), json.dumps(normalize_tech_tags(tech_tags))),
     )
     conn.commit()
     return get_job(conn, job_id)
@@ -31,6 +46,7 @@ def get_job(conn, job_id: str) -> dict | None:
         "job_id": row["job_id"],
         "url": row["url"],
         "bands": json.loads(row["bands_json"]),
+        "tech_tags": json.loads(row["tech_tags_json"] or "[]"),
         "freshness": row["freshness"],
         "status": row["status"],
         "progress": row["progress"],
