@@ -5,6 +5,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+if len(sys.argv) > 1 and sys.argv[1] == '--root' and len(sys.argv) > 2:
+    ROOT = Path(sys.argv[2]).resolve()
 errors, notes = [], []
 def err(m): errors.append(m)
 
@@ -67,9 +69,29 @@ for f in res_files:
         if fm.get('slug') != f.stem: err('resources/%s slug mismatch' % f.name)
         ys = fm.get('yoink_slug')
         if ys and not (ROOT / 'yoink' / ys / 'tokens.json').is_file(): err('resources/%s yoink_slug missing' % f.name)
+        aw = fm.get('awwwards')
+        if aw is not None:
+            if not isinstance(aw, dict):
+                err('resources/%s awwwards must be a mapping' % f.name)
+            else:
+                for key in ('page_url', 'live_url'):
+                    if key in aw and aw[key] is not None and not isinstance(aw[key], str):
+                        err('resources/%s awwwards.%s must be a string' % (f.name, key))
+                for key in ('awards', 'categories', 'tags', 'technologies', 'colors', 'fonts'):
+                    if key in aw and not isinstance(aw[key], list):
+                        err('resources/%s awwwards.%s must be a list' % (f.name, key))
+        narrative = fm.get('narrative')
+        if narrative is not None:
+            if not isinstance(narrative, dict):
+                err('resources/%s narrative must be a mapping' % f.name)
+            else:
+                for key in ('voice', 'arc'):
+                    if key in narrative and not isinstance(narrative[key], list):
+                        err('resources/%s narrative.%s must be a list' % (f.name, key))
     except Exception as e:
         err('resources/%s frontmatter: %s' % (f.name, e))
 
+BAND = re.compile(r'^[a-z0-9][a-z0-9-]{0,63}$')
 for d in sorted((ROOT / 'yoink').iterdir()):
     if not d.is_dir(): continue
     for nm in ('tokens.json', 'components.json', 'blueprint.json', 'meta.json'):
@@ -78,6 +100,76 @@ for d in sorted((ROOT / 'yoink').iterdir()):
         try: json.loads(p.read_text())
         except Exception as e: err('yoink/%s/%s invalid JSON: %s' % (d.name, nm, e))
     if not (d / 'desktop.png').is_file(): err('yoink/%s missing desktop.png' % d.name)
+    for nm in ('fonts.json', 'libraries.json', 'narrative.json'):
+        p = d / nm
+        if not p.is_file(): continue
+        try:
+            payload = json.loads(p.read_text())
+        except Exception as e:
+            err('yoink/%s/%s invalid JSON: %s' % (d.name, nm, e)); continue
+        if not isinstance(payload, (dict, list)):
+            err('yoink/%s/%s must be a JSON object or array' % (d.name, nm))
+    sections = d / 'sections'
+    if sections.exists():
+        if not sections.is_dir():
+            err('yoink/%s/sections is not a directory' % d.name)
+        else:
+            stems = {}
+            for child in sorted(sections.iterdir()):
+                if not child.is_file():
+                    err('yoink/%s/sections/%s is not a file' % (d.name, child.name)); continue
+                if child.suffix not in ('.tsx', '.json', '.webp') or not BAND.match(child.stem):
+                    err('yoink/%s/sections/%s unexpected name' % (d.name, child.name)); continue
+                stems.setdefault(child.stem, set()).add(child.suffix)
+                if child.suffix == '.json':
+                    try:
+                        payload = json.loads(child.read_text())
+                    except Exception as e:
+                        err('yoink/%s/sections/%s invalid JSON: %s' % (d.name, child.name, e)); continue
+                    if not isinstance(payload, dict):
+                        err('yoink/%s/sections/%s must be a JSON object' % (d.name, child.name))
+                elif child.suffix == '.tsx':
+                    text = child.read_text(encoding='utf-8')
+                    if not text.strip():
+                        err('yoink/%s/sections/%s is empty' % (d.name, child.name))
+                    if 'data:image' in text or 'data:font' in text or 'data:application' in text:
+                        err('yoink/%s/sections/%s contains embedded asset bytes' % (d.name, child.name))
+                elif child.suffix == '.webp':
+                    raw = child.read_bytes()
+                    if len(raw) < 12 or raw[:4] != b'RIFF' or raw[8:12] != b'WEBP':
+                        err('yoink/%s/sections/%s is not a WebP file' % (d.name, child.name))
+            for stem, suffixes in stems.items():
+                missing = {'.tsx', '.json', '.webp'} - suffixes
+                if missing:
+                    err('yoink/%s/sections/%s missing %s' % (d.name, stem, ', '.join(sorted(missing))))
+
+sites_path = ROOT / 'sites.jsonl'
+site_slugs = set()
+site_count = 0
+if not sites_path.is_file():
+    err('sites.jsonl missing')
+else:
+    for n, line in enumerate(sites_path.read_text(encoding='utf-8').splitlines(), 1):
+        if not line.strip(): continue
+        try:
+            row = json.loads(line)
+        except Exception as e:
+            err('sites.jsonl:%d invalid JSON: %s' % (n, e)); continue
+        site_count += 1
+        for key in ('slug','title','live_url','source','awwwards_url','awards','categories','awwwards_tags','technologies','colors','fonts','score','awarded_on','resource_path','yoink_paths','summary'):
+            if key not in row: err('sites.jsonl row %s missing %s' % (row.get('slug'), key))
+        slug = row.get('slug')
+        if slug in site_slugs: err('duplicate site slug %s' % slug)
+        site_slugs.add(slug)
+        if row.get('source') not in ('x-like', 'awwwards', 'manual'):
+            err('sites.jsonl %s source %s' % (slug, row.get('source')))
+        for key in ('awards', 'categories', 'awwwards_tags', 'technologies', 'colors', 'fonts', 'yoink_paths'):
+            if key in row and not isinstance(row.get(key), list):
+                err('sites.jsonl %s %s must be a list' % (slug, key))
+        rp = ROOT / row.get('resource_path', '')
+        if not rp.is_file(): err('sites.jsonl %s missing resource %s' % (slug, row.get('resource_path')))
+        for pth in row.get('yoink_paths') or []:
+            if not (ROOT / pth).is_file(): err('sites.jsonl %s missing yoink path %s' % (slug, pth))
 
 try:
     man = json.loads((ROOT / 'yoink_manifest.json').read_text())
@@ -113,7 +205,7 @@ try:
 except FileNotFoundError:
     notes.append('git not installed')
 
-print('items indexed: %d, item files: %d, resources: %d, yoink dirs: %d, relative links checked: %d' % (len(rows), len(item_files), len(res_files), len([d for d in (ROOT/'yoink').iterdir() if d.is_dir()]), checked))
+print('items indexed: %d, item files: %d, resources: %d, sites: %d, yoink dirs: %d, relative links checked: %d' % (len(rows), len(item_files), len(res_files), site_count, len([d for d in (ROOT/'yoink').iterdir() if d.is_dir()]), checked))
 for n in notes: print(n)
 if errors:
     print('FAILED: %d error(s)' % len(errors))
