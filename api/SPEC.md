@@ -1,65 +1,116 @@
-# Spec - UI/UX library search API (Mac mini)
+# Spec - UI/UX library search API, MCP, and JIT yoink
 
-Status: specification only; nothing here is implemented yet.
+Status: implemented for local Mac mini use. `main` remains the canonical merged catalogue.
+
+## Processes
+
+| Process | Role |
+|---|---|
+| `libraryd` | Read-only HTTP API and MCP. Serves SQLite. Enqueues yoink jobs. Does not launch Chrome. |
+| `yoinkd` | Claims one job at a time, runs `yoink lift-section`, ingests the output, rebuilds SQLite. |
+| `scripts/sync_ingest_branch.py` | Commits catalogue files to `ingest/awwwards`. Never commits or pushes `main`. |
 
 ## Base
-- Base URL (example): `http://mac-mini.tailnet:8787`
-- Protocol: HTTP/JSON, read-only (GET only)
-- Auth: Tailscale network isolation (bind to the Tailscale interface only); optional `Authorization: Bearer <token>` for clients
+
+- Base URL (example): `http://<tailscale-ip>:8787`
+- Bind: Tailscale IPv4, or loopback for local tests. A non-loopback bind requires `LIBRARYD_TOKEN`.
+- Auth: `Authorization: Bearer <token>` on every route except `/health`.
+- HTTP catalogue routes are GET, plus `POST /v1/jobs` and `POST /mcp`.
 
 ## Sync model
-1. Working copy: `~/src/wunderkammer` (git clone of the GitHub repo (`youwenshao/wunderkammer`), which stays canonical).
-2. Every 15-60 minutes (launchd) or on webhook: `git pull --ff-only && python3 scripts/build_index.py && python3 scripts/reindex_sqlite.py`.
-3. Index DB: `~/src/wunderkammer/.index/library.sqlite` (gitignored, rebuilt from the repo; never edited by hand).
-4. If the pull is not fast-forward or validation fails, keep serving the previous index and report it in `/health`.
 
-### Tables (logical)
-- `items(id PK, title, kind, relevance, author, posted_at, post_url, item_path, summary, tags_json, external_urls_json, resource_slugs_json, yoink_paths_json)` - loaded from `index.jsonl`
-- `item_tags(item_id, tag)`, `item_resources(item_id, slug)` - for exact filters
-- `items_fts` - FTS5 over title, summary, tags, original post text and listed points from `items/*.md`
-- `resources(slug PK, host, urls_json, mention_count, yoink_status, yoink_slug, body)` - loaded from `resources/*.md` frontmatter
-- `resources_fts` - FTS5 over slug, host, urls and body
-- `yoink(slug PK, url, theme_polarity, tokens_json, components_json, blueprint_json)` - loaded from `yoink/<slug>/`
-- Optional later: `embeddings(doc_id, kind, vector)` via sqlite-vec and a local embedding model
+1. Working copy: `~/src/wunderkammer`.
+2. `libraryd` and `yoinkd` read and write this working copy and `.index/library.sqlite`.
+3. A successful yoink is visible to local agents as soon as ingest finishes. It does not wait for GitHub.
+4. `scripts/sync_ingest_branch.py` commits `yoink/`, `resources/`, and `sites.jsonl` on `ingest/awwwards`.
+5. A pull request merges that branch into `main`. The Mac mini then fast-forwards `main`.
+6. `.index/library.sqlite` is rebuilt from the repo. `.index/runtime.sqlite` holds the job queue and the Awwwards cache. Both stay gitignored.
+7. Raw capture IR lives in `YOINK_IR_DIR`, outside git.
 
-## Endpoints
+### Catalogue files
+
+- `index.jsonl` and `items/*.md` stay the X-like catalogue.
+- `sites.jsonl` is one row per website: `slug`, `title`, `live_url`, `source` (`x-like`, `awwwards`, `manual`), Awwwards fields, `resource_path`, `yoink_paths`, `summary`.
+- `resources/<slug>.md` may include optional `awwwards:` and `narrative:` frontmatter.
+- `yoink/<slug>/` still requires `tokens.json`, `components.json`, `blueprint.json`, `meta.json`, and `desktop.png`.
+- Optional when present: `sections/<band-id>.tsx`, `sections/<band-id>.json`, `sections/<band-id>.webp`, `fonts.json`, `libraries.json`, `narrative.json`. A band must include all three section files. Section TSX must not embed `data:` asset bytes.
+
+### SQLite
+
+Library database, rebuilt by `scripts/reindex_sqlite.py`:
+
+- `items`, `item_tags`, `item_resources`, `items_fts`
+- `resources`, `resources_fts`
+- `yoink`
+- `sites`, `sites_fts`
+- `sections`
+
+Runtime database:
+
+- `jobs`
+- `job_days`
+- `awwwards_cache`
+
+## HTTP endpoints
 
 ### GET /health
-`{ok, git_sha, indexed_at, item_count, resource_count, yoink_count, stale_reason?}`
+`{ok, item_count, resource_count, yoink_count, site_count}`
 
 ### GET /v1/search
-Params: `q` (FTS query), `kind` (repeatable), `tag` (repeatable, AND), `relevance` (`core`|`borderline`), `has_yoink` (`true`|`false`), `limit` (1-50, default 20), `offset`.
-Response: `{total, results: [{id, title, kind, tags, relevance, summary, item_path, resource_slugs, yoink_paths, score}]}`.
+Params: `q`, `limit`. FTS over items. `{total, results}`.
 
 ### GET /v1/items/{id}
-Index row plus the item Markdown body and frontmatter. 404 if unknown.
+Item row plus Markdown body.
 
-### GET /v1/resources
-Params: `q`, `yoink_status`, `limit`, `offset`. Lists resource summaries.
+### GET /v1/resources and GET /v1/resources/{slug}
+Resource listing and one resource row.
 
-### GET /v1/resources/{slug}
-Resource frontmatter, Markdown body, yoink status and token digest.
-
-### GET /v1/yoink/{slug}/tokens, /components, /blueprint
-Raw JSON artifact, or 404.
-
-### GET /v1/yoink/{slug}/screenshot
-`desktop.png` bytes (`image/png`).
+### GET /v1/yoink/{slug}/tokens, /components, /blueprint, /screenshot
+Stored artifact, or 404.
 
 ### GET /v1/taxonomy
 Parsed `taxonomy.yaml`.
 
-## MCP tool mapping
-| MCP tool | Endpoint |
+### POST /v1/jobs
+Body: `{url, bands?, freshness?}`. Returns `{job_id, status: "queued"}`. Cloud agents use this when they can reach the Mac mini.
+
+### GET /v1/jobs/{job_id}
+Job status.
+
+## MCP
+
+`POST /mcp` speaks JSON-RPC. `initialize`, `tools/list`, and `tools/call` are supported.
+
+| Tool | Behaviour |
 |---|---|
-| `search_items` | `/v1/search` |
-| `get_item` | `/v1/items/{id}` |
-| `list_resources` | `/v1/resources` |
-| `get_resource` | `/v1/resources/{slug}` |
-| `get_yoink_tokens` | `/v1/yoink/{slug}/tokens` |
-| `get_taxonomy` | `/v1/taxonomy` |
+| `search_references` | Local FTS first. `source=awwwards` or `all` may fetch one Awwwards axis. |
+| `get_reference` | Site digest, band index, fonts, libraries, narrative. |
+| `get_section` | Lifted TSX when present, otherwise the blueprint band and `lift: missing`. |
+| `get_tokens` | `tokens.json`. |
+| `get_taxonomy` | Taxonomy. |
+| `yoink_reference` | Cache hit returns immediately. Otherwise enqueues and returns `job_id`. |
+| `get_yoink_job` | Poll status, progress, slug, or error. |
+
+When `tools/call` for `yoink_reference` includes `_meta.progressToken`, the response is `text/event-stream` and includes `notifications/progress` until the job finishes.
+
+Default bands are `hero` plus any requested band. Daily cap defaults to 40 started jobs.
+
+## Awwwards discovery
+
+- One axis per request: award, category, tag, or technology. Two axes return `single_axis_required`.
+- At most one Awwwards request every 2 seconds.
+- Listing cache TTL is 12 hours (inside the 6–24 hour window). Detail cache TTL is 7 days.
+- Colour and font filter cached or freshly fetched detail pages. They are not a second live axis.
+- HTTP 403, 429, or a captcha page sets `discovery_degraded: true` and returns the last cached payload when one exists.
+- The adapter does not solve captchas.
+
+## Lift contract
+
+Lifted code is structural: layout, Tailwind, type, colour, and motion, with neutralized placeholder copy and no asset bytes. `yoinkd` calls `yoink lift-section <url> --out <dir> --bands <comma-separated>`.
 
 ## Non-goals
-- No writes to curated content through the API
-- No scraping or yoink runs inside the API process (batch jobs run separately and commit to the repo)
-- No public internet binding
+
+- No captcha solving and no Awwwards crawl from cloud agents
+- No automatic commit or push to `main`
+- No public internet bind
+- No verbatim marketing copy or binary assets in lifted sections

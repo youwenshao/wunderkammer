@@ -24,8 +24,10 @@ Agent-usable collection of software UI/UX design ideas, sources and tools, curat
 | `yoink/<slug>/` | Slim yoink outputs: `tokens.json`, `components.json`, `blueprint.json`, `desktop.png` (1440x900), `meta.json` |
 | `yoink_manifest.json` | Per-host yoink attempt record (status, duration, error, retry info) |
 | `raw/x_likes/` | Raw X API pages and `sync_state.json` |
-| `api/` | Spec for a thin read-only search API / MCP server on the Mac mini |
-| `scripts/` | `build_index.py` (rebuild `index.jsonl` from item frontmatter), `validate_repo.py` |
+| `sites.jsonl` | One row per website host (X-like seeds, plus Awwwards or manual ingests) |
+| `api/` | Mac mini HTTP API, MCP tools, and the yoink worker |
+| `lib/wunderkammer/` | Catalogue index, ingest, Awwwards adapter, `libraryd`, and `yoinkd` |
+| `scripts/` | `build_index.py`, `validate_repo.py`, `reindex_sqlite.py`, `ingest_yoink.py`, `libraryd.py`, `yoinkd.py`, `sync_ingest_branch.py` |
 
 ## Kind mix
 - inspiration: 46
@@ -47,7 +49,7 @@ Agent-usable collection of software UI/UX design ideas, sources and tools, curat
 4. Run `python3 scripts/build_index.py` and `python3 scripts/validate_repo.py`.
 
 ## Validation
-`python3 scripts/validate_repo.py` checks JSONL syntax and required fields, YAML frontmatter, taxonomy membership, index/file consistency, referenced paths, every relative Markdown link and image, JSON validity of yoink artifacts and raw pages, and git cleanliness. It needs PyYAML (`pip install pyyaml`).
+`python3 scripts/validate_repo.py` checks JSONL syntax and required fields, YAML frontmatter, taxonomy membership, index/file consistency, `sites.jsonl`, referenced paths, every relative Markdown link and image, JSON validity of yoink artifacts and raw pages, optional section lifts, and git cleanliness. It needs PyYAML (`pip install pyyaml`). Rebuild the local search database with `python3 scripts/reindex_sqlite.py`. Run the tests with `python3 -m unittest discover -s tests -v`.
 
 ## Pushing to GitHub
 This repository lives at `https://github.com/youwenshao/wunderkammer` (`main`).
