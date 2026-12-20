@@ -1,0 +1,29 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "wunderkammer",
+  // Current compatibility date for this new Worker.
+  "compatibility_date": "2026-12-20",
+  // Public site: keep the workers.dev URL as well as the custom domain.
+  // Adding routes would otherwise infer workers_dev as false.
+  "workers_dev": true,
+  "preview_urls": true,
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "assets": {
+    "directory": "./dist",
+    // The cabinet is a query-string app served from /. Missing files 404
+    // so thumbnail and catalogue URLs stay distinct from the HTML shell.
+    "not_found_handling": "none",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    {
+      "pattern": "wunderkammer.dedededaemon.dev",
+      "custom_domain": true
+    }
+  ]
+}
