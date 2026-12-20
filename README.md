@@ -28,6 +28,7 @@ Agent-usable collection of software UI/UX design ideas, sources and tools, curat
 | `api/` | Mac mini HTTP API, MCP tools, and the yoink worker |
 | `lib/wunderkammer/` | Catalogue index, ingest, Awwwards adapter, `libraryd`, and `yoinkd` |
 | `scripts/` | `build_index.py`, `validate_repo.py`, `reindex_sqlite.py`, `ingest_yoink.py`, `libraryd.py`, `yoinkd.py`, `sync_ingest_branch.py` |
+| `web/` | Static cabinet browser. Production deploys to Cloudflare Workers at `https://wunderkammer.dedededaemon.dev/` (see `web/README.md`). |
 
 ## Kind mix
 - inspiration: 46
